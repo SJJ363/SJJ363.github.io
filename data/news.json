@@ -1,89 +1,98 @@
 {
-  "updatedAt": "2026-12-02T05:08:59.716Z",
+  "updatedAt": "2026-12-03T05:49:31.321Z",
   "count": 140,
   "sources": [
+    "(Re)in Asia",
+    "ANI News",
     "American Banker",
-    "Artemis",
-    "BW Healthcare World",
+    "BMO",
     "Beinsure",
-    "Business Wire",
+    "Bizcommunity",
     "BusinessCloud",
     "Carrier Management",
     "Collision Repair Mag",
     "Coverager",
     "Crowdfund Insider",
+    "Dawn",
     "Dealroom",
+    "Deccan Herald",
     "Digital Insurance",
     "EU-Startups",
     "Elets BFSI",
-    "FinTech Futures",
     "FinTech Global",
     "FinTech Magazine",
     "FinanceX Magazine",
     "Finextra",
-    "Global Reinsurance",
-    "IBS Intelligence",
     "ITIJ",
     "Insurance Asia",
     "Insurance Business",
     "Insurance Business UK",
+    "Insurance Innovation Reporter",
     "Insurance Journal",
-    "Insurance News",
+    "Insurance Times",
+    "JD Power",
     "Latin America Reports",
     "Life Insurance International",
-    "Nanalyze",
+    "Moneyweb",
+    "Mugglehead Investment Magazine",
     "PEI Private Equity",
+    "PR Newswire",
     "Program Business",
     "PropertyCasualty360",
     "Reinsurance News",
+    "Repairer Driven News",
     "Risk & Insurance",
     "Star Tribune",
-    "StreetInsider",
-    "TNGlobal",
+    "The Des Moines Register",
     "The Insurer",
+    "The Malaysian Reserve",
     "UCL | University College London",
+    "Unite.AI",
+    "Venture Intelligence News",
     "WBOC TV",
+    "Wisevoter",
     "Yahoo Finance",
     "bfsi.economictimes.indiatimes.com",
+    "citybiz",
     "https://www.futuristsspeakers.com/",
     "巴士的報"
   ],
   "taxonomy": [
     {
       "name": "Funding",
-      "count": 29
-    },
-    {
-      "name": "M&A",
-      "count": 17
-    },
-    {
-      "name": "Partnerships",
-      "count": 11
-    },
-    {
-      "name": "Product & Launches",
       "count": 20
     },
     {
-      "name": "AI & Automation",
-      "count": 54
-    },
-    {
-      "name": "Embedded",
-      "count": 1
-    },
-    {
-      "name": "Cyber",
-      "count": 7
-    },
-    {
-      "name": "Claims & Underwriting",
+      "name": "M&A",
       "count": 22
     },
     {
+      "name": "Partnerships",
+      "count": 10
+    },
+    {
+      "name": "Product & Launches",
+      "count": 12
+    },
+    {
+      "name": "AI & Automation",
+      "count": 51
+    },
+    {
+      "name": "Embedded",
+      "count": 3
+    },
+    {
+      "name": "Cyber",
+      "count": 11
+    },
+    {
+      "name": "Claims & Underwriting",
+      "count": 30
+    },
+    {
       "name": "Health & Life",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Auto & Mobility",
@@ -95,55 +104,936 @@
     },
     {
       "name": "Regulation",
-      "count": 7
+      "count": 6
     },
     {
       "name": "Leadership",
-      "count": 4
+      "count": 5
     },
     {
       "name": "Industry",
-      "count": 23
+      "count": 25
     }
   ],
   "briefing": {
-    "headline": "Carriers Reach For AI Agents And Dealmaking",
-    "teaser": "Specialist AI tools spread, a Dubai deal lands, and fraud draws funding",
-    "whatsHappening": "AI is moving from slogan to specific job roles: Markel has launched an agent to speed marine war breach decisions, Milliman is pitching actuaries embedded in agentic AI projects, and a new assistant is aimed squarely at brokers. Money followed a similar pattern, with a roughly $6.5 million round for a startup that helps insurers fight AI-driven fraud making up most of the roughly $8 million disclosed. Deals continued too, as Igloo moved into EMEA by buying Dubai-based Democrance and American Family completed its $1.2 billion purchase of Bowhead Specialty.",
-    "whyItMatters": "Tools built for one narrow decision are easier to buy, test and trust than broad platforms, so expect more carriers to deploy AI one workflow at a time. The fraud funding suggests the same technology is raising the threat level, which pushes insurers to spend on defence as well as speed. Watch whether the Igloo and American Family deals prompt further buying of regional or specialty platforms, and whether the new AI agents show measurable gains in claims and underwriting turnaround.",
-    "generatedAt": "2026-12-02T05:09:10.034Z",
+    "headline": "Deal Activity Shifts From Startups To Software",
+    "teaser": "Software and administration deals lead, while AI settles into everyday insurance workflows",
+    "whatsHappening": "Acquisitions are the story of this batch, but the buyers are different from last time. Applied Systems has bought InsurTech Tailwind, Cognizant has completed its purchase of the administrator illumifin, and American Family has closed its $1.2bn acquisition of Bowhead Specialty. Beyond the deals, AI is showing up in routine work such as marine war breach decisions, fraud detection and cyber coverage wording, and a small funding round for an AI fraud-detection startup fits that pattern. A BCG-IIA report also says India's insurtech funding has levelled off at about USD 120 million.",
+    "whyItMatters": "Established software and services firms are buying the technology that insurers run on, which suggests the sector is consolidating around platforms that can bundle AI into core systems. A flat funding picture in India alongside active buying elsewhere hints that capital is favouring proven products over new entrants. Watch whether more administration and distribution software gets absorbed, and how insurers write coverage for AI-related risk now that cyber carriers are adding it explicitly.",
+    "generatedAt": "2026-12-03T05:49:42.854Z",
     "by": "claude",
     "via": "cli",
     "window": {
-      "since": "2026-11-30T16:22:06.262Z",
-      "stories": 56,
+      "since": "2026-12-02T05:09:10.034Z",
+      "stories": 75,
       "of": 140,
-      "after": "2026-11-30"
+      "after": "2026-12-01"
     },
     "companies": [
-      "celsiuspro",
-      "ct-insuretech",
+      "advent",
+      "anthropic",
+      "barclays",
+      "coface",
       "democrance",
-      "global-parametrics",
+      "ethos",
+      "granto",
+      "hdi",
       "igloo",
-      "seadrif"
+      "instanda",
+      "king-risk",
+      "mcgill-and-partners",
+      "mea",
+      "novus-underwriting",
+      "oscar-health",
+      "partnerre",
+      "relation-insurance",
+      "sapiens",
+      "sixfold",
+      "veridox"
     ],
-    "date": "2026-12-01"
+    "date": "2026-12-02"
   },
   "articles": [
     {
-      "title": "Hong Kong Hosts Insurtech Insights Asia 2026: A Hub for Global Insurance Innovation",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMTY3WkdxM0NwbEFjaTBNR01wVk5hZ0NQTWdxemZnaE5TWUU4RV9uQzM0eFluZWFqekNkM1ZqRGMwWno2Mi1jLUpyTFJkMkdEaUM1d2Y3THJYeDRqUjhHVkxGVjRUYjI5dzlTYU01M2tScW1XbGNCd2M5YlJKOEcxWk1JRjg3Y202ejNyLThTR0RmNF9lQTRYNnZjQnM0NWoyVXhURlhIVGZ4bmQyZGJyeDhBTmpaNHJOMkVRQmZMSjNsSFZXbG1oNlloSWo2Tm8?oc=5",
+      "title": "What Cyber Insurers Need to Know About Ransomware Response",
+      "link": "https://www.insurancebusinessmag.com/us/white-papers/what-cyber-insurers-need-to-know-about-ransomware-response-598708.aspx",
+      "source": "Insurance Business",
+      "summary": "Explore the operational challenges, critical decisions, and response strategies that shape ransomware claims.",
+      "tags": [
+        "Cyber",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-03T05:00:00.000Z",
+      "timestamp": 1796274000000,
+      "score": 3.415,
+      "clusterId": "t1",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Cognizant acquires US-based third-party insurance administrator illumifin",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjBCdzlmLVZpZkFmRTg3UUg2bDlWZnBKR084SnBsOGtLOU9DRlhsUmVxdWdxclJMaTc2dGRTbnVJRGs0T2FSanVZd0JiMEdMd1pBX2hZNHJxenptdzY1czZJTXJzclJjMzBDelcxX1gxN0dBRHIzWkZTRmVSaW9mb1c1ZEMtMWR2al80U0ZlcnhWb0tSM2FySkFyemx4Vk9yWDBZZ0RtcGsxR2VkdkNHdy1oMA?oc=5",
+      "source": "Venture Intelligence News",
+      "summary": "",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-12-03T04:30:47.000Z",
+      "timestamp": 1796272247000,
+      "native": true,
+      "score": 2.867,
+      "clusterId": "t2",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "SA's e-commerce boom drives demand for embedded insurance partnerships",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRldvWld5bjQ2Y1RYQzlMQU1jU2tLYzZvLTR3YnEzcGZWQ2hULUZMWXpmX19UNVVhbE9rYnc0a005T1cxTGtJSTBFak9ocmtqTlgtQXpKMFdjUkpuQ0VqVzQyd0dKbHlaQzZ0TTI3YkZ5TVNhREx1V3dSYjZCTXluZDlWaWY1UUJMTnAxaHlTZnR1YVBPaHpNbTV3THdFMWJYbFBoUlRwY0hHdk4yMFdMdGZfVQ?oc=5",
+      "source": "Bizcommunity",
+      "summary": "",
+      "tags": [
+        "Partnerships",
+        "Embedded"
+      ],
+      "publishedAt": "2026-12-03T04:08:03.000Z",
+      "timestamp": 1796270883000,
+      "native": true,
+      "score": 2.53,
+      "clusterId": "t3",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "The Underwriting Risk Hiding in Outdated Property Data",
+      "link": "https://www.carriermanagement.com/features/2026/12/02/294523.htm",
+      "source": "Carrier Management",
+      "summary": "Imagine a homeowner replaces a roof, but at renewal, the insurer reviews an image taken before the work was done. The image may accurately show the old roof. It doesn’t show the property being insured today. That’s the…",
+      "tags": [
+        "Claims & Underwriting",
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-03T03:48:35.000Z",
+      "timestamp": 1796269715000,
+      "score": 3.299,
+      "clusterId": "t4",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "How embedded insurance can build trust in e-commerce",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdk9TTExFLVVHNDQzZ1NEZDh5QXY4M1YzQ05UNmZxanYweEhjTll3bTlpQmZwX2RNcVYyTEpsS3Z6UmRLLTh2bEoxaERvcElyd05BUFFEeG0wZkQtVUhadXFWQW5JSklRamsyT3c0WEU3bHo3cTBlbjdKVGJ5QmhiX3FodnlxVmNveTNjRldlalE2TUVFeFZpNXB0RWEwZw?oc=5",
+      "source": "Moneyweb",
+      "summary": "",
+      "tags": [
+        "Embedded"
+      ],
+      "publishedAt": "2026-12-02T22:01:03.000Z",
+      "timestamp": 1796248863000,
+      "native": true,
+      "score": 1.806,
+      "clusterId": "t5",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Embrace Pet Insurance and Kettle rethink the digital customer experience for AI search",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOamVwNHVzS3VrdHNEQm1KWEFDcWlGd294Vy11RUpWaVlMbFBMbWkzeUhjWkpqSzdRZTZ1c1RhWnN4MTQzTXNhTWtvUnpKZlo3d2ZVODQ5djg1akpFRmxqTHRzaXBUbTZtZVJldFdkVlZSMzJaU3k2U2lkMjJTdEJRcHNnclBNUHhpbE9xdk9YSE0?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T19:12:30.000Z",
+      "timestamp": 1796238750000,
+      "native": true,
+      "score": 2.606,
+      "clusterId": "t6",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Embrace Pet Insurance",
+          "slug": "embrace-pet-insurance"
+        },
+        {
+          "name": "Kettle",
+          "slug": "kettle"
+        }
+      ]
+    },
+    {
+      "title": "Cognizant acquires illumifin to expand AI-driven insurance administration",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZW5hSXJTY1BaZXdFM2cxS2xlSko0Nm5LTUdQanhZN2lsdW1tZDkzVFU2aUt4WC02QkY3NnIzOVdsVThtZXQ1WDdHYnE3QzBhdV9TdGc1NVE0YmpJSjl6OUJiTkxqM0hQbGptTk1MQURjWlk3UWFVbVgyVG9yX3lybkNmREVhN3p1M1RjRkZta09mSUVQdWVhbVI0bGp2elN2MVE?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "M&A",
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T18:40:47.000Z",
+      "timestamp": 1796236847000,
+      "native": true,
+      "score": 3.071,
+      "clusterId": "t7",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "Coventry's Gary Kuchera Elected to the Life Insurance Settlement Association Board of Directors",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOakF0SndEVXFVLTltNVpXeXVXZXY4eEJtbnduYmt2VG1sd1RKellfeE1SZVd1a3B4NWFFekpWVHJrRjY0MHdpWGhpdW9fWWFiTWJVOWlZaXVSaXprV0FOY0xibDVQZENvbVRETTJibGJSSU5iekgtMHo4cDJIS3lGeklsSHMtTUpGN1ppXzdoa1hJZS11aEZJdU1oVEM1S2lPSmpnM3R2SS1zSC1GYnlzOXd2VEJOMXhFNkg5UXExaV9INUVMQjFnaEhoR2dfZ3BidHNlSw?oc=5",
+      "source": "The Malaysian Reserve",
+      "summary": "",
+      "tags": [
+        "Health & Life",
+        "Leadership"
+      ],
+      "publishedAt": "2026-12-02T18:37:30.000Z",
+      "timestamp": 1796236650000,
+      "native": true,
+      "score": 1.568,
+      "clusterId": "t8",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Coventry",
+          "slug": "coventry"
+        },
+        {
+          "name": "Life Insurance Settlement Association",
+          "slug": "life-insurance-settlement-association"
+        }
+      ]
+    },
+    {
+      "title": "Wright Flood announces agreement with QBE North America",
+      "link": "https://coverager.com/wright-flood-announces-agreement-with-qbe-north-america/",
+      "source": "Coverager",
+      "summary": "Wright Flood will acquire the flood insurance policy book from QBE.",
+      "tags": [
+        "M&A",
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-02T18:34:33.000Z",
+      "timestamp": 1796236473000,
+      "native": true,
+      "score": 2.564,
+      "clusterId": "t9",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Wright Flood",
+          "slug": "wright-flood"
+        },
+        {
+          "name": "QBE",
+          "slug": "qbe"
+        }
+      ]
+    },
+    {
+      "title": "Veridox raises $6.5 mn to expand AI-powered insurance fraud detection",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pUmc1d1A5dTRGYjFodGN3YlZ5Rkx6RklOcmt1UjM0YlBMNnJOeXE3ZUZXSllISUNtZlhqQjFfQkhxYnJHblZvMkR1UnNNZ0s1eXRST1JrWDFoTVE?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "Funding",
+        "AI & Automation",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T18:26:21.000Z",
+      "timestamp": 1796235981000,
+      "native": true,
+      "score": 2.756,
+      "clusterId": "t10",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Veridox",
+          "slug": "veridox"
+        }
+      ]
+    },
+    {
+      "title": "Neptune Insurance (NYSE: NP) prices upsized $192.4 mn secondary stock offering",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS2xlbWpfeDNLaVVqZDU2T2tFRVdua1hoU2hhS2VMRUtDMkd6cXdPNHA3elZoTTM2X2FNRmdlQ2ptNWQxdFgzUHFoSTN3LV9odm9STDRqaU50UktCX3hTWWh4TzZ6aURoOEZYZ2VEc19WM0d1YnNHUkhnZmZpMTlCRGZqMXZQZmZfNUlaMA?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-02T18:16:21.000Z",
+      "timestamp": 1796235381000,
+      "native": true,
+      "score": 2.545,
+      "clusterId": "t11",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Neptune",
+          "slug": "neptune"
+        }
+      ]
+    },
+    {
+      "title": "Markets/Coverages: Coalition Unveils New Affirmative AI Coverage Endorsements",
+      "link": "https://www.insurancejournal.com/news/national/2026/12/02/894319.htm",
+      "source": "Insurance Journal",
+      "summary": "Cyber insurer Coalition announced a suite of AI endorsements designed to expand and affirm its coverage. The suite affirms coverage for when businesses use AI in technology, media, and professional services, and…",
+      "tags": [
+        "Product & Launches",
+        "AI & Automation",
+        "Cyber"
+      ],
+      "publishedAt": "2026-12-02T17:35:11.000Z",
+      "timestamp": 1796232911000,
+      "score": 2.701,
+      "clusterId": "t12",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Coalition",
+          "slug": "coalition"
+        }
+      ]
+    },
+    {
+      "title": "A-LA Acquires Texas’ ANM Auto Insurance",
+      "link": "https://www.insurancejournal.com/news/southcentral/2026/12/02/894316.htm",
+      "source": "Insurance Journal",
+      "summary": "A-LA Auto Insurance, a bilingual independent insurance agency serving drivers across Texas, announced it has acquired ANM Auto Insurance, an independent agency with three offices in Dallas-Fort Worth. The acquisition…",
+      "tags": [
+        "M&A",
+        "Auto & Mobility"
+      ],
+      "publishedAt": "2026-12-02T17:20:35.000Z",
+      "timestamp": 1796232035000,
+      "score": 2.986,
+      "clusterId": "t13",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "A-LA",
+          "slug": "a-la"
+        },
+        {
+          "name": "ANM Auto Insurance",
+          "slug": "anm-auto-insurance"
+        }
+      ]
+    },
+    {
+      "title": "Globee Awards for Innovation Highlight Vertafore’s Technology Leadership Across the Insurance Distribution Channel",
+      "link": "https://coverager.com/globee-awards-for-innovation-highlight-vertafores-technology-leadership-across-the-insurance-distribution-channel/",
+      "source": "Coverager",
+      "summary": "Award-winning solutions help agencies, MGAs and carriers accelerate operations, reduce friction and leverage AI to improve performance",
+      "tags": [
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T17:04:48.000Z",
+      "timestamp": 1796231088000,
+      "native": true,
+      "score": 2.47,
+      "clusterId": "t14",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Vertafore",
+          "slug": "vertafore"
+        }
+      ]
+    },
+    {
+      "title": "CFC transformation chief on making change work for brokers",
+      "link": "https://www.insurancebusinessmag.com/us/news/technology/cfc-transformation-chief-on-making-change-work-for-brokers-599662.aspx",
+      "source": "Insurance Business",
+      "summary": "Louisa Doswell on agentic AI underwriting and why every CFC quote still needs an underwriter",
+      "tags": [
+        "AI & Automation",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T16:16:29.000Z",
+      "timestamp": 1796228189000,
+      "score": 2.421,
+      "clusterId": "t15",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "CFC",
+          "slug": "cfc"
+        }
+      ]
+    },
+    {
+      "title": "Small business insurance buyers now arrive pre-briefed by AI chatbots",
+      "link": "https://www.insurancebusinessmag.com/us/news/sme/small-business-insurance-buyers-now-arrive-prebriefed-by-ai-chatbots-599660.aspx",
+      "source": "Insurance Business",
+      "summary": "Insureon's Jeff Kroeger on how AI-sourced traffic is reshaping agent workflows and expectations",
+      "tags": [
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T16:11:48.000Z",
+      "timestamp": 1796227908000,
+      "score": 2.417,
+      "clusterId": "t16",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Amwins CTO sets a 12-month test for specialty insurance tech",
+      "link": "https://www.insurancebusinessmag.com/us/news/technology/amwins-cto-sets-a-12month-test-for-specialty-insurance-tech-599659.aspx",
+      "source": "Insurance Business",
+      "summary": "Michael DeGusta on why long core system projects stall and how AI is changing wholesale placement",
+      "tags": [
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T16:06:10.000Z",
+      "timestamp": 1796227570000,
+      "score": 2.411,
+      "clusterId": "t17",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Amwins",
+          "slug": "amwins"
+        }
+      ]
+    },
+    {
+      "title": "American Family completes $1.2bn acquisition of Bowhead Specialty",
+      "link": "https://www.reinsurancene.ws/american-family-completes-1-2bn-acquisition-of-bowhead-specialty/",
+      "source": "Reinsurance News",
+      "summary": "American Family Mutual Insurance Company, S.I., a mutual holding company, has completed the acquisition of Bowhead Specialty Holdings Inc., a specialty insurance organisation, in a transaction valued at $1.2 billion.…",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-12-02T16:00:33.000Z",
+      "timestamp": 1796227233000,
+      "score": 3.406,
+      "clusterId": "t18",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "American Family",
+          "slug": "american-family"
+        },
+        {
+          "name": "Bowhead Specialty",
+          "slug": "bowhead-specialty"
+        }
+      ]
+    },
+    {
+      "title": "Large-tier U.S. P&C Reinsurer Selects OWIT Global’s Insurance Workbench to Modernize Bordereaux Management",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOamxEMUFQQkdkUWYxM1JUZTNBSHZOa1F2cXpIVnBqMXdONG9LV0k5N1JzcHh1djJjMEZpQ3VMUk9yQktIQU0tVFEwd2lQaFZQLXRTMVVoem9UZlhWckI5Y0g3XzgzZXNfNjV2NndHS3VCc0Z3NDA5U3NIV1ltaFB2RjZLR1RrZ1ZTWW5pRjJfODhOdHhiN1YwNGJMTkE0WGdPaE5WeVZ3ZEJqSVlHcDFKRkpZN1VWOXFpX295NlZYcHNfUVBsaGxHblJOTWpZZzI3VmItQ0JPcGRxV1N4bTl1eXNwdVYwcnBSd2NEZGRwcU5haVJ2NFpucg?oc=5",
+      "source": "The Des Moines Register",
+      "summary": "",
+      "tags": [
+        "Partnerships",
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-02T15:57:08.000Z",
+      "timestamp": 1796227028000,
+      "native": true,
+      "score": 1.402,
+      "clusterId": "t19",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "OWIT Global",
+          "slug": "owit-global"
+        }
+      ]
+    },
+    {
+      "title": "Omni Insurance data breach affects 1.49 mn people in the US",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sOXA3bWpTRzY4WWktU0pMX0hiODJQMEFaZmdUOG9BVFNvVGZVN1Z3ODZMeFZ6ZUdpbnhQOTlDbFRfZW84UnFoYVE2TUJiTUhxSW9Ub29fV2Z3SVVaMEs5WE1iOA?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "Cyber"
+      ],
+      "publishedAt": "2026-12-02T15:41:17.000Z",
+      "timestamp": 1796226077000,
+      "native": true,
+      "score": 2.387,
+      "clusterId": "t20",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "OMNI",
+          "slug": "omni"
+        }
+      ]
+    },
+    {
+      "title": "Cognizant Completes Acquisition of Insurance Technology Provider illumifin",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ0FmbjhWWU5pTFpmdzBWUkpVZi1KUHZsU193M0dBNzZ0U1pDUmRBTEZnRFY1RW5jcDl0eGh5UUtzRWVtaHVGQ3lHbk1lcDJkRnBpcGh4Z2tKSnljZGYtU05vVHdERzJVdnpFRlZ0bDd0N0xXenhPWUVlcVFhWnJibm05MXpMa0VzMU40OF85VnZUUWUzSDByanZrTzl3MTRnT2lfWHBxd2Rpa2ZQMWUzbXJzMA?oc=5",
+      "source": "citybiz",
+      "summary": "",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-12-02T14:56:38.000Z",
+      "timestamp": 1796223398000,
+      "native": true,
+      "score": 2.345,
+      "clusterId": "t21",
+      "cluster": 2,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "Murray to succeed Bannister as RiverStone International Group CCO",
+      "link": "https://www.reinsurancene.ws/murray-to-succeed-bannister-as-riverstone-international-group-cco/",
+      "source": "Reinsurance News",
+      "summary": "RiverStone International, an acquirer and reinsurer of legacy and discontinued non-life insurance business, has announced the appointment of Dean Murray as Group Chief Claims Officer (CCO), effective January 1, 2027. He…",
+      "tags": [
+        "M&A",
+        "Claims & Underwriting",
+        "Health & Life",
+        "Property & Cat",
+        "Leadership"
+      ],
+      "publishedAt": "2026-12-02T14:30:37.000Z",
+      "timestamp": 1796221837000,
+      "score": 2.321,
+      "clusterId": "t22",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "RiverStone International",
+          "slug": "riverstone-international"
+        }
+      ]
+    },
+    {
+      "title": "Actuarial AI governance is lagging as adoption accelerates: MIT-SOA study",
+      "link": "https://www.insurancebusinessmag.com/us/news/technology/actuarial-ai-governance-is-lagging-as-adoption-accelerates-mitsoa-study-599627.aspx",
+      "source": "Insurance Business",
+      "summary": "Exploratory research finds governance frameworks built for deterministic models are straining under generative AI outputs",
+      "tags": [
+        "AI & Automation",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T14:14:20.000Z",
+      "timestamp": 1796220860000,
+      "score": 2.306,
+      "clusterId": "t23",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "MIT",
+          "slug": "mit"
+        },
+        {
+          "name": "Society of Actuaries",
+          "slug": "society-of-actuaries"
+        }
+      ]
+    },
+    {
+      "title": "Cognizant buys US-based insurance tech provider illumifin",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVGllMk5zdGFtRlhwSTBoYUw5YlpZd1dEUHh0WTdsc056V0JUOXhnaW1ETktYWms5Z0laYzJ4ZmFUeGJ4OGZtbWlJLVI3Q01hNmJ4VmVKX0J6QjQ0NVFvQUJ2dVRQV3AtdXc5ajl3QVRacGp2akd4YVdvOEZSOG9NZmF3Z19PVVZJX1R2M0Vxd2pwRkFFc1pwcHVpd2lNaHA5NkkxbjZzbWQxZnpPLWEwZTlQaw?oc=5",
+      "source": "Deccan Herald",
+      "summary": "",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-12-02T14:06:28.000Z",
+      "timestamp": 1796220388000,
+      "native": true,
+      "score": 1.799,
+      "clusterId": "t21",
+      "cluster": 2,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "Zurich and Deutsche Telekom expand cyber offering to German SMEs",
+      "link": "https://coverager.com/zurich-and-deutsche-telekom-expand-cyber-offering-to-german-smes/",
+      "source": "Coverager",
+      "summary": "The partners introduced their original offering in 2025 for midsize and industrial companies with revenue of up to €2 billion.",
+      "tags": [
+        "Partnerships",
+        "Product & Launches",
+        "Cyber"
+      ],
+      "publishedAt": "2026-12-02T14:02:49.000Z",
+      "timestamp": 1796220169000,
+      "native": true,
+      "score": 2.295,
+      "clusterId": "t24",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Zurich",
+          "slug": "zurich"
+        },
+        {
+          "name": "Deutsche Telekom",
+          "slug": "deutsche-telekom"
+        }
+      ]
+    },
+    {
+      "title": "Travelex and Tesco launch pre-paid travel card",
+      "link": "https://www.finextra.com/pressarticle/111834/travelex-and-tesco-launch-pre-paid-travel-card?utm_medium=rssfinextra&utm_source=finextrafeed",
+      "source": "Finextra",
+      "summary": "Leading foreign exchange company Travelex and Tesco Insurance and Money Services have launched the new Tesco Travel Money Card, giving customers a new, convenient, prepaid option for managing and spending their travel…",
+      "tags": [
+        "Product & Launches"
+      ],
+      "publishedAt": "2026-12-02T13:33:00.000Z",
+      "timestamp": 1796218380000,
+      "score": 2.469,
+      "clusterId": "t25",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Travelex",
+          "slug": "travelex"
+        },
+        {
+          "name": "Tesco",
+          "slug": "tesco"
+        }
+      ]
+    },
+    {
+      "title": "IFC finalises investment in VIG’s two Ukrainian companies, USG and Kniazha",
+      "link": "https://www.reinsurancene.ws/ifc-finalises-investment-in-vigs-two-ukrainian-companies-usg-and-kniazha/",
+      "source": "Reinsurance News",
+      "summary": "The International Finance Corporation (IFC), a member of the World Bank Group, along with Vienna Insurance Group (VIG), has successfully finalised its previously announced investment in two of the latter’s Ukrainian…",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-02T13:30:32.000Z",
+      "timestamp": 1796218232000,
+      "score": 2.267,
+      "clusterId": "t26",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "IFC",
+          "slug": "ifc"
+        },
+        {
+          "name": "Vienna Insurance Group",
+          "slug": "vienna-insurance-group"
+        },
+        {
+          "name": "USG",
+          "slug": "usg"
+        },
+        {
+          "name": "Kniazha",
+          "slug": "kniazha"
+        }
+      ]
+    },
+    {
+      "title": "Cognizant adds long-term care insurance administrator illumifin, price undisclosed",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ01CbVpXbnhpYUVzSDV6Wk9ZSnpuSE1VLVRTYzVhU0M1RGxxOWFXQXNQYjM0LXZfMTI5NS1TSW9STE5HZk9GMkRXeWV1S2tJZVdyTThXc2wxZXhKUVV0YUxaLWUzRmxBeVFQc1V0N2VjcjNhdkJBcU1ISHFhQ0J4UnRoZzJCbzA?oc=5",
+      "source": "Mugglehead Investment Magazine",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-02T13:10:09.000Z",
+      "timestamp": 1796217009000,
+      "native": true,
+      "score": 1.249,
+      "clusterId": "t27",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "Why Historical Loss Data Isn’t Enough to Underwrite Winter Storm Exposure",
+      "link": "https://www.carriermanagement.com/features/2026/12/02/294488.htm",
+      "source": "Carrier Management",
+      "summary": "Winter Storm Uri produced $14.9 billion in U.S. insured losses in February 2021, the costliest winter event on record, according to Aon’s catastrophe loss compilation published by the Insurance Information Institute.…",
+      "tags": [
+        "Claims & Underwriting",
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-02T13:02:22.000Z",
+      "timestamp": 1796216542000,
+      "score": 2.242,
+      "clusterId": "t28",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Why Brain Box Labs' insurance software approach helps carriers modernize quoting and improve quote-to-bind conversion",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTktRc1BxM2ZDdkhub2hzYzIxOTRmcTVvVzFFMzIyMW9uNERlZzRKTTZrc2ZEYUxfcGpXVmdPS3VvZFE3Y1owcEd0b0pUdEZ5aUtQcUxQUklzeXFmU0xDZDJ0RkdDMVU1YmtOZHdNYjljeDBRSEpPYXdfZFZqcmJiQU1iUEhWdmptUjZqR2JxZGJ0RW1ncUZuWg?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-02T12:46:16.000Z",
+      "timestamp": 1796215576000,
+      "native": true,
+      "score": 2.228,
+      "clusterId": "t29",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Brain Box Labs",
+          "slug": "brain-box-labs"
+        }
+      ]
+    },
+    {
+      "title": "Fully digital claims handling still struggles with complex claims, says JD Power",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaTIzSkFnaE82bUxlbnVfZFpqcElNQk1FM1FYQnJsWDljRHFqZVBTSHo3anRpWmFGYm9Pc0l6bl9DdVFTNWNjclA4aDZYZEpBYTJPR2sxVFZ1MlFaX3Z6R0xsdTNKb3lmLU82Yk1CMFRXMUJqeW9iYjVJZUp3c0xZeVBEdmJodFFsbkpwUmNCeEZ5V0J4UllJU1hWdVM2U253bkE4cGRxczJhVHhYMy0wMVNreWdKbEY2clBUTTQyUDZYRkdv?oc=5",
+      "source": "Repairer Driven News",
+      "summary": "",
+      "tags": [
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T11:45:51.000Z",
+      "timestamp": 1796211951000,
+      "native": true,
+      "score": 1.178,
+      "clusterId": "t30",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Cognizant Buys Illumifin to Bring Agentic AI to Insurance Operations",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1VhU1NkMmMxLWlsNGVjVF9qUmZaaV94elZSY0JPMVdERTJEMVdhU1pXVG10UDEwdnJXU3dDc3M5ZWNxVE90X1VZRmtwR1ZXWnVEbExjaXc5QTAzNnpxTHR5NUkxNFBNTE5iODJfZHVGLXFxcXVpakU1dTdfVTJudmR5NjNrbVozM3BmVDd6c3VaeGJz?oc=5",
+      "source": "Unite.AI",
+      "summary": "",
+      "tags": [
+        "M&A",
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T11:19:03.000Z",
+      "timestamp": 1796210343000,
+      "native": true,
+      "score": 1.156,
+      "clusterId": "t31",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "Insurers using AI agents face audit, access, cyber concerns",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOExMR0Uwa29yMGI5Y3ByV2NUQnIxLUswbVdWZ0lBNURuVEtfQUZNMlNUaUVoZjlFSXRERVNvQmpYS0tGYnRRX3RkSElLbVRrUU1QTWM0STAzSHp6VHNiTXd4dHBWMVZUSGJPck5pOE1wLU05MXFDRjlXVlVhSmhMdGdCd3ZLSFJLX0RyY2p3?oc=5",
+      "source": "Digital Insurance",
+      "summary": "",
+      "tags": [
+        "AI & Automation",
+        "Cyber"
+      ],
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "timestamp": 1796209200000,
+      "native": true,
+      "score": 2.141,
+      "clusterId": "t32",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Hesper COO: Fraud AI should work the claim, not just flag it",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGtmSEh1cUpzaVE3OUhWQk9ob0MzTzlDd0paaHpNWWRoc1BjejRjV1p2bDhpcnVUVXFGemJ1aXUxczZvcWV4MlhEdnZBdGRXdUNnNHFUSUJGTXNsVUNqa0c4QjQwUE1EcWp2UW8wcFFUQ2ZwaVhiand6N0tJU0d1cHkwcFVFdlBCNnV3bGp0NA?oc=5",
+      "source": "Digital Insurance",
+      "summary": "",
+      "tags": [
+        "AI & Automation",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "timestamp": 1796209200000,
+      "native": true,
+      "score": 2.141,
+      "clusterId": "t33",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Hesper",
+          "slug": "hesper"
+        }
+      ]
+    },
+    {
+      "title": "Cognizant Acquires illumifin, Extending its AI Builder Strategy into Agentic Operations for Long-Term Care and Insurance Administration",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZ085UnBkd0R3eHhNUXdseHl3YXhPMURfeERxQkZNbkVkRkQtU0lNSEhzS1lWSWJwVHlrTlo2S193MDVNVUpScEFzNW9IMGdhMFpuVUtNWjFMU09heHZzNHFtU1hEd2plUUhKWUtrQ0VDcnpPbm9fOVNrUS1jQWthUm9ONVJabTZWdVVFM0RJY3hLZ3Y1bWlBd3Rwa2FEa2hHMFN6WHgzZ29vTzR1a3RQM3lRSFpzcDJqbXp6RmxJSi0wTEV2MWczdDktQ2FFX0Y2Q0k1Um5lOUh1Y2llbG1wNmR1bTlzOGhpcDhqUmlURTJ0NmJhWm90YktvUFA2U3lTQVRkSXNpX0VEa2h0MU5CWndJQUt5RlBVbVE?oc=5",
+      "source": "PR Newswire",
+      "summary": "",
+      "tags": [
+        "M&A",
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T11:00:00.000Z",
+      "timestamp": 1796209200000,
+      "native": true,
+      "score": 0.441,
+      "clusterId": "t34",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Cognizant",
+          "slug": "cognizant"
+        },
+        {
+          "name": "illumifin",
+          "slug": "illumifin"
+        }
+      ]
+    },
+    {
+      "title": "The direct insurer who says brokers aren't going anywhere",
+      "link": "https://www.insurancebusinessmag.com/uk/news/sme/the-direct-insurer-who-says-brokers-arent-going-anywhere-599593.aspx",
+      "source": "Insurance Business UK",
+      "summary": "Company sells direct and skips brokers entirely - so why does its CEO think technology will only disrupt them to a point?",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-02T10:18:12.000Z",
+      "timestamp": 1796206692000,
+      "score": 1.108,
+      "clusterId": "t35",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "The gap in fintech insurance that no policy is built to cover",
+      "link": "https://www.insurancebusinessmag.com/uk/news/cyber/the-gap-in-fintech-insurance-that-no-policy-is-built-to-cover-599591.aspx",
+      "source": "Insurance Business UK",
+      "summary": "When one fraud triggers cyber, crime and PI at once, the question isn't which policy pays - it's which one doesn't",
+      "tags": [
+        "Cyber",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T10:07:57.000Z",
+      "timestamp": 1796206077000,
+      "score": 1.1,
+      "clusterId": "t36",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Iprism launches wholesale broker to extend regional broker reach",
+      "link": "https://www.insurancebusinessmag.com/uk/news/breaking-news/iprism-launches-wholesale-broker-to-extend-regional-broker-reach-599590.aspx",
+      "source": "Insurance Business UK",
+      "summary": "Company gains Lloyd's broker approval as MGA moves beyond its own underwriting appetite to serve complex risks",
+      "tags": [
+        "Product & Launches",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-02T10:06:04.000Z",
+      "timestamp": 1796205964000,
+      "score": 1.299,
+      "clusterId": "t37",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Iprism",
+          "slug": "iprism"
+        }
+      ]
+    },
+    {
+      "title": "AI is speeding up insurance's paperwork. Mark Bennett wants to help end paper altogether",
+      "link": "https://www.insurancebusinessmag.com/us/news/technology/ai-is-speeding-up-insurances-paperwork--mark-bennett-wants-to-help-end-paper-altogether-599588.aspx",
+      "source": "Insurance Business",
+      "summary": "Chief growth officer Mark Bennett sees AI that reads forms as a first step, and argues that the bigger gain will come when producers, wholesalers and carriers trade data directly",
+      "tags": [
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-02T09:41:14.000Z",
+      "timestamp": 1796204474000,
+      "score": 2.08,
+      "clusterId": "t38",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Insurtech appoints ex-Esure chief executive as chair",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWtGM2V5TW4zT0Q1bzhPQ2J3ZUR4VFlrMWtNNFBBTU9WLTRwU2dXSWx0dGQ4eXZJYjNBZEdjZEdNZVZkcml0NnE2TFhFeEREbUU5NTBnUDlRV1Z5RDdFbk5OM0dFWVYydDg0VVJ5OUZqWjNyektCdVdjaDNhZlVPTXp5RHRINFR2VkR2S0FaMkR3Z0hKRXg4VG5qWXVQM2pHZFg3UVM3dW1sUQ?oc=5",
+      "source": "Insurance Times",
+      "summary": "",
+      "tags": [
+        "Leadership"
+      ],
+      "publishedAt": "2026-12-02T09:22:46.000Z",
+      "timestamp": 1796203366000,
+      "native": true,
+      "score": 2.066,
+      "clusterId": "t39",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "esure",
+          "slug": "esure"
+        }
+      ]
+    },
+    {
+      "title": "SFST Highlights Hong Kong as a Hub for Global Insurance Innovation at Insurtech Insights Asia 2026",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNR09Zb0tiYUhFNVU2RXJTaTlSN21VdVN3eEtIZkEyQ1J6XzUtVjU0amdfWjZZSk13N3ltS0d3SkZvZ2FnTy1LQVJhalVkLW9iN1U0a1lnYkliYlFSNTJMZkFSd09Camo1b2tLemRWdUFpOWFFOGpiak5jS0JPWGpyUHhSSVVQR1pvU0JZMDR4Wm9MQXlEOXJFS29YY21wMGVPUVFlaU9Md2p0bTBnUE1NWk5KVWZTZzFFeFpGakVtZXdRbXBmMTVGb3ZwZEREdGRULUxQZDdVMGFfNDhvOXM5bktPMFg?oc=5",
       "source": "巴士的報",
       "summary": "",
       "tags": [
         "Industry"
       ],
-      "publishedAt": "2026-12-02T03:28:00.000Z",
-      "timestamp": 1796182080000,
+      "publishedAt": "2026-12-02T07:27:51.000Z",
+      "timestamp": 1796196471000,
       "native": true,
-      "score": 2.331,
-      "clusterId": "t1",
+      "score": 0.985,
+      "clusterId": "t40",
       "cluster": 1,
       "companies": [
         {
@@ -153,18 +1043,88 @@
       ]
     },
     {
+      "title": "Insurance Summit: Speakers highlight vulnerabilities due to widening insurance protection",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9tRTRVMUlaWUFTTmN2LXFUanVNWi1lLTZBeUxnSlVQQjRINFRsSURhRWJEZ1B0Q3VtQWFKY05uY2xENVlJVGlMZg?oc=5",
+      "source": "Dawn",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-02T04:09:51.000Z",
+      "timestamp": 1796184591000,
+      "native": true,
+      "score": 0.858,
+      "clusterId": "t41",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Indian insurtech 2025 funding flat at US$120m as distribution takes 69%",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRFltUk11UFlTWnNMNFR6dHdiRW5udjJOYXp3dDFpWmVVamRCazRLYVNxTlkzY29zYzU4eGlxUUV6S21YZEl6a3o3TC1IcDFlLTktN01pYlZOcGFUdU9LOXZfZWwxWnVaQkdxWG4yQU95eGZfZkxia3BhRzNNNGR4VXJ0RzIybnFkdnZJWEZtakZXdTY2V0E?oc=5",
+      "source": "(Re)in Asia",
+      "summary": "",
+      "tags": [
+        "Funding"
+      ],
+      "publishedAt": "2026-12-02T04:04:46.000Z",
+      "timestamp": 1796184286000,
+      "native": true,
+      "score": 1.455,
+      "clusterId": "t42",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Flood resilience work could leave homes underinsured, BCIS warns",
+      "link": "https://www.insurancebusinessmag.com/uk/news/catastrophe/flood-resilience-work-could-leave-homes-underinsured-bcis-warns-599521.aspx",
+      "source": "Insurance Business UK",
+      "summary": "Resilient doors, pumps and flooring raise rebuild costs, so sums insured need updating after the work",
+      "tags": [
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-02T02:22:28.000Z",
+      "timestamp": 1796178148000,
+      "score": 0.797,
+      "clusterId": "t43",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Markel launches AI agent to speed marine war breach decisions",
+      "link": "https://www.insurancebusinessmag.com/uk/news/marine/markel-launches-ai-agent-to-speed-marine-war-breach-decisions-599522.aspx",
+      "source": "Insurance Business UK",
+      "summary": "The tool assembles vessel, voyage and compliance information so underwriters can respond faster when routes turn risky",
+      "tags": [
+        "Product & Launches",
+        "AI & Automation",
+        "Claims & Underwriting",
+        "Regulation"
+      ],
+      "publishedAt": "2026-12-02T02:18:53.000Z",
+      "timestamp": 1796177933000,
+      "score": 1.495,
+      "clusterId": "t44",
+      "cluster": 2,
+      "companies": [
+        {
+          "name": "Markel",
+          "slug": "markel"
+        }
+      ]
+    },
+    {
       "title": "Insurance moves: INSTANDA, Novus Underwriting, HDI, McGill and Partners",
       "link": "https://www.insurancebusinessmag.com/uk/news/breaking-news/insurance-moves-instanda-novus-underwriting-hdi-mcgill-and-partners-599523.aspx",
       "source": "Insurance Business UK",
-      "summary": "They include a new board chair and a new consumer claims manager",
+      "summary": "Peter Graham chairs INSTANDA, HDI takes two Aviva property underwriters, and McGill expands its European renewable energy capability",
       "tags": [
         "Partnerships",
         "Claims & Underwriting"
       ],
       "publishedAt": "2026-12-02T02:17:16.000Z",
       "timestamp": 1796177836000,
-      "score": 2.419,
-      "clusterId": "t2",
+      "score": 0.994,
+      "clusterId": "t45",
       "cluster": 1,
       "companies": [
         {
@@ -187,7 +1147,7 @@
     },
     {
       "title": "Markel deploys AI to speed marine war breach decisions",
-      "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/markel-deploys-ai-to-speed-marine-war-breach-decisions-599539.aspx",
+      "link": "https://www.insurancebusinessmag.com/us/news/marine/markel-deploys-ai-to-speed-marine-war-breach-decisions-599539.aspx",
       "source": "Insurance Business",
       "summary": "The specialty insurer's new agent prepares underwriting cases when ships need cover to enter high-risk waters, leaving the decision with human underwriters.",
       "tags": [
@@ -196,53 +1156,15 @@
       ],
       "publishedAt": "2026-12-02T02:12:53.000Z",
       "timestamp": 1796177573000,
-      "score": 3.712,
-      "clusterId": "t3",
-      "cluster": 4,
+      "score": 2.291,
+      "clusterId": "t44",
+      "cluster": 2,
       "companies": [
         {
           "name": "Markel",
           "slug": "markel"
         }
       ]
-    },
-    {
-      "title": "Markel launches AI agent to speed marine war breach decisions",
-      "link": "https://www.insurancebusinessmag.com/uk/news/breaking-news/markel-launches-ai-agent-to-speed-marine-war-breach-decisions-599522.aspx",
-      "source": "Insurance Business UK",
-      "summary": "The tool assembles vessel, voyage and compliance information so underwriters can respond faster when routes turn risky",
-      "tags": [
-        "Product & Launches",
-        "AI & Automation",
-        "Claims & Underwriting",
-        "Regulation"
-      ],
-      "publishedAt": "2026-12-02T02:12:53.000Z",
-      "timestamp": 1796177573000,
-      "score": 3.912,
-      "clusterId": "t3",
-      "cluster": 4,
-      "companies": [
-        {
-          "name": "Markel",
-          "slug": "markel"
-        }
-      ]
-    },
-    {
-      "title": "Flood resilience work could leave homes underinsured, BCIS warns",
-      "link": "https://www.insurancebusinessmag.com/uk/news/catastrophe/flood-resilience-work-could-leave-homes-underinsured-bcis-warns-599521.aspx",
-      "source": "Insurance Business UK",
-      "summary": "Resilient doors, pumps and flooring raise rebuild costs, so sums insured need updating after the work",
-      "tags": [
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-12-02T02:06:28.000Z",
-      "timestamp": 1796177188000,
-      "score": 2.202,
-      "clusterId": "t4",
-      "cluster": 1,
-      "companies": []
     },
     {
       "title": "Veridox raises $6.5m to help insurers take on AI fraud",
@@ -256,8 +1178,8 @@
       ],
       "publishedAt": "2026-12-01T20:46:00.000Z",
       "timestamp": 1796157960000,
-      "score": 3.563,
-      "clusterId": "t5",
+      "score": 2.431,
+      "clusterId": "t46",
       "cluster": 1,
       "companies": [
         {
@@ -267,59 +1189,20 @@
       ]
     },
     {
-      "title": "EverPeak offers Hiscox liability and Coalition cyber insurance",
-      "link": "https://coverager.com/everpeak-offers-hiscox-liability-and-coalition-cyber-insurance/",
-      "source": "Coverager",
-      "summary": "The Hiscox relationship predates the EverPeak offering.",
+      "title": "US insurance digital claims satisfaction rises as total loss scores fall",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0weEZLeFVfNkMwdVRFVGd4ZE9ZMVkxQ3Z5cGRFUGZucFUyZGdTaXA1di1mN2JJaWVWM3pKTlUwQW5oV09FLUk5VmYyVFhGNXZIbzhOdjFFYzhFci1ScmtaSVZ2NDlXTUUtVG9tZ0c0MGZCYzdoT2lmUkxqaGw2UQ?oc=5",
+      "source": "Beinsure",
+      "summary": "",
       "tags": [
-        "Cyber"
+        "Claims & Underwriting"
       ],
-      "publishedAt": "2026-12-01T20:04:27.000Z",
-      "timestamp": 1796155467000,
+      "publishedAt": "2026-12-01T20:01:11.000Z",
+      "timestamp": 1796155271000,
       "native": true,
-      "score": 2.713,
-      "clusterId": "t6",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "EverPeak",
-          "slug": "everpeak"
-        },
-        {
-          "name": "Hiscox",
-          "slug": "hiscox"
-        },
-        {
-          "name": "Coalition",
-          "slug": "coalition"
-        }
-      ]
-    },
-    {
-      "title": "GEICO partners with the Philadelphia 76ers",
-      "link": "https://coverager.com/geico-partners-with-the-philadelphia-76ers/",
-      "source": "Coverager",
-      "summary": "GEICO will appear on 76ers arena signage and sponsor game-day promotions, digital content and fan sweepstakes.",
-      "tags": [
-        "Partnerships",
-        "Leadership"
-      ],
-      "publishedAt": "2026-12-01T19:01:46.000Z",
-      "timestamp": 1796151706000,
-      "native": true,
-      "score": 2.84,
-      "clusterId": "t7",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "GEICO",
-          "slug": "geico"
-        },
-        {
-          "name": "Philadelphia 76ers",
-          "slug": "philadelphia-76ers"
-        }
-      ]
+      "score": 2.111,
+      "clusterId": "t47",
+      "cluster": 2,
+      "companies": []
     },
     {
       "title": "People Moves: Relation Adds Mascali as Practice Leader, Risk Consulting & Loss Control",
@@ -331,58 +1214,13 @@
       ],
       "publishedAt": "2026-12-01T17:26:12.000Z",
       "timestamp": 1796145972000,
-      "score": 2.535,
-      "clusterId": "t8",
+      "score": 1.549,
+      "clusterId": "t48",
       "cluster": 1,
       "companies": [
         {
           "name": "Relation Insurance",
           "slug": "relation-insurance"
-        }
-      ]
-    },
-    {
-      "title": "Milliman launches Forward-Deployed Actuary model for agentic AI in insurance",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmR5U2ExT2dUdEhCNGJWbENIUXpLUmFDcnYwc2RadE93MmxhaXJwQUsxci16U29hdXFPNFNuUmlLSHZ1dzVTbWFNeVJNOWNDMEp4bmJ5SGxJNmNyelRiY1IwMTFKNG92Vlg4ZTlVbFhqRmhtYUo1ejIwSlVIZjgxbnZZRlprX3FvbDZGVEstRERFUTlOcjYxR0pWUDFYZkhhdmNZOEt3?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "AI & Automation",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-12-01T17:11:09.000Z",
-      "timestamp": 1796145069000,
-      "native": true,
-      "score": 2.719,
-      "clusterId": "t9",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Milliman",
-          "slug": "milliman"
-        }
-      ]
-    },
-    {
-      "title": "Coventry Expands LILY Funding Program to $1.25 Billion in Life Insurance-Backed Financing",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZEFOVXhRdFF6OGFDYnotUzk2ekZob3BQaVpkdEg1Y0JKNzkwdkNiRVNSVUpKdWRiMDE0R0VFZ0dvT21XdlBvU0w3c1JRWFlrbUdES3AwMkRURTdIMFZySE40aV9RUVJGdGJoRG16N2JScTdQQW1qQ2gtbGV4ZWRvYVBEVVdMV2pQTFgtZ0tiaWlNU214cTRHb05iLXZzSHRrODlra3dEYXBPMnVqRFd2ZURqOVF2WjJUeG1HRzUzekJRb2VHcFg0elBZR3BaeXNtd0Fwanl3dzJBWU00ZDdN?oc=5",
-      "source": "StreetInsider",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "Health & Life"
-      ],
-      "publishedAt": "2026-12-01T16:48:39.000Z",
-      "timestamp": 1796143719000,
-      "native": true,
-      "score": 2.095,
-      "clusterId": "t10",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Coventry",
-          "slug": "coventry"
         }
       ]
     },
@@ -397,31 +1235,10 @@
       "publishedAt": "2026-12-01T16:44:41.000Z",
       "timestamp": 1796143481000,
       "native": true,
-      "score": 2.491,
-      "clusterId": "t11",
+      "score": 1.533,
+      "clusterId": "t49",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "Demex adds Bill Churney and Barney Schauble to Advisory Board",
-      "link": "https://www.reinsurancene.ws/demex-adds-bill-churney-and-barney-schauble-to-advisory-board/",
-      "source": "Reinsurance News",
-      "summary": "Demex, a technology-enabled reinsurance MGA, has announced the additions of Bill Churney and Barney Schauble to its Advisory Board. Demex is a risk analytics and calculation agent that partners with reinsurance brokers…",
-      "tags": [
-        "Partnerships",
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-12-01T16:30:26.000Z",
-      "timestamp": 1796142626000,
-      "score": 2.476,
-      "clusterId": "t12",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Demex",
-          "slug": "demex"
-        }
-      ]
     },
     {
       "title": "AI fraud platform Veridox raises £5m seed funding",
@@ -436,36 +1253,13 @@
       "publishedAt": "2026-12-01T16:24:31.000Z",
       "timestamp": 1796142271000,
       "native": true,
-      "score": 1.67,
-      "clusterId": "t13",
+      "score": 0.726,
+      "clusterId": "t50",
       "cluster": 1,
       "companies": [
         {
           "name": "Veridox",
           "slug": "veridox"
-        }
-      ]
-    },
-    {
-      "title": "Introducing HODLife",
-      "link": "https://coverager.com/introducing-hodlife/",
-      "source": "Coverager",
-      "summary": "HODLife joins Meanwhile and Anthea in an emerging segment of Bermuda-based life insurers offering cryptocurrency-denominated insurance products.",
-      "tags": [
-        "M&A",
-        "Product & Launches",
-        "Health & Life"
-      ],
-      "publishedAt": "2026-12-01T16:04:53.000Z",
-      "timestamp": 1796141093000,
-      "native": true,
-      "score": 2.45,
-      "clusterId": "t14",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "HODLife",
-          "slug": "hodlife"
         }
       ]
     },
@@ -480,8 +1274,8 @@
       "publishedAt": "2026-12-01T15:56:07.000Z",
       "timestamp": 1796140567000,
       "native": true,
-      "score": 2.441,
-      "clusterId": "t15",
+      "score": 1.516,
+      "clusterId": "t51",
       "cluster": 1,
       "companies": []
     },
@@ -497,8 +1291,8 @@
       "publishedAt": "2026-12-01T15:31:18.000Z",
       "timestamp": 1796139078000,
       "native": true,
-      "score": 1.617,
-      "clusterId": "t16",
+      "score": 0.707,
+      "clusterId": "t52",
       "cluster": 1,
       "companies": [
         {
@@ -516,55 +1310,6 @@
       ]
     },
     {
-      "title": "Balance Partners increases Skyline E&S property programme capacity to $25m",
-      "link": "https://www.reinsurancene.ws/balance-partners-increases-skyline-es-property-programme-capacity-to-25m/",
-      "source": "Reinsurance News",
-      "summary": "Balance Partners, a specialist Managing General Underwriter (MGU) operating in the commercial and specialty insurance market, has increased the underwriting capacity available through its Skyline E&S property programme…",
-      "tags": [
-        "Partnerships",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-12-01T15:00:10.000Z",
-      "timestamp": 1796137210000,
-      "score": 3.187,
-      "clusterId": "t17",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Balance Partners",
-          "slug": "balance-partners"
-        },
-        {
-          "name": "Skyline",
-          "slug": "skyline"
-        }
-      ]
-    },
-    {
-      "title": "American Family Completes $1.2B Buy of Bowhead Specialty",
-      "link": "https://www.insurancejournal.com/news/national/2026/12/01/894080.htm",
-      "source": "Insurance Journal",
-      "summary": "American Family Mutual Insurance Co. said it has completed the acquisition of specialty insurer Bowhead Specialty Holdings for about $1.2 billion in cash. Bowhead shareholders receive an amount in cash, without…",
-      "tags": [
-        "M&A"
-      ],
-      "publishedAt": "2026-12-01T14:52:56.000Z",
-      "timestamp": 1796136776000,
-      "score": 2.38,
-      "clusterId": "t18",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "American Family",
-          "slug": "american-family"
-        },
-        {
-          "name": "Bowhead Specialty",
-          "slug": "bowhead-specialty"
-        }
-      ]
-    },
-    {
       "title": "Granto secures angel funding to scale AI surety platform",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjd3X29BN0RiNV83c2laZEhjYkFWZmRsbk8xVWVxM1NWeVlLc3ZhMV8wRGNwdHRHaVhhaWh3aDYtWWJfd202ZUpmX2xHVl9mTk51Z3o2VkdmTDhCaGJXM2EtTDNOdWRMOWlKTW9RaVQ2VVBhZjVWWFlZZUI4YUdVZG5uMW1RNjZqWkZQa0FpQkFaNUxaN3c?oc=5",
       "source": "FinTech Global",
@@ -576,8 +1321,8 @@
       "publishedAt": "2026-12-01T14:49:47.000Z",
       "timestamp": 1796136587000,
       "native": true,
-      "score": 2.377,
-      "clusterId": "t19",
+      "score": 1.492,
+      "clusterId": "t53",
       "cluster": 1,
       "companies": [
         {
@@ -587,137 +1332,36 @@
       ]
     },
     {
-      "title": "Empower forms investment and insurance unit, opens search for president",
-      "link": "https://coverager.com/empower-forms-investment-and-insurance-unit-opens-search-for-president/",
-      "source": "Coverager",
-      "summary": "It will also develop and sell Empower's own investment and insurance products through Workplace Solutions and Personal Wealth.",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-01T14:48:33.000Z",
-      "timestamp": 1796136513000,
-      "native": true,
-      "score": 2.375,
-      "clusterId": "t20",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Empower",
-          "slug": "empower"
-        }
-      ]
-    },
-    {
-      "title": "Markel launches AI agent for marine war underwriting",
-      "link": "https://coverager.com/markel-launches-ai-agent-for-marine-war-underwriting/",
-      "source": "Coverager",
-      "summary": "The agent pulls vessel and voyage details, flags relevant policy terms, preps compliance checks and gathers supporting documents.",
-      "tags": [
-        "Product & Launches",
-        "AI & Automation",
-        "Claims & Underwriting",
-        "Regulation"
-      ],
-      "publishedAt": "2026-12-01T14:39:53.000Z",
-      "timestamp": 1796135993000,
-      "native": true,
-      "score": 3.067,
-      "clusterId": "t3",
-      "cluster": 4,
-      "companies": [
-        {
-          "name": "Markel",
-          "slug": "markel"
-        }
-      ]
-    },
-    {
-      "title": "Clearcover Positions Leadership Team for New Era of Growth; Names Jennifer Kemp President and Jennifer Crutchfield Chief Legal Officer",
-      "link": "https://coverager.com/clearcover-positions-leadership-team-for-new-era-of-growth-names-jennifer-kemp-president-and-jennifer-crutchfield-chief-legal-officer/",
-      "source": "Coverager",
-      "summary": "The insurtech also named Adam David VP of insurance product and distribution as it expands AI across claims, underwriting and policy operations.",
-      "tags": [
-        "AI & Automation",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-12-01T14:39:09.000Z",
-      "timestamp": 1796135949000,
-      "native": true,
-      "score": 2.366,
-      "clusterId": "t21",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Clearcover",
-          "slug": "clearcover"
-        }
-      ]
-    },
-    {
-      "title": "Markel launches AI-powered Marine War Breach Agent to keep global trade moving",
-      "link": "https://www.reinsurancene.ws/markel-launches-ai-powered-marine-war-breach-agent-to-keep-global-trade-moving/",
-      "source": "Reinsurance News",
-      "summary": "Markel Insurance, the insurance operation within Markel Group Inc., has launched its new AI-powered Marine War Breach Agent, aimed at helping keep global trade moving through high-risk regions. Geopolitical tensions…",
-      "tags": [
-        "Product & Launches",
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-12-01T14:00:55.000Z",
-      "timestamp": 1796133655000,
-      "score": 3.031,
-      "clusterId": "t3",
-      "cluster": 4,
-      "companies": [
-        {
-          "name": "Markel",
-          "slug": "markel"
-        }
-      ]
-    },
-    {
-      "title": "Majesco Recognized for Completeness of Vision and Ability to Execute in the 2026 Gartner® Magic Quadrant™ for SaaS P&C Insurance Core Platforms",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNUzR0SWVuWGJkZ3VTTHVLTVk5emJnUkFNU0JublJxcnh0TEZHVE9LY2g5QlhEdUNKYm04d2p3SnJ0ZkxwTkZtR0JuTjkzLWw2bFdVTDN4NDdTN3Y1NEVPSlZ6LWtPUVBjRE1ZbkZKd2x4ZHRwc3MtTmE3RDhyTUZaTktPcHpXa0d3VU9NOGRrUkNWZzF1U1RYdkgwNVFDNDV2czJjaXk2TC1fcU9ac3pSaThBLUFTUUZWOUY0a0xiWndWQmRUdW91OFYzeU13LUE0dm1aZEh5UmtfRGZQVUxkM2llVEZ0ZW91WUpZU2sySEVCbTFfWFFILUd1WkxhOTNyZENyMjh1UmJVcFhOdzM3TnNIZV8tNFV2ZnhHazJTcGpPanM?oc=5",
-      "source": "Business Wire",
+      "title": "Digital Claims Satisfaction Rises Across Insurance Industry",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdFZEOHFiRTZHeHRXWE14MGZYQjFrUlBxTHA3ZUotTWZlTElmWF9jRXFwM3VTY3FrRTl2SlRNSVZnSkRJaUFLbHY0MnBBZGVPZEVqaHJLTFRST29rSW5NU2IwampNMWYybmh1b3pfc2VmN3I4T3NZT3k0eFNTbUhRaFVsRjQ2NG9qTXN2dg?oc=5",
+      "source": "Wisevoter",
       "summary": "",
       "tags": [
-        "Property & Cat"
+        "Claims & Underwriting"
       ],
-      "publishedAt": "2026-12-01T14:00:00.000Z",
-      "timestamp": 1796133600000,
+      "publishedAt": "2026-12-01T14:49:37.000Z",
+      "timestamp": 1796136577000,
       "native": true,
-      "score": 0.13,
-      "clusterId": "t22",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Majesco",
-          "slug": "majesco"
-        },
-        {
-          "name": "Gartner",
-          "slug": "gartner"
-        }
-      ]
+      "score": 0.992,
+      "clusterId": "t47",
+      "cluster": 2,
+      "companies": []
     },
     {
-      "title": "Marsh and Ministry of Defence launch UK Defence Insurance Forum",
-      "link": "https://www.reinsurancene.ws/marsh-and-ministry-of-defence-launch-uk-defence-insurance-forum/",
-      "source": "Reinsurance News",
-      "summary": "Global professional services firm Marsh, supported by the UK’s Ministry of Defence (MoD), has launched a new initiative, the UK Defence Insurance Forum at the Defence Investment Summit. The Forum is an industry-led…",
+      "title": "2026 U.S. Claims Digital Experience Study",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOend4MktTWldFWHNWZTR3M1BCZ1UzM0ZaMlRoYjlpbUJaZTVVLUhSU0U3ZVB6LVdLSlVab20wRnRzX29oWF8xa3JhMUFybW1ZZnc3NkxoaHFSQ2ZYWldRNzN2SHhfeUVtaWdLanZMeGxlOFNDX1JIWHA0R0lsaEtBZ0J5WnpwQktCaXZ2YW1lNFFLQ2s?oc=5",
+      "source": "JD Power",
+      "summary": "",
       "tags": [
-        "Product & Launches"
+        "Claims & Underwriting"
       ],
-      "publishedAt": "2026-12-01T13:00:54.000Z",
-      "timestamp": 1796130054000,
-      "score": 2.476,
-      "clusterId": "t23",
+      "publishedAt": "2026-12-01T13:00:00.000Z",
+      "timestamp": 1796130000000,
+      "native": true,
+      "score": 0.456,
+      "clusterId": "t54",
       "cluster": 1,
-      "companies": [
-        {
-          "name": "Marsh",
-          "slug": "marsh"
-        }
-      ]
+      "companies": []
     },
     {
       "title": "A $27 million plan to disrupt the insurance industry",
@@ -730,46 +1374,8 @@
       "publishedAt": "2026-12-01T12:00:01.000Z",
       "timestamp": 1796126401000,
       "native": true,
-      "score": 1.824,
-      "clusterId": "t24",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Belgian InsurTech Inqase raises €1m to expand cyber insurance business",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSDVOZU94enFfUTAwVk5UZjVaMnJZdG5wQXExZlV0M253Y19nb2JYOVhuTGtHN0pzM2N2TTFDTHlzbURwcjhVS1VFQUlwT2RKNlF0T1hyNUJDS0FQck9vdEU2cEl6OWwxMjRCYnZZcDFTTkpCQ3JfTjFRbXpTT2w4SHF5YjVKNWVvV1dFanJwQTVubFhmVk8wMm1qV2hvdUdCeFdDRmxCVjhOVXdoTnc?oc=5",
-      "source": "IBS Intelligence",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "Cyber"
-      ],
-      "publishedAt": "2026-12-01T11:54:50.000Z",
-      "timestamp": 1796126090000,
-      "native": true,
-      "score": 1.419,
-      "clusterId": "t25",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Inqase",
-          "slug": "inqase"
-        }
-      ]
-    },
-    {
-      "title": "How insurers and insurtechs can tackle AI-era talent gaps",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcUNYOFlIV3l6cnVaTjRwZFhvcUFocXFEZ3llSjZwVVRaOFg1TXNIQUtfVUE2eGNFMjB1dUhkM3QyeTVGcmNiVWVFT2xVR1Y2eDkzU2g0bERhWkNKVXNjYkRaQzhmN2J1dFlOSnpscmZBMGwyckVueTlna1FocEhvb3EyM3dhMVNURXpVNjNR?oc=5",
-      "source": "Digital Insurance",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-12-01T11:00:00.000Z",
-      "timestamp": 1796122800000,
-      "native": true,
-      "score": 2.174,
-      "clusterId": "t26",
+      "score": 1.038,
+      "clusterId": "t55",
       "cluster": 1,
       "companies": []
     },
@@ -784,8 +1390,8 @@
       "publishedAt": "2026-12-01T10:10:25.000Z",
       "timestamp": 1796119825000,
       "native": true,
-      "score": 2.134,
-      "clusterId": "t27",
+      "score": 1.406,
+      "clusterId": "t56",
       "cluster": 1,
       "companies": [
         {
@@ -810,35 +1416,10 @@
       ],
       "publishedAt": "2026-12-01T10:08:35.000Z",
       "timestamp": 1796119715000,
-      "score": 2.132,
-      "clusterId": "t28",
+      "score": 1.405,
+      "clusterId": "t57",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "ISI Names Former Duck Creek Global Head of Engineering Jennifer Armstrong as CTO, Adds CFO Andrew Parker to Leadership Team",
-      "link": "https://www.carriermanagement.com/news/2026/12/01/294363.htm",
-      "source": "Carrier Management",
-      "summary": "Appointments bring decades of insurance technology and finance expertise to help insurers and MGAs streamline their unique operations and launch products faster TORONTO, ON – December 1, 2026 – ISI (Insurance Systems…",
-      "tags": [
-        "Product & Launches",
-        "Leadership"
-      ],
-      "publishedAt": "2026-12-01T10:00:29.000Z",
-      "timestamp": 1796119229000,
-      "score": 2.126,
-      "clusterId": "t29",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "ISI",
-          "slug": "isi"
-        },
-        {
-          "name": "Duck Creek",
-          "slug": "duck-creek"
-        }
-      ]
     },
     {
       "title": "Insurance moves: King Risk Partners, Coface",
@@ -851,8 +1432,8 @@
       ],
       "publishedAt": "2026-12-01T09:48:04.000Z",
       "timestamp": 1796118484000,
-      "score": 2.316,
-      "clusterId": "t30",
+      "score": 1.599,
+      "clusterId": "t58",
       "cluster": 1,
       "companies": [
         {
@@ -877,9 +1458,9 @@
       "publishedAt": "2026-12-01T08:27:55.000Z",
       "timestamp": 1796113675000,
       "native": true,
-      "score": 2.056,
-      "clusterId": "t31",
-      "cluster": 3,
+      "score": 1.378,
+      "clusterId": "t59",
+      "cluster": 2,
       "companies": [
         {
           "name": "Igloo",
@@ -902,8 +1483,8 @@
       ],
       "publishedAt": "2026-11-30T23:35:00.000Z",
       "timestamp": 1796081700000,
-      "score": 1.729,
-      "clusterId": "t32",
+      "score": 1.261,
+      "clusterId": "t60",
       "cluster": 1,
       "companies": [
         {
@@ -923,8 +1504,8 @@
       "publishedAt": "2026-11-30T21:05:00.000Z",
       "timestamp": 1796072700000,
       "native": true,
-      "score": 0.657,
-      "clusterId": "t33",
+      "score": 0.235,
+      "clusterId": "t61",
       "cluster": 1,
       "companies": [
         {
@@ -947,8 +1528,8 @@
       ],
       "publishedAt": "2026-11-30T19:51:08.000Z",
       "timestamp": 1796068268000,
-      "score": 1.624,
-      "clusterId": "t34",
+      "score": 1.223,
+      "clusterId": "t62",
       "cluster": 1,
       "companies": [
         {
@@ -969,8 +1550,8 @@
       "publishedAt": "2026-11-30T18:45:44.000Z",
       "timestamp": 1796064344000,
       "native": true,
-      "score": 1.597,
-      "clusterId": "t35",
+      "score": 1.213,
+      "clusterId": "t63",
       "cluster": 1,
       "companies": [
         {
@@ -980,54 +1561,8 @@
       ]
     },
     {
-      "title": "Insurtech Igloo acquires Democrance to target $450 mn insurance SaaS market in MENA",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6eHVsUDBuM3kwMUVsb202MDNLd3hVbGlHMVQxa1VCSFhnLU1XRWVDU1FfaTFpbXV1Wk1jTzFqYW9YbGdqOEo1X2x1T3hyaGl1UFdVS3YxN1lJS0FuZjJxYWNETlRMT1VmT3FGQzV5aw?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "M&A"
-      ],
-      "publishedAt": "2026-11-30T18:10:43.000Z",
-      "timestamp": 1796062243000,
-      "native": true,
-      "score": 2.082,
-      "clusterId": "t36",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Igloo",
-          "slug": "igloo"
-        },
-        {
-          "name": "Democrance",
-          "slug": "democrance"
-        }
-      ]
-    },
-    {
-      "title": "People Moves: Church Mutual Names Dundarawy as Chief Information Officer",
-      "link": "https://www.insurancejournal.com/news/midwest/2026/11/30/893984.htm",
-      "source": "Insurance Journal",
-      "summary": "Church Mutual Insurance Company has named Amr Dundarawy chief information officer. Dundarawy will lead the company’s information technology strategy and operations, advancing technology capabilities to support its…",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-30T17:48:27.000Z",
-      "timestamp": 1796060907000,
-      "score": 1.573,
-      "clusterId": "t37",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Church Mutual",
-          "slug": "church-mutual"
-        }
-      ]
-    },
-    {
-      "title": "Insurance Business reveals the Fast 50 leading group benefits brokerages",
-      "link": "https://www.insurancebusinessmag.com/us/news/benefits/insurance-business-reveals-the-fast-50-leading-group-benefits-brokerages-599319.aspx",
+      "title": "Insurance Business reveals the Top 50 group benefits brokerages",
+      "link": "https://www.insurancebusinessmag.com/us/news/benefits/insurance-business-reveals-the-top-50-group-benefits-brokerages-599319.aspx",
       "source": "Insurance Business",
       "summary": "New report ranks the 50 largest US group benefits brokerages by Department of Labor premium data",
       "tags": [
@@ -1035,10 +1570,31 @@
       ],
       "publishedAt": "2026-11-30T16:57:21.000Z",
       "timestamp": 1796057841000,
-      "score": 1.553,
-      "clusterId": "t38",
+      "score": 1.198,
+      "clusterId": "t64",
       "cluster": 1,
       "companies": []
+    },
+    {
+      "title": "Why Bdeo is betting on the connected insurance lifecycle",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZk9Bc0tNVFNUcl9zNVVPV284MEY2TmZ0MmVTTEUtU3J5eWhuLVRGZnQ4RF9BYlQwcEd4YzNHckZ6bjlydkQxS0N0OXZYcmdHUjV3YzVpVEdjOGJYaHAzNFNabEJCUm1vZU1DWktiRE9GTWI4MWdkNVg2Tlg2QXNuZnF3SEFfVEJHeGJmWldFaVJzazdzclE?oc=5",
+      "source": "FinTech Global",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-11-30T16:51:53.000Z",
+      "timestamp": 1796057513000,
+      "native": true,
+      "score": 1.197,
+      "clusterId": "t65",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Bdeo",
+          "slug": "bdeo"
+        }
+      ]
     },
     {
       "title": "INSURTECH KEYNOTE SPEAKER ON AI, TECHNOLOGY, INSURANCE AND MORE",
@@ -1051,8 +1607,8 @@
       "publishedAt": "2026-11-30T16:36:08.000Z",
       "timestamp": 1796056568000,
       "native": true,
-      "score": 0.545,
-      "clusterId": "t39",
+      "score": 0.195,
+      "clusterId": "t66",
       "cluster": 1,
       "companies": []
     },
@@ -1066,53 +1622,10 @@
       ],
       "publishedAt": "2026-11-30T16:28:55.000Z",
       "timestamp": 1796056135000,
-      "score": 1.543,
-      "clusterId": "t40",
+      "score": 1.194,
+      "clusterId": "t67",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "SEADRIF launches Philippine disaster insurance policies combining parametric and modelled loss triggers",
-      "link": "https://www.artemis.bm/news/seadrif-launches-philippine-disaster-insurance-policies-combining-parametric-and-modelled-loss-triggers/?utm_source=rss&utm_medium=rss&utm_campaign=seadrif-launches-philippine-disaster-insurance-policies-combining-parametric-and-modelled-loss-triggers",
-      "source": "Artemis",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-11-30T12:50:24.000Z",
-      "timestamp": 1796043024000,
-      "score": 1.666,
-      "clusterId": "t41",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "SEADRIF",
-          "slug": "seadrif"
-        }
-      ]
-    },
-    {
-      "title": "Granto raises $431K to put AI on insurance contracts",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZnMwY0s0YVNSVG5FdE00eU5zc2E2YmNpVXBCQTlXdVZNdHhRaTh3N1pQSzNrS2dLbEV2cG5IaWVadkJVczdhQUZBRjczQ0tEWWlsUzZIdjhrdlEzdk9fY2tla2dmdFlxRmhRbWV1T1VQNUd1MUc2bmd0LVlhcnA0eDlDMWNGRU1RY0NycVFB?oc=5",
-      "source": "Dealroom",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-30T11:45:12.000Z",
-      "timestamp": 1796039112000,
-      "native": true,
-      "score": 1.245,
-      "clusterId": "t42",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Granto",
-          "slug": "granto"
-        }
-      ]
     },
     {
       "title": "Thanksgiving storms raise risk of uninsured commercial losses",
@@ -1124,14 +1637,14 @@
       ],
       "publishedAt": "2026-11-30T11:25:23.000Z",
       "timestamp": 1796037923000,
-      "score": 1.639,
-      "clusterId": "t43",
+      "score": 1.357,
+      "clusterId": "t68",
       "cluster": 1,
       "companies": []
     },
     {
       "title": "Igloo buys Democrance to unlock Gulf embedded insurance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbl9TMXRRS3VJRHZOeUl4Q1VIT3pkdWZsc1Jfdml5c1VsSGxvVG5KeVBYbE5Da3h5QldpN0QtUlpiNDBaX0FYcmlPVHBRRDVETE5CMk1LQ3BMR05vblVqYVFBRkpMakdZbEpmZlQxMS14QzFTV3R6RXRKbmxQUjJCc3J2QWNQMXBzdzY0MDRzTlJLUzVJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQTHotTVdiVks5U1NqRkhTSGRtVjBOeWpzUHROVEFQZ3ZQWGRUREpKZWxEWmdfR0RnemF5WHhaSXhTbGZONUtnMmhERlVoX3V5RGZGQTRnY2pOcXd0NWQzZEt2TEkwYU05TVlpck92aFVuV2E0MnFYcThoYUNBVDI0eXZlWjhoOGZJX1NxajluUE1kbnBvVVJ4bVNxZDY0cnlWLVlrMkphQmhoX1Y1ZThiV2czYy1fd1Y3TUNVeU0xWW5waFdZT1JXWG91bEhBazhwSTdIT28zMkFqdmR2YkxaRTNwdHRqelN3OEV2NE1UUDlWeDM1MmRNaDdEc3VubzRnaGd1M0xkOVNuektJc2Yxa3ZPcUlhUVlD?oc=5",
       "source": "FinTech Global",
       "summary": "",
       "tags": [
@@ -1141,8 +1654,8 @@
       "publishedAt": "2026-11-30T11:15:44.000Z",
       "timestamp": 1796037344000,
       "native": true,
-      "score": 1.436,
-      "clusterId": "t44",
+      "score": 1.156,
+      "clusterId": "t69",
       "cluster": 1,
       "companies": [
         {
@@ -1165,8 +1678,8 @@
       ],
       "publishedAt": "2026-11-30T11:05:29.000Z",
       "timestamp": 1796036729000,
-      "score": 1.433,
-      "clusterId": "t45",
+      "score": 1.155,
+      "clusterId": "t70",
       "cluster": 1,
       "companies": []
     },
@@ -1181,8 +1694,8 @@
       "publishedAt": "2026-11-30T11:00:00.000Z",
       "timestamp": 1796036400000,
       "native": true,
-      "score": 1.432,
-      "clusterId": "t46",
+      "score": 1.154,
+      "clusterId": "t71",
       "cluster": 1,
       "companies": []
     },
@@ -1196,8 +1709,8 @@
       ],
       "publishedAt": "2026-11-30T10:38:26.000Z",
       "timestamp": 1796035106000,
-      "score": 0.425,
-      "clusterId": "t47",
+      "score": 0.152,
+      "clusterId": "t72",
       "cluster": 1,
       "companies": []
     },
@@ -1211,8 +1724,8 @@
       ],
       "publishedAt": "2026-11-30T10:35:00.000Z",
       "timestamp": 1796034900000,
-      "score": 0.424,
-      "clusterId": "t48",
+      "score": 0.152,
+      "clusterId": "t73",
       "cluster": 1,
       "companies": [
         {
@@ -1231,8 +1744,8 @@
       ],
       "publishedAt": "2026-11-30T10:33:47.000Z",
       "timestamp": 1796034827000,
-      "score": 0.424,
-      "clusterId": "t49",
+      "score": 0.152,
+      "clusterId": "t74",
       "cluster": 1,
       "companies": []
     },
@@ -1247,8 +1760,8 @@
       ],
       "publishedAt": "2026-11-30T09:22:25.000Z",
       "timestamp": 1796030545000,
-      "score": 0.403,
-      "clusterId": "t50",
+      "score": 0.144,
+      "clusterId": "t75",
       "cluster": 1,
       "companies": [
         {
@@ -1273,8 +1786,8 @@
       ],
       "publishedAt": "2026-11-30T07:21:00.000Z",
       "timestamp": 1796023260000,
-      "score": 0.371,
-      "clusterId": "t51",
+      "score": 0.133,
+      "clusterId": "t76",
       "cluster": 1,
       "companies": []
     },
@@ -1288,8 +1801,8 @@
       ],
       "publishedAt": "2026-11-30T01:40:22.000Z",
       "timestamp": 1796002822000,
-      "score": 0.493,
-      "clusterId": "t52",
+      "score": 0.305,
+      "clusterId": "t77",
       "cluster": 1,
       "companies": []
     },
@@ -1305,8 +1818,8 @@
       "publishedAt": "2026-11-29T15:19:20.000Z",
       "timestamp": 1795965560000,
       "native": true,
-      "score": 0.19,
-      "clusterId": "t53",
+      "score": 0.068,
+      "clusterId": "t78",
       "cluster": 1,
       "companies": [
         {
@@ -1327,8 +1840,8 @@
       "publishedAt": "2026-11-28T14:29:53.000Z",
       "timestamp": 1795876193000,
       "native": true,
-      "score": 1.068,
-      "clusterId": "t54",
+      "score": 1.024,
+      "clusterId": "t79",
       "cluster": 1,
       "companies": []
     },
@@ -1343,8 +1856,8 @@
       "publishedAt": "2026-11-27T20:30:10.000Z",
       "timestamp": 1795811410000,
       "native": true,
-      "score": 1.032,
-      "clusterId": "t55",
+      "score": 1.011,
+      "clusterId": "t80",
       "cluster": 1,
       "companies": []
     },
@@ -1360,40 +1873,13 @@
       "publishedAt": "2026-11-27T17:29:19.000Z",
       "timestamp": 1795800559000,
       "native": true,
-      "score": 1.028,
-      "clusterId": "t56",
+      "score": 1.01,
+      "clusterId": "t81",
       "cluster": 1,
       "companies": [
         {
           "name": "Sixfold",
           "slug": "sixfold"
-        }
-      ]
-    },
-    {
-      "title": "PartnerRe and New York Life expand AI use in insurance underwriting",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeG5OVHpURHZQUjB0YTl6QkRWNGp6cmExSl90aExGVTEyY0xtLWM5THViRk5ZR2lxR3RVWmZxMWFyS0NTT2hwQjU3dGFmTGJaWDRwRy0tdUtVZUM2eVoyWTNnY0FaN19tSkk3eVpucEpUVVN3OXVOWExwYkg3YlhoalNRRE9qbGZmYVNENkQ3MnBSNW5rRG5xdENB?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Partnerships",
-        "AI & Automation",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-11-27T17:19:19.000Z",
-      "timestamp": 1795799959000,
-      "native": true,
-      "score": 1.228,
-      "clusterId": "t57",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "PartnerRe",
-          "slug": "partnerre"
-        },
-        {
-          "name": "New York Life",
-          "slug": "new-york-life"
         }
       ]
     },
@@ -1408,8 +1894,8 @@
       "publishedAt": "2026-11-27T17:14:19.000Z",
       "timestamp": 1795799659000,
       "native": true,
-      "score": 1.028,
-      "clusterId": "t58",
+      "score": 1.01,
+      "clusterId": "t82",
       "cluster": 1,
       "companies": [
         {
@@ -1432,8 +1918,8 @@
       ],
       "publishedAt": "2026-11-27T15:44:39.000Z",
       "timestamp": 1795794279000,
-      "score": 1.026,
-      "clusterId": "t59",
+      "score": 1.009,
+      "clusterId": "t83",
       "cluster": 1,
       "companies": []
     },
@@ -1448,8 +1934,8 @@
       "publishedAt": "2026-11-27T13:58:47.000Z",
       "timestamp": 1795787927000,
       "native": true,
-      "score": 1.024,
-      "clusterId": "t60",
+      "score": 1.009,
+      "clusterId": "t84",
       "cluster": 1,
       "companies": [
         {
@@ -1457,6 +1943,22 @@
           "slug": "napo"
         }
       ]
+    },
+    {
+      "title": "BMO Earns Industry Recognition for AI-Powered Innovation Across Banking and Insurance With 17 Awards",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOeTdBQ2N3WWxlemE3YzRIQ0MtYWgtQ200NW1IS2dyQjRFMWJIVlJrNkhGZ0xXSVdIRjI0VjlUeVR4bG1LLUJFcXRibmVqUjdmTElrcEh2cU9oUU9qWnY5T3FzWGtYV1IzX3RGQ2Y5R2NTLXEzTXZ5aThpV2hyam9BQlJBZXdGRnpvN0YtNEg3WmZTZmUwVDlDX2daX0N5dURDQVNmOFdkaWtwMUNIRXZ5QzZvSTZ3NFlsYlc2Ni1zNEZ0OFVzaVFybEFtRzhEVklzZ1E?oc=5",
+      "source": "BMO",
+      "summary": "",
+      "tags": [
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-11-27T13:04:58.000Z",
+      "timestamp": 1795784698000,
+      "native": true,
+      "score": 0.008,
+      "clusterId": "t85",
+      "cluster": 1,
+      "companies": []
     },
     {
       "title": "£1.08 in claims for every £1 of premium: can insurers afford a pricing gap?",
@@ -1468,8 +1970,8 @@
       ],
       "publishedAt": "2026-11-27T10:23:36.000Z",
       "timestamp": 1795775016000,
-      "score": 0.021,
-      "clusterId": "t61",
+      "score": 0.007,
+      "clusterId": "t86",
       "cluster": 1,
       "companies": []
     },
@@ -1484,8 +1986,8 @@
       "publishedAt": "2026-11-27T10:15:09.000Z",
       "timestamp": 1795774509000,
       "native": true,
-      "score": 1.521,
-      "clusterId": "t62",
+      "score": 1.007,
+      "clusterId": "t87",
       "cluster": 1,
       "companies": [
         {
@@ -1510,8 +2012,8 @@
       "publishedAt": "2026-11-27T06:07:23.000Z",
       "timestamp": 1795759643000,
       "native": true,
-      "score": 1.018,
-      "clusterId": "t63",
+      "score": 1.006,
+      "clusterId": "t88",
       "cluster": 1,
       "companies": [
         {
@@ -1532,8 +2034,8 @@
       "publishedAt": "2026-11-26T18:48:16.000Z",
       "timestamp": 1795718896000,
       "native": true,
-      "score": 0.811,
-      "clusterId": "t64",
+      "score": 0.804,
+      "clusterId": "t89",
       "cluster": 1,
       "companies": [
         {
@@ -1554,8 +2056,8 @@
       "publishedAt": "2026-11-26T16:43:18.000Z",
       "timestamp": 1795711398000,
       "native": true,
-      "score": 1.01,
-      "clusterId": "t65",
+      "score": 1.004,
+      "clusterId": "t90",
       "cluster": 1,
       "companies": []
     },
@@ -1573,8 +2075,8 @@
       "publishedAt": "2026-11-26T15:57:27.000Z",
       "timestamp": 1795708647000,
       "native": true,
-      "score": 1.21,
-      "clusterId": "t66",
+      "score": 1.203,
+      "clusterId": "t91",
       "cluster": 1,
       "companies": [
         {
@@ -1593,8 +2095,8 @@
       ],
       "publishedAt": "2026-11-26T14:03:35.000Z",
       "timestamp": 1795701815000,
-      "score": 1.509,
-      "clusterId": "t67",
+      "score": 1.503,
+      "clusterId": "t92",
       "cluster": 2,
       "companies": []
     },
@@ -1608,8 +2110,8 @@
       ],
       "publishedAt": "2026-11-26T14:03:35.000Z",
       "timestamp": 1795701815000,
-      "score": 0.509,
-      "clusterId": "t67",
+      "score": 0.503,
+      "clusterId": "t92",
       "cluster": 2,
       "companies": []
     },
@@ -1624,9 +2126,9 @@
       "publishedAt": "2026-11-26T13:05:21.000Z",
       "timestamp": 1795698321000,
       "native": true,
-      "score": 2.509,
-      "clusterId": "t31",
-      "cluster": 3,
+      "score": 2.003,
+      "clusterId": "t59",
+      "cluster": 2,
       "companies": [
         {
           "name": "Igloo",
@@ -1650,8 +2152,8 @@
       "publishedAt": "2026-11-26T11:44:02.000Z",
       "timestamp": 1795693442000,
       "native": true,
-      "score": 1.508,
-      "clusterId": "t68",
+      "score": 1.503,
+      "clusterId": "t93",
       "cluster": 1,
       "companies": [
         {
@@ -1675,8 +2177,8 @@
       ],
       "publishedAt": "2026-11-26T10:29:13.000Z",
       "timestamp": 1795688953000,
-      "score": 0.008,
-      "clusterId": "t69",
+      "score": 0.003,
+      "clusterId": "t94",
       "cluster": 1,
       "companies": []
     },
@@ -1692,8 +2194,8 @@
       ],
       "publishedAt": "2026-11-26T10:22:25.000Z",
       "timestamp": 1795688545000,
-      "score": 0.008,
-      "clusterId": "t70",
+      "score": 0.003,
+      "clusterId": "t95",
       "cluster": 1,
       "companies": [
         {
@@ -1716,8 +2218,8 @@
       ],
       "publishedAt": "2026-11-26T10:17:23.000Z",
       "timestamp": 1795688243000,
-      "score": 0.008,
-      "clusterId": "t71",
+      "score": 0.003,
+      "clusterId": "t96",
       "cluster": 1,
       "companies": [
         {
@@ -1748,8 +2250,8 @@
       ],
       "publishedAt": "2026-11-26T09:00:00.000Z",
       "timestamp": 1795683600000,
-      "score": 0.207,
-      "clusterId": "t72",
+      "score": 0.203,
+      "clusterId": "t97",
       "cluster": 1,
       "companies": [
         {
@@ -1763,49 +2265,6 @@
       ]
     },
     {
-      "title": "Singapore's Igloo acquires Dubai insurtech Democrance to expand into Gulf",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMnJ4bnFnem4yVXdPMVBIT1JkREg0WUxteTc0cERKZS1iUDF3WjdKYy1ucVJCcVE3eFN0NjJXMDhPVWt3eXlqdm80Y1dyQlVadnNyWkx0bUhQb2NQQXFYd1ZxYVZfNlNaandlTm1HVGZLdDdRNl81MFlqOEExSGdlbV84eEp2cDJuX0ZTN2M0dWlMU2hFLTNLRXo0cGl0MTAwR0Rqc21YRlRvSXQ0R1RJMFhhbEd0LUU?oc=5",
-      "source": "TNGlobal",
-      "summary": "",
-      "tags": [
-        "M&A",
-        "Product & Launches"
-      ],
-      "publishedAt": "2026-11-26T05:58:42.000Z",
-      "timestamp": 1795672722000,
-      "native": true,
-      "score": 1.506,
-      "clusterId": "t31",
-      "cluster": 3,
-      "companies": [
-        {
-          "name": "Igloo",
-          "slug": "igloo"
-        },
-        {
-          "name": "Democrance",
-          "slug": "democrance"
-        }
-      ]
-    },
-    {
-      "title": "As AI And Robotic Surgery Advance, Is Health Insurance Keeping Pace?",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkRFVTRHQ0ZRLWprWjY0UXZtLUp5YkFsUjN6UXA4WEw2WDk5S0F3dTVwU1QzcWIwYkV2VUZfSVhrMi1PeDRSQ0dOdnM4UjlteHpVWFN5WTlYaTdMYjNvaWRhRlpKZEdBdzhfXzBTQUtidlpzczBnNDJkSGJ2THBQRWhmem1JWXVieWY0ZFZpUnJFbGhaQlZIWURrOVp3djZqTXo4bFRwc1ZtVFM1TzJ4WjB6SFp5QQ?oc=5",
-      "source": "BW Healthcare World",
-      "summary": "",
-      "tags": [
-        "AI & Automation",
-        "Health & Life"
-      ],
-      "publishedAt": "2026-11-26T05:14:58.000Z",
-      "timestamp": 1795670098000,
-      "native": true,
-      "score": 0.006,
-      "clusterId": "t73",
-      "cluster": 1,
-      "companies": []
-    },
-    {
       "title": "FNOL: where claims digital transformation starts, or stalls",
       "link": "https://www.insurancebusinessmag.com/uk/news/breaking-news/fnol-where-claims-digital-transformation-starts-or-stalls-598294.aspx",
       "source": "Insurance Business UK",
@@ -1815,97 +2274,26 @@
       ],
       "publishedAt": "2026-11-26T00:00:00.000Z",
       "timestamp": 1795651200000,
-      "score": 0.005,
-      "clusterId": "t74",
+      "score": 0.002,
+      "clusterId": "t98",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "MGA underwriting gets live carrier data and audit-ready guardrails",
-      "link": "https://www.insurancebusinessmag.com/us/news/technology/mga-underwriting-gets-live-carrier-data-and-auditready-guardrails-598852.aspx",
-      "source": "Insurance Business",
-      "summary": "Avoca Risk’s Anthony Dagostino on real-time data, AI triage and staying inside delegated authority",
-      "tags": [
-        "AI & Automation",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-11-25T17:02:59.000Z",
-      "timestamp": 1795626179000,
-      "score": 1.004,
-      "clusterId": "t75",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Grange Insurance cuts commercial quoting time in half for agents",
-      "link": "https://www.insurancebusinessmag.com/us/news/technology/grange-insurance-cuts-commercial-quoting-time-in-half-for-agents-598850.aspx",
-      "source": "Insurance Business",
-      "summary": "Incoming CEO Ryan Michel says appetite clarity drove Grange's digital transformation gains",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-25T16:59:18.000Z",
-      "timestamp": 1795625958000,
-      "score": 1.004,
-      "clusterId": "t76",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Grange Insurance",
-          "slug": "grange-insurance"
-        }
-      ]
     },
     {
       "title": "Submission intake is insurance transformation's biggest headache",
-      "link": "https://www.insurancebusinessmag.com/us/news/technology/submission-intake-is-insurance-transformations-biggest-headache-598845.aspx",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORmw0YzFQWndnOTRkZHNOZjM2QzFPSjhPa2Z2X29FV0NXMjZkdlVhdGF3b25VYllLb0xJSkEwUElRSThsVUc5Qno0elFKdFVNUl9VbFVQb19kUE05M0dxU1VYajVHdDA5SGhpZG9iTmJjUDVXQjJDMkZsTGZ5dGJSaXYxNk01NFJwaTV6N0NVNElvN2RRSDl6clcwc01kV0Fqb2lMYWo4OWdZZmxMYktUWHE4emFTWF9rX1hLLVlqblBwWFhSRWZXWTU2MA?oc=5",
       "source": "Insurance Business",
-      "summary": "Insurance leaders on why AI document ingestion is paying off first and where it still stalls",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-25T16:51:00.000Z",
-      "timestamp": 1795625460000,
-      "score": 1.004,
-      "clusterId": "t77",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Why the soft market and AI are raising the stakes for insurance marketing",
-      "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/why-the-soft-market-and-ai-are-raising-the-stakes-for-insurance-marketing-598835.aspx",
-      "source": "Insurance Business",
-      "summary": "IMCA chair Lorraine Jeckells connects brand investment with growth, recruitment and winning new business",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-25T16:24:11.000Z",
-      "timestamp": 1795623851000,
-      "score": 1.004,
-      "clusterId": "t78",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Ancileo launches digital platform for real-time travel insurance support",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOekFmdk56NlZ1WXBCZGs1YmQ4R2xKTnFIQmkxMzlUbHg0QmFNUVVReDlDcU1Mck1Zc1lkVHozUWdjdFIyc0YtWF83d0tyYV9CUkt0V3lONllPeDdfWDZFekFjMmRXYzVaeXdJVnM5Y2FDTmZFZk03TXVUeFlkWEFVX0FObGxFZnlZRi12RDZoMHBLSlhOUjNtMGRPOEkzSUgzZFE4?oc=5",
-      "source": "ITIJ",
       "summary": "",
       "tags": [
-        "Product & Launches"
+        "Industry"
       ],
-      "publishedAt": "2026-11-25T15:06:32.000Z",
-      "timestamp": 1795619192000,
+      "publishedAt": "2026-11-25T17:09:19.000Z",
+      "timestamp": 1795626559000,
       "native": true,
-      "score": 0.203,
-      "clusterId": "t79",
+      "score": 1.001,
+      "clusterId": "t99",
       "cluster": 1,
-      "companies": [
-        {
-          "name": "Ancileo",
-          "slug": "ancileo"
-        }
-      ]
+      "companies": []
     },
     {
       "title": "Applied Systems Acquires Insurtech Tailwind to Expand AI Automation",
@@ -1919,8 +2307,8 @@
       "publishedAt": "2026-11-25T14:06:14.000Z",
       "timestamp": 1795615574000,
       "native": true,
-      "score": 2.503,
-      "clusterId": "t80",
+      "score": 2.501,
+      "clusterId": "t100",
       "cluster": 3,
       "companies": [
         {
@@ -1944,45 +2332,15 @@
       "publishedAt": "2026-11-25T11:11:34.000Z",
       "timestamp": 1795605094000,
       "native": true,
-      "score": 1.103,
-      "clusterId": "t81",
-      "cluster": 2,
+      "score": 1.101,
+      "clusterId": "t101",
+      "cluster": 3,
       "companies": [
         {
           "name": "BCG",
           "slug": "bcg"
         }
       ]
-    },
-    {
-      "title": "Travel insurance will automate first, and commercial lines will be last: Survey",
-      "link": "https://www.insurancebusinessmag.com/us/news/travel/travel-insurance-will-automate-first-and-commercial-lines-will-be-last-survey-598766.aspx",
-      "source": "Insurance Business",
-      "summary": "GlobalData finds one line's data-driven model makes it uniquely ready for end-to-end AI, while commercial lines is furthest from it",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-25T11:02:24.000Z",
-      "timestamp": 1795604544000,
-      "score": 1.503,
-      "clusterId": "t82",
-      "cluster": 2,
-      "companies": []
-    },
-    {
-      "title": "Travel insurance will automate first, and commercial lines will be last",
-      "link": "https://www.insurancebusinessmag.com/uk/news/travel/travel-insurance-will-automate-first-and-commercial-lines-will-be-last-598767.aspx",
-      "source": "Insurance Business UK",
-      "summary": "GlobalData finds one line's data-driven model makes it uniquely ready for end-to-end AI, with commercial lines furthest from it",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-25T11:02:24.000Z",
-      "timestamp": 1795604544000,
-      "score": 0.503,
-      "clusterId": "t82",
-      "cluster": 2,
-      "companies": []
     },
     {
       "title": "India InsurTech funding stagnates at $120 million in 2025; 69% flows into distribution: Report",
@@ -1995,10 +2353,32 @@
       "publishedAt": "2026-11-25T09:50:15.000Z",
       "timestamp": 1795600215000,
       "native": true,
-      "score": 1.103,
-      "clusterId": "t81",
-      "cluster": 2,
+      "score": 1.601,
+      "clusterId": "t101",
+      "cluster": 3,
       "companies": []
+    },
+    {
+      "title": "India's InsurTech funding stabilises at USD 120 million as AI reshapes insurance distribution: BCG-IIA",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSnFHNzM3T2h6OGRSeGUxNUVqMmZwTGRkdlRyLU5sd1owV2NMdTM4Y1NpUllpNldVRzJkWGZwYkdjc3g0SHg2cWc4cjV1cWV6djdVMkJRbnNhLTdzVjNLWUxPTWFQb1hVdjhWaHRZdUJqWjRveGQ5aGp2ZHhxVVFObk15NWstTjl3X3dhMnBnYkV2dENnaE5pbW5FclF6WVpnbmZhNDNzS2JXT1JRNUE3VEdyNFdBMEZsQzdYanNMT2FlV2RXWXNvc09oMjVpbW43aWN4dGM0dWlUU2xGZElKN3lqMjNvQQ?oc=5",
+      "source": "ANI News",
+      "summary": "",
+      "tags": [
+        "Funding",
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-11-25T08:34:00.000Z",
+      "timestamp": 1795595640000,
+      "native": true,
+      "score": 0.501,
+      "clusterId": "t101",
+      "cluster": 3,
+      "companies": [
+        {
+          "name": "BCG",
+          "slug": "bcg"
+        }
+      ]
     },
     {
       "title": "How I optimised capital allocation for a leading London Insurtech firm",
@@ -2011,8 +2391,8 @@
       "publishedAt": "2026-11-25T08:33:28.000Z",
       "timestamp": 1795595608000,
       "native": true,
-      "score": 0.003,
-      "clusterId": "t83",
+      "score": 0.001,
+      "clusterId": "t102",
       "cluster": 1,
       "companies": []
     },
@@ -2027,8 +2407,8 @@
       "publishedAt": "2026-11-24T21:40:37.000Z",
       "timestamp": 1795556437000,
       "native": true,
-      "score": 2.502,
-      "clusterId": "t80",
+      "score": 2.501,
+      "clusterId": "t100",
       "cluster": 3,
       "companies": [
         {
@@ -2042,18 +2422,18 @@
       ]
     },
     {
-      "title": "Applied Systems Acquires Insurtech Tailwind",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iWnI1VXdJRm9ROFoxbm50UUFjUEpGVmFzMklSOGRBNHQ0N2xKQThXbDBMM1FSMzU5RHZyYjVzS09GQk84U0FJOFJWWHdheUJqSzNRWEt4ZXk5NXVvTUpOVnVadC02a0lEUmtfUk41bzRQb2VvcHhr?oc=5",
-      "source": "Insurance Journal",
+      "title": "Applied Systems acquires InsurTech Tailwind",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85YUZOaXZNQko0Qkg3WkwwRzV4a1V6N0x3cE80LUFKMU5FdC12X3NGR0ZXa2tqblhTY2hsVFRmNndDcjRsQzZjOFI5TjlFaEpHdml2SnZHQ2NwUjdmUFBNUFlhbF8wclNhR2h3QnE4Q2VBZHBjMXJjYUtxTkM5QQ?oc=5",
+      "source": "Reinsurance News",
       "summary": "",
       "tags": [
         "M&A"
       ],
-      "publishedAt": "2026-11-24T15:06:59.000Z",
-      "timestamp": 1795532819000,
+      "publishedAt": "2026-11-24T15:04:21.000Z",
+      "timestamp": 1795532661000,
       "native": true,
-      "score": 2.501,
-      "clusterId": "t80",
+      "score": 2.5,
+      "clusterId": "t100",
       "cluster": 3,
       "companies": [
         {
@@ -2078,8 +2458,8 @@
       "publishedAt": "2026-11-23T22:33:20.000Z",
       "timestamp": 1795473200000,
       "native": true,
-      "score": 1.201,
-      "clusterId": "t84",
+      "score": 1.2,
+      "clusterId": "t103",
       "cluster": 1,
       "companies": [
         {
@@ -2100,7 +2480,7 @@
       "timestamp": 1795420800000,
       "native": true,
       "score": 1,
-      "clusterId": "t85",
+      "clusterId": "t104",
       "cluster": 1,
       "companies": [
         {
@@ -2121,7 +2501,7 @@
       "timestamp": 1795212213000,
       "native": true,
       "score": 1.2,
-      "clusterId": "t86",
+      "clusterId": "t105",
       "cluster": 1,
       "companies": [
         {
@@ -2131,20 +2511,25 @@
       ]
     },
     {
-      "title": "Insurtech leaders say start with the problem, not the tech",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXdicjc2bmhoV2o4bG9vUU9ObUNvLXJqbXlEU3ZZQVZxcWxyY21VaGZyLWNMV0FZSDFnbVlOWTF4VklwWDI0amd6NmpLdkViLXgwT2ROYkJxZllfcVVuZG1QY2dvdVN1Njd6STYzOWFTUm5QYlVOZFpic2FCc3VfcVVxakJJMkUweFVyMHJn?oc=5",
-      "source": "Digital Insurance",
+      "title": "StitchStudio’s Karan Mishra Works to Close Insurance’s Operational Gaps",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEgtVmhOTnhla1hNcGQ1NWFWUWlWdk04TEdKYUpMSjN6eDI3QXFiSl9NdHRtM2xQckFIOFdkTENOd253TGJLdEJKZUVkZC1zS2lac1hZdUN4UjBEQmhzbFRvRzFUaHp0X2tQNHN5QktIVGFucEpiU0JESGREQnlrWlNITVdOVlFiakFTRXg5UjFfVERYblhmbg?oc=5",
+      "source": "Insurance Innovation Reporter",
       "summary": "",
       "tags": [
         "Industry"
       ],
-      "publishedAt": "2026-11-20T11:00:00.000Z",
-      "timestamp": 1795172400000,
+      "publishedAt": "2026-11-20T21:47:41.000Z",
+      "timestamp": 1795211261000,
       "native": true,
-      "score": 1,
-      "clusterId": "t87",
+      "score": 0,
+      "clusterId": "t106",
       "cluster": 1,
-      "companies": []
+      "companies": [
+        {
+          "name": "StitchStudio",
+          "slug": "stitchstudio"
+        }
+      ]
     },
     {
       "title": "Why insurtech unicorn Corgi wants a traditional bank charter",
@@ -2158,7 +2543,7 @@
       "timestamp": 1795161600000,
       "native": true,
       "score": 0,
-      "clusterId": "t88",
+      "clusterId": "t107",
       "cluster": 1,
       "companies": [
         {
@@ -2166,6 +2551,22 @@
           "slug": "corgi"
         }
       ]
+    },
+    {
+      "title": "Insurtech leaders say start with the problem, not the tech",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNXdicjc2bmhoV2o4bG9vUU9ObUNvLXJqbXlEU3ZZQVZxcWxyY21VaGZyLWNMV0FZSDFnbVlOWTF4VklwWDI0amd6NmpLdkViLXgwT2ROYkJxZllfcVVuZG1QY2dvdVN1Njd6STYzOWFTUm5QYlVOZFpic2FCc3VfcVVxakJJMkUweFVyMHJn?oc=5",
+      "source": "Digital Insurance",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-11-20T08:00:00.000Z",
+      "timestamp": 1795161600000,
+      "native": true,
+      "score": 1,
+      "clusterId": "t108",
+      "cluster": 1,
+      "companies": []
     },
     {
       "title": "Lemonade vs. Root: Which Insurtech Stock Has an Edge Now?",
@@ -2179,7 +2580,7 @@
       "timestamp": 1795075200000,
       "native": true,
       "score": -1.2,
-      "clusterId": "t89",
+      "clusterId": "t109",
       "cluster": 1,
       "companies": [
         {
@@ -2206,7 +2607,7 @@
       "timestamp": 1795075200000,
       "native": true,
       "score": 1.2,
-      "clusterId": "t90",
+      "clusterId": "t110",
       "cluster": 1,
       "companies": [
         {
@@ -2227,7 +2628,7 @@
       "timestamp": 1795075200000,
       "native": true,
       "score": 1,
-      "clusterId": "t91",
+      "clusterId": "t111",
       "cluster": 1,
       "companies": []
     },
@@ -2243,7 +2644,7 @@
       "timestamp": 1795039294000,
       "native": true,
       "score": 0,
-      "clusterId": "t92",
+      "clusterId": "t112",
       "cluster": 1,
       "companies": [
         {
@@ -2269,7 +2670,7 @@
       "timestamp": 1795011536000,
       "native": true,
       "score": 0.7,
-      "clusterId": "t93",
+      "clusterId": "t113",
       "cluster": 2,
       "companies": [
         {
@@ -2290,7 +2691,7 @@
       "timestamp": 1794988800000,
       "native": true,
       "score": 0,
-      "clusterId": "t94",
+      "clusterId": "t114",
       "cluster": 1,
       "companies": []
     },
@@ -2307,7 +2708,7 @@
       "timestamp": 1794988800000,
       "native": true,
       "score": 0,
-      "clusterId": "t95",
+      "clusterId": "t115",
       "cluster": 1,
       "companies": []
     },
@@ -2323,7 +2724,7 @@
       "timestamp": 1794988800000,
       "native": true,
       "score": 1,
-      "clusterId": "t96",
+      "clusterId": "t116",
       "cluster": 1,
       "companies": [
         {
@@ -2345,12 +2746,34 @@
       "timestamp": 1794906661000,
       "native": true,
       "score": 0.6,
-      "clusterId": "t97",
+      "clusterId": "t117",
       "cluster": 1,
       "companies": [
         {
           "name": "Slingshot",
           "slug": "slingshot"
+        }
+      ]
+    },
+    {
+      "title": "Profitable French InsurTech Previsia raises €3.8 million in Seed funding for its AI risk-prevention platform",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSW9WMGtyTEtZQVR4V3pMamF4MGFtZG56SnV5RWFFNDBYUFZSVk0xM2RpTFlCQ3lNTEdsT3hWVmc1UHlxalpTQ1lmUlV5bzVVa29VNG1Kd2VaQkc3MG5mZ3J5a09jTkFxcDRYTVBMVzBxaXBqdlpCTmhCS2dhUlU5R3FtQjVlUno2cUVxbE1DYUVRWGdOSVRMVUh4eUdibk1yeThwZ21RcDdFVHh4cDMzTFlmNlpOVUdwak9BS1hxUU1EOUZXUU9zQjN0b0Rka3hSS052LVdkWUZfZzRZM2c?oc=5",
+      "source": "EU-Startups",
+      "summary": "",
+      "tags": [
+        "Funding",
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-11-17T08:00:00.000Z",
+      "timestamp": 1794902400000,
+      "native": true,
+      "score": 0.7,
+      "clusterId": "t113",
+      "cluster": 2,
+      "companies": [
+        {
+          "name": "Previsia",
+          "slug": "previsia"
         }
       ]
     },
@@ -2366,7 +2789,7 @@
       "timestamp": 1794902400000,
       "native": true,
       "score": 0,
-      "clusterId": "t98",
+      "clusterId": "t118",
       "cluster": 1,
       "companies": []
     },
@@ -2384,31 +2807,9 @@
       "timestamp": 1794902400000,
       "native": true,
       "score": 0,
-      "clusterId": "t99",
+      "clusterId": "t119",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "Profitable French InsurTech Previsia raises €3.8 million in Seed funding for its AI risk-prevention platform",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSW9WMGtyTEtZQVR4V3pMamF4MGFtZG56SnV5RWFFNDBYUFZSVk0xM2RpTFlCQ3lNTEdsT3hWVmc1UHlxalpTQ1lmUlV5bzVVa29VNG1Kd2VaQkc3MG5mZ3J5a09jTkFxcDRYTVBMVzBxaXBqdlpCTmhCS2dhUlU5R3FtQjVlUno2cUVxbE1DYUVRWGdOSVRMVUh4eUdibk1yeThwZ21RcDdFVHh4cDMzTFlmNlpOVUdwak9BS1hxUU1EOUZXUU9zQjN0b0Rka3hSS052LVdkWUZfZzRZM2c?oc=5",
-      "source": "EU-Startups",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-17T07:47:03.000Z",
-      "timestamp": 1794901623000,
-      "native": true,
-      "score": 0.7,
-      "clusterId": "t93",
-      "cluster": 2,
-      "companies": [
-        {
-          "name": "Previsia",
-          "slug": "previsia"
-        }
-      ]
     },
     {
       "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
@@ -2422,7 +2823,7 @@
       "timestamp": 1794891318000,
       "native": true,
       "score": 0.5,
-      "clusterId": "t100",
+      "clusterId": "t120",
       "cluster": 1,
       "companies": [
         {
@@ -2451,7 +2852,7 @@
       "timestamp": 1794816000000,
       "native": true,
       "score": 1,
-      "clusterId": "t101",
+      "clusterId": "t121",
       "cluster": 1,
       "companies": [
         {
@@ -2480,7 +2881,7 @@
       "timestamp": 1794816000000,
       "native": true,
       "score": 1,
-      "clusterId": "t102",
+      "clusterId": "t122",
       "cluster": 1,
       "companies": [
         {
@@ -2501,7 +2902,7 @@
       "timestamp": 1794816000000,
       "native": true,
       "score": 1,
-      "clusterId": "t103",
+      "clusterId": "t123",
       "cluster": 1,
       "companies": [
         {
@@ -2531,7 +2932,7 @@
       "timestamp": 1794816000000,
       "native": true,
       "score": 1,
-      "clusterId": "t104",
+      "clusterId": "t124",
       "cluster": 1,
       "companies": []
     },
@@ -2547,7 +2948,7 @@
       "timestamp": 1794670869000,
       "native": true,
       "score": 1,
-      "clusterId": "t105",
+      "clusterId": "t125",
       "cluster": 1,
       "companies": []
     },
@@ -2564,7 +2965,7 @@
       "timestamp": 1794643200000,
       "native": true,
       "score": 1.2,
-      "clusterId": "t106",
+      "clusterId": "t126",
       "cluster": 1,
       "companies": [
         {
@@ -2584,9 +2985,9 @@
       "publishedAt": "2026-11-13T08:00:00.000Z",
       "timestamp": 1794556800000,
       "native": true,
-      "score": 0.5,
-      "clusterId": "t107",
-      "cluster": 2,
+      "score": 0,
+      "clusterId": "t127",
+      "cluster": 1,
       "companies": []
     },
     {
@@ -2601,7 +3002,7 @@
       "timestamp": 1794556800000,
       "native": true,
       "score": 1,
-      "clusterId": "t108",
+      "clusterId": "t128",
       "cluster": 1,
       "companies": []
     },
@@ -2617,7 +3018,7 @@
       "timestamp": 1794470400000,
       "native": true,
       "score": 2,
-      "clusterId": "t109",
+      "clusterId": "t129",
       "cluster": 1,
       "companies": [
         {
@@ -2642,422 +3043,9 @@
       "timestamp": 1794470400000,
       "native": true,
       "score": 1,
-      "clusterId": "t63",
+      "clusterId": "t88",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "Beyond rate hikes: Deloitte charts the next chapter for P&C insurance",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMWREYURoVXhXaEtLazNNZVlDOFc2NTRyUDcyZmNnMWdRUkJWQndadDZlQ21HUS1weGZXUVd4VU5BbTJxYnVQak1DR2c0T1lfcGdOZ1FnN3RnX19QMFJRSEZDT21ZOFNrdjNGa2VXTVNuZFZ6WDd1ZVV6LXJPb3NzQkJMY1NSd2JqQ0JjZTg3VlhpczJ1YlV6bXFmZ0JXbEhhWWt4Z3Q2VXA1cmNjcXBmVg?oc=5",
-      "source": "PropertyCasualty360",
-      "summary": "",
-      "tags": [
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "timestamp": 1794470400000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t110",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Deloitte",
-          "slug": "deloitte"
-        }
-      ]
-    },
-    {
-      "title": "Creandum leads $8.5 million funding round for insurtech Ancep",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS19wMGlOVHhqbmM0Z1p0dTZYOExKc3l2UGZxVDZ1LTFuc19Yc1haV3R0SDdMeGJDRDJEcVZqSmZTSmVCQzRtUEFFWjNzR05PdVZCSklEX0daOTdCM1UxVkdZYXJ3dExiOE5LME9GR3NDNkxZbTBuZGtDUGN0ZTNWaU9Rb3QyMGZ5dFBtMHZ2ZTFPaVpSOWVYV1NCZ2tLb1Bzam9nZXVkbnpldw?oc=5",
-      "source": "The Insurer",
-      "summary": "",
-      "tags": [
-        "Funding"
-      ],
-      "publishedAt": "2026-11-11T17:01:49.000Z",
-      "timestamp": 1794416509000,
-      "native": true,
-      "score": 1.6,
-      "clusterId": "t111",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Creandum",
-          "slug": "creandum"
-        },
-        {
-          "name": "Ancep",
-          "slug": "ancep"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech Lemonade Q3 revenue jumps 73% to $336 mn as IFP premiums reach $1.55 bn",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1uQ1daekl6MmR5YUlQR0xTdjUwX1FyMUtzeXdyekNPbTFQcmJVejJ5QXRZVUxzQXQwTGt2ajZjLWhMY1Z3ZjhNMjIyZFVZVkowWmlBd3FQVkc4YTBvS096M01scl9uTmg0UXdaTnl4OA?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-11T08:00:00.000Z",
-      "timestamp": 1794384000000,
-      "native": true,
-      "score": 1.6,
-      "clusterId": "t112",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Lemonade",
-          "slug": "lemonade"
-        }
-      ]
-    },
-    {
-      "title": "InsurTech's AI Reckoning: Who's Winning the 2026 Race",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYU5zNllWeG53UFpGMlhjc0w1U1VNQ2d4WEZ0R0dYQms4dmJ4NWExYVB0VnVEempSR1FxM0xBSWxHZHQzWndOLVA4UjRlaFZTOWR3VEVoYXdoOU50SGc2TVBQajJoQVNkRzZYM3pKRlY0ZnF1YkRKaHFleVNtOU51WEJVTmhVcnoxV3kwY3ZkUk9YLUItY0ZkU2MweWgtUlJfTU1lLXZINE8zR3I0amc?oc=5",
-      "source": "FinanceX Magazine",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-10T09:35:11.000Z",
-      "timestamp": 1794303311000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t113",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "IA Capital launches fintech and insurtech fund backed by QBE Insurance",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xTE5sMTZDV3pBY0pPYXpsdzc4VlFfN190YzdmTm5BeW1XeXdWaUJjR0FTRmhTS1dDenBzYy03RE9jMkFYaC1WT2dzNjA3X2Fwd190UTVPdW94OUFrS19tY3hTOEJxMjRFMXNDSUE5Um8xTS1XekJ0UWIxQTVQZw?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "Product & Launches"
-      ],
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "timestamp": 1794297600000,
-      "native": true,
-      "score": 1.2,
-      "clusterId": "t114",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "IA Capital",
-          "slug": "ia-capital"
-        },
-        {
-          "name": "QBE",
-          "slug": "qbe"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech Ancep raises $8.5 mn to expand AI agents for commercial insurance brokers",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdnM3eU4ta1ctSERCVXVzT2p4YjU0WFpkWTJWSXNKaHFBLVFSN3VwMXZfREdmdHlnNXdQSTNMc2pFZHlKeGFCeVo3T2haVDBBd0J6aDMxVVBmWTVfNUx4d0hFbHh5eG5uVkhKLXhYb0dVcE94elRfci1WeEJ3TGQ0Xw?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "timestamp": 1794297600000,
-      "native": true,
-      "score": 1.2,
-      "clusterId": "t115",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Ancep",
-          "slug": "ancep"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech Kalepa bags $75m Series B funding at $470m valuation",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUk54eGRsaVpoQlNyc1JndEl2RnBEMTFqY1p5WnpoaWFqdXZPREZyTTJUb0YxZHZaZ3lDdjQtbWZqZ2NOeVl1Vkt0MlROOUwzaTIyMHowZW5aRC1XYWx4OE9Ga0hGT2NQSWozejExaFR5Ny1ueEpLQmo1Z2xSUnhtLXQ1WnA2NEpCV21fVG9ZLWZMbkxzTDVkU1Z6TnFmY29wZm1DNDI4LWc2S1pHU2lwNFppSUZmZw?oc=5",
-      "source": "FinTech Futures",
-      "summary": "",
-      "tags": [
-        "Funding"
-      ],
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "timestamp": 1794211200000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t116",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Kalepa",
-          "slug": "kalepa"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech funding falls 44.6% as mega-round activity slows: Gallagher Re",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRjlpVTdsamxGMFZVMExRc3ZoV0hXdU94WWExT0djQTdweU55ZUVLanpCTGJDTVdBV20wYW0zQUEzZ0oyU3c2bUxDMnBOS01nQmw4NzJPXzVFQnlreXN5elFKMWlKMU5VSFFlcGwwLWZueDBHa1YwZlFKTzBBMjNvR016OEFjQkJyUEtxVWU0V3NIMEVFMkptRUFTS2FUZkRpbjNKT1p6bVdYcWUxVDc5Mm1pakdTUDI4bE9mbjdmSjhJR3M?oc=5",
-      "source": "Global Reinsurance",
-      "summary": "",
-      "tags": [
-        "Funding"
-      ],
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "timestamp": 1794211200000,
-      "native": true,
-      "score": 0.5,
-      "clusterId": "t107",
-      "cluster": 2,
-      "companies": [
-        {
-          "name": "Gallagher",
-          "slug": "gallagher"
-        }
-      ]
-    },
-    {
-      "title": "Amdocs enters insurance industry through acquisition of EIS",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSk01cnZ4dEJsNG5tRVJDRExHd181VUNNazlWZ3JsTGtTZHdnUnRDUk1XRm8zcThnOUMtVHgxOG1FTmg5ekxLUDBFaU1OdmJMNG5WS1pGMzJFdEF1eWZ3REZjVnBsV1kxMGlwZ29sMDBzcmNuem9uQlVHbmpTTEREZFhiV3MzNEJ2TXNib2FjNDJOS2c?oc=5",
-      "source": "Reinsurance News",
-      "summary": "",
-      "tags": [
-        "M&A"
-      ],
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "timestamp": 1794211200000,
-      "native": true,
-      "score": 1.5,
-      "clusterId": "t117",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Amdocs",
-          "slug": "amdocs"
-        },
-        {
-          "name": "EIS",
-          "slug": "eis"
-        }
-      ]
-    },
-    {
-      "title": "InsurGrid launches AI-powered insurance policy monitoring for P&C agencies",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSWdybWg3ZFZGejhxWEszZmMwODJyU2FCbnltbWZRb3NXR3o4S3VOTGxFcGY1cVFKazZDYzBaZU4weGlHMzJrdEg3RUVabVFxSTNhcXU4UE5PS0pnbHo0SV9mR0FyZ2I1Qkd3d2NzY3NWczNTQmo0SFM5ZVRZcV9iY3VVcXpXdF9WbEJYZTlNZm5sTFNNVlJwLUpZY2tVZm5icnc?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "AI & Automation",
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "timestamp": 1794211200000,
-      "native": true,
-      "score": 1.2,
-      "clusterId": "t118",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "InsurGrid",
-          "slug": "insurgrid"
-        }
-      ]
-    },
-    {
-      "title": "Fewer mega-rounds but early-stage insurtech funding jumps",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeUxFNVZ0b3NkN1RWVzMwRTdyT3RHQnhXaGxsZjFaZmd3eDJEdmtDaEphM0g4QXhiOF9vbFFpb3ZNUU1KUmJZSUNkSEdTbmZ0TDE2ME5MaEtLWWNsc0tpRkV5NDZVcVhyRFJXX0laaGw3dEIxVC1xNV9tLXlqWnpaSzFka08tX1ctdGlEQldTWUUxbnZhRzV5ZTEzTzNuUTg0aWc?oc=5",
-      "source": "Insurance News",
-      "summary": "",
-      "tags": [
-        "Funding"
-      ],
-      "publishedAt": "2026-11-09T03:42:39.000Z",
-      "timestamp": 1794195759000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t119",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "A Reasonably Valued Insurtech Stock + Agentic AI",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcW9ZTGl0V2NPQUFXUlNlSUZPa3BQWHpyTkdGZmtEYnhTRW9sOFV5dUdyWlI2eXE3SlB6aFVoYlVLOVhnWVJLbUZURGRnRjFHeFF5OTVrTG5jQVVQM0Z1QzVSV3JNVzhWYjR4Z1hsMWhraUZpVzROTzNybWNWRTFFVFhJQ0hZQmc?oc=5",
-      "source": "Nanalyze",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "timestamp": 1793952000000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t120",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "IA Capital Group secures backing from QBE for new fintech and insurtech investment fund",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUlAzaERTSFVEdWdGenJVZXhKM1J5LVpHbl95eU16anJKLWU0X2JocXVuZi1ycmlRY3A5dVhiNGRPUUlqZDc1MGlscjkxamZSaDQxSDlFUVFNLTZETkdhVU4yTUZsUzVpZ1BrWVljMWhQSmFxQVdhR1A3S0gzZzNmYTM4V0xjMVg1YWVNRFB5MFZCNG84eTVVTGpKdEFrYmxidUQ1N2cyZ0o0RW84TjhKcmdlLVF3UmZI?oc=5",
-      "source": "Reinsurance News",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "timestamp": 1793952000000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t121",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "IA Capital",
-          "slug": "ia-capital"
-        },
-        {
-          "name": "QBE",
-          "slug": "qbe"
-        }
-      ]
-    },
-    {
-      "title": "Guillaume Bonnissent’s Insurance Technology Diary: Back to basics",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjBCLUdid3g5dlA4cVdsT3dtQTE3QlBMZGVoMVhJOUxTQklDRXV3eThNWUF6dHFLeUF4eTlXcXZFRHNlMUVzQ0p3aEpma3dTMVFfc2tITUZ1X2lLMFcxajBrb1hqMlk1eDFSOUNsMHNiVVFMQVpKNUJjU3RyZ05hQjV1ZVYxLTJ6eTNLcnJUdmNVR1Y0NDVOOHFjTHRvNmF4ZDhQUjFfdEstamF1TmdONVV0SQ?oc=5",
-      "source": "The Insurer",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "timestamp": 1793952000000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t63",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Insurity Calls for Greater Carrier Control Over AI in Core Insurance Systems",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVFVyOVZCNFdwbkI5NDNvRTVVVWJ3SEJiR2tIS1ZOcTBrUmJsQUlMNW1McHhyZWRteHdNZUg0aVlMbnlaZ3Nxa1huNlpWdnAtRFB0cGVqR01adlFUbzB2Wmw4dDhZa0lpVC0wWC1jRkRYT0ZUMll3OUwwbUxRSTc2al96aFJ5NE9RWl9ubG5YZ3A2ZE53MnBIbU03WnRfS0p1UjM1UkQ2YkQ3V0llU29F?oc=5",
-      "source": "Program Business",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-06T08:00:00.000Z",
-      "timestamp": 1793952000000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t122",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Insurity",
-          "slug": "insurity"
-        }
-      ]
-    },
-    {
-      "title": "GTCR values InsurTech platform GCS at roughly $500m",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVldrRm9YOEZKZi1sM2FPNFJsM0dkQXFPcGtDWVlCOE9yZ1czYmxaVUNLVl9CSXQyUVN5cVByVk9POG9ZaFFtV1lsZnhBWnB2UXdsVWp1ZjZpTVdfd3JGdENhdEdQaUk5SlV3cndFenJ4ODFYYW5PNTNWVk1Ic0JTdFBzdTVDdG4wblJmVjFHSWJLcHBtajFRdDJB?oc=5",
-      "source": "PEI Private Equity",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-05T11:23:05.000Z",
-      "timestamp": 1793877785000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t123",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "GTCR",
-          "slug": "gtcr"
-        },
-        {
-          "name": "GCS",
-          "slug": "gcs"
-        }
-      ]
-    },
-    {
-      "title": "Global InsurTech funding fell 44.6% to $1.36bn in Q3’26: Gallagher Re",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNXh2b05wUDJmSmxaenJ3eHNOdGRuSC1WQ1lva28tUmRIODJzRG9Qc1ZiUDYtb19jc1E4QzNFNUtZbXd5U01Zemp0T0YxWTdYc0psYnNxeUljaWd4aC03bnNpMXViZndKeWd5Yl9hUVR0dlNnbWdfWHJRVDNRYUpwc3JiSGI1cWdTZXY2blNmbUpuRnFWbi01V2tEYw?oc=5",
-      "source": "Reinsurance News",
-      "summary": "",
-      "tags": [
-        "Funding"
-      ],
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "timestamp": 1793865600000,
-      "native": true,
-      "score": 1.6,
-      "clusterId": "t124",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Gallagher",
-          "slug": "gallagher"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech Kalepa raises $75 mn in Series B at $470 mn valuation to expand insurance AI platform",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ySjNJWEZBQ3dISEwzSjFIQU9kT1pYN00zUG5XOGs1VnV3YXhXWEpkMGhDa2tKRWRoRzlfOGFwcTFLZFBFSGNUcDJMd3dHOE1yMjhlQk1aT1FlV0R6c0NPN0IySjFLTzNBX3RhZlZ3NW11bnJIbjhmb1I2czl4Qmc?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "timestamp": 1793865600000,
-      "native": true,
-      "score": 1.8,
-      "clusterId": "t125",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Kalepa",
-          "slug": "kalepa"
-        }
-      ]
-    },
-    {
-      "title": "Open Accelerates Avios Car Insurance Launch with Applied Rating Hub",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNS0o4aTZ2MG1yQWxFdE5vdWdXT01RUXozcUViR1I3VU9BeWJRMkZBT1pzZlJxZWxYUExOd19MTHVWbU1hdGs1bVViT2lLVGo1SEJFOGhTbmFFVHBEZFhiTTFvVGgwVHJPeEtGemdTOVktWlhhTGdVcTdXNHJLMmhFZVh2OWkxa1BGbEZUVTNRbW4tOVJ2Rk9hZldjbGhXUQ?oc=5",
-      "source": "Yahoo Finance",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "Auto & Mobility"
-      ],
-      "publishedAt": "2026-11-05T08:00:00.000Z",
-      "timestamp": 1793865600000,
-      "native": true,
-      "score": -1,
-      "clusterId": "t126",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Open",
-          "slug": "open"
-        },
-        {
-          "name": "Avios",
-          "slug": "avios"
-        },
-        {
-          "name": "Applied Systems",
-          "slug": "applied-systems"
-        }
-      ]
     }
   ]
 }
