@@ -1,97 +1,306 @@
 {
-  "updatedAt": "2026-12-05T21:00:04.903Z",
-  "count": 2638,
+  "updatedAt": "2026-12-06T19:37:05.516Z",
+  "count": 2640,
   "companies": [
     {
-      "slug": "freeway",
-      "name": "Freeway",
-      "count": 4,
-      "firstSeen": "2026-08-10T14:20:02.000Z",
-      "lastSeen": "2026-12-05T19:09:40.000Z",
+      "slug": "y-combinator",
+      "name": "Y Combinator",
+      "count": 5,
+      "firstSeen": "2026-02-25T08:00:00.000Z",
+      "lastSeen": "2026-12-06T13:05:59.000Z",
       "topics": [
         {
-          "name": "Auto & Mobility",
+          "name": "AI & Automation",
+          "count": 3
+        },
+        {
+          "name": "Funding",
           "count": 2
         },
         {
-          "name": "Partnerships",
+          "name": "Claims & Underwriting",
           "count": 1
         },
         {
-          "name": "Product & Launches",
+          "name": "Property & Cat",
           "count": 1
         }
       ],
       "sources": [
         "Coverager",
-        "Insurance Business"
+        "Beinsure",
+        "Dealroom",
+        "TechCrunch",
+        "The Tech Buzz"
       ],
       "related": [
         {
-          "slug": "national-debt-relief",
-          "name": "National Debt Relief",
+          "slug": "ageospatial",
+          "name": "Ageospatial",
+          "count": 2
+        },
+        {
+          "slug": "harper",
+          "name": "Harper",
+          "count": 2
+        },
+        {
+          "slug": "redoubt",
+          "name": "Redoubt",
           "count": 1
         },
         {
-          "slug": "chatgpt",
-          "name": "ChatGPT",
-          "count": 1
-        },
-        {
-          "slug": "openai",
-          "name": "OpenAI",
+          "slug": "elithia",
+          "name": "Elithia",
           "count": 1
         }
       ],
       "articles": [
         {
-          "title": "Freeway Insurance expands franchise network",
-          "link": "https://coverager.com/freeway-insurance-expands-franchise-network/",
+          "title": "Y Combinator backs Ageospatial, Redoubt and Elithia",
+          "link": "https://coverager.com/y-combinator-backs-ageospatial-redoubt-and-elithia/",
           "source": "Coverager",
-          "publishedAt": "2026-12-05T19:09:40.000Z",
+          "publishedAt": "2026-12-06T13:05:59.000Z",
           "tags": [
-            "Industry"
+            "Claims & Underwriting",
+            "Property & Cat"
           ],
-          "summary": "The new franchisees serve Selma, California; Pearland, Texas; Charlotte, North Carolina; Longwood, Florida; and New Bedford, Massachusetts.",
-          "co": []
-        },
-        {
-          "title": "Auto rates fall in most high-cost states, but Rhode Island jumps 27%: Freeway",
-          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/auto-rates-fall-in-most-highcost-states-but-rhode-island-jumps-27-freeway-595554.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-10-30T02:05:10.000Z",
-          "tags": [
-            "Auto & Mobility"
-          ],
-          "summary": "Six of the 10 most expensive auto insurance markets in Freeway’s customer data saw premiums fall in the first half of 2026",
-          "co": []
-        },
-        {
-          "title": "Freeway Insurance partners with National Debt Relief",
-          "link": "https://coverager.com/freeway-insurance-partners-with-national-debt-relief/",
-          "source": "Coverager",
-          "publishedAt": "2026-10-02T13:27:24.000Z",
-          "tags": [
-            "Partnerships"
-          ],
-          "summary": "Freeway operates more than 650 locations across the US, offering personal lines insurance from multiple carriers.",
+          "summary": "They focus on commercial property underwriting, trucking insurance and medical record review for injury claims.",
           "co": [
-            "national-debt-relief"
+            "ageospatial",
+            "redoubt",
+            "elithia"
           ]
         },
         {
-          "title": "Freeway launches auto insurance quoting in ChatGPT",
-          "link": "https://coverager.com/freeway-launches-auto-insurance-quoting-in-chatgpt/",
-          "source": "Coverager",
-          "publishedAt": "2026-08-10T14:20:02.000Z",
+          "title": "Y Combinator’s Winter 2027 startup priorities focus on AI, insurance, fintech, and robotics",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ya0VUTG5aemE1UDJULXY3ODRacnNVWlVRYklialVGdWdZUnNwMzd3VWVlWUU2T0x3NzlxZjc4YTVaZDRCTHowUnAxbC1WSDZqUmhqamVkcmtvSkt0VjNEWFFlZGF0WVNOa3NsRzNmWjhlVUJJWUx6TkxRVQ?oc=5",
+          "source": "Beinsure",
+          "publishedAt": "2026-10-29T11:28:29.000Z",
           "tags": [
-            "Product & Launches",
-            "Auto & Mobility"
+            "AI & Automation"
           ],
-          "summary": "Freeway joins a growing list of insurance companies and distributors building inside ChatGPT.",
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Y Combinator backs Swiss insurtech Ageospatial for Fall 2026 cohort",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3dLQ0dHMzlQOU1aWVFtYmlwRnNOSmtiS3Ezdm5PbVRVZTdGOUduTW1Pd0djNEZXUmZfTHFIVzFPeEp2a0xQQzFJNFdWOWtfcmZuQU9UT01QSFJDb05tbUNwRVRrb1Y3MWRzUk9ZLU9DcTNYRENpaVdVUXIxNkdEV1RlX3hBQVhCVHhBUlA0MEhJYU1zQTVFVm9iNFlyQU0xOEtN?oc=5",
+          "source": "Dealroom",
+          "publishedAt": "2026-10-07T20:35:08.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "",
           "co": [
-            "chatgpt",
-            "openai"
+            "ageospatial"
+          ]
+        },
+        {
+          "title": "Y Combinator grad and AI insurance brokerage Harper raises $47M",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTRWWXdKUXVFejYxZi1PWEVMa0Y5ZmhueG52Y09iVnNBdzVxQlZsZHJ6Y05vNXlWWmE1elRyM1p6aVMxWV92a1ExTFVmZkl5eXl5N2Z4UjFlUGxKNnBqYTBxa2g3QVplanktbGZUaG9sSUlKYnRNdE9YTUstcC1NOGRTWTNWZFR2N256OWx1MkVxV2ZWMUxOUA?oc=5",
+          "source": "TechCrunch",
+          "publishedAt": "2026-02-25T08:00:00.000Z",
+          "tags": [
+            "Funding",
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": [
+            "harper"
+          ]
+        },
+        {
+          "title": "YC-Backed Harper Raises $47M to Automate Insurance Brokerage",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGRhdHBXNGxUcFlOQVZkdUZHcWJDSUpjSHdVOV9JNlNyR0tUS2lXVms3MGJHU2VBTXZ2ZGhTeGg0OG5wNnc3dmpLOTh2c05Ebl9xQ192blJCbC1jLUlBTjZQM2VfUUlaTDdMVERJWllyUFlrX0V6VXVGeFZQRWpoZGU0ZW8weHdjd3MzYjAyZHQyT1ktV1Nz?oc=5",
+          "source": "The Tech Buzz",
+          "publishedAt": "2026-02-25T08:00:00.000Z",
+          "tags": [
+            "Funding",
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": [
+            "harper"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ageospatial",
+      "name": "Ageospatial",
+      "count": 2,
+      "firstSeen": "2026-10-07T20:35:08.000Z",
+      "lastSeen": "2026-12-06T13:05:59.000Z",
+      "topics": [
+        {
+          "name": "Claims & Underwriting",
+          "count": 1
+        },
+        {
+          "name": "Property & Cat",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager",
+        "Dealroom"
+      ],
+      "related": [
+        {
+          "slug": "y-combinator",
+          "name": "Y Combinator",
+          "count": 2
+        },
+        {
+          "slug": "redoubt",
+          "name": "Redoubt",
+          "count": 1
+        },
+        {
+          "slug": "elithia",
+          "name": "Elithia",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Y Combinator backs Ageospatial, Redoubt and Elithia",
+          "link": "https://coverager.com/y-combinator-backs-ageospatial-redoubt-and-elithia/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-06T13:05:59.000Z",
+          "tags": [
+            "Claims & Underwriting",
+            "Property & Cat"
+          ],
+          "summary": "They focus on commercial property underwriting, trucking insurance and medical record review for injury claims.",
+          "co": [
+            "y-combinator",
+            "redoubt",
+            "elithia"
+          ]
+        },
+        {
+          "title": "Y Combinator backs Swiss insurtech Ageospatial for Fall 2026 cohort",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3dLQ0dHMzlQOU1aWVFtYmlwRnNOSmtiS3Ezdm5PbVRVZTdGOUduTW1Pd0djNEZXUmZfTHFIVzFPeEp2a0xQQzFJNFdWOWtfcmZuQU9UT01QSFJDb05tbUNwRVRrb1Y3MWRzUk9ZLU9DcTNYRENpaVdVUXIxNkdEV1RlX3hBQVhCVHhBUlA0MEhJYU1zQTVFVm9iNFlyQU0xOEtN?oc=5",
+          "source": "Dealroom",
+          "publishedAt": "2026-10-07T20:35:08.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "",
+          "co": [
+            "y-combinator"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "redoubt",
+      "name": "Redoubt",
+      "count": 1,
+      "firstSeen": "2026-12-06T13:05:59.000Z",
+      "lastSeen": "2026-12-06T13:05:59.000Z",
+      "topics": [
+        {
+          "name": "Claims & Underwriting",
+          "count": 1
+        },
+        {
+          "name": "Property & Cat",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager"
+      ],
+      "related": [
+        {
+          "slug": "y-combinator",
+          "name": "Y Combinator",
+          "count": 1
+        },
+        {
+          "slug": "ageospatial",
+          "name": "Ageospatial",
+          "count": 1
+        },
+        {
+          "slug": "elithia",
+          "name": "Elithia",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Y Combinator backs Ageospatial, Redoubt and Elithia",
+          "link": "https://coverager.com/y-combinator-backs-ageospatial-redoubt-and-elithia/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-06T13:05:59.000Z",
+          "tags": [
+            "Claims & Underwriting",
+            "Property & Cat"
+          ],
+          "summary": "They focus on commercial property underwriting, trucking insurance and medical record review for injury claims.",
+          "co": [
+            "y-combinator",
+            "ageospatial",
+            "elithia"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "elithia",
+      "name": "Elithia",
+      "count": 1,
+      "firstSeen": "2026-12-06T13:05:59.000Z",
+      "lastSeen": "2026-12-06T13:05:59.000Z",
+      "topics": [
+        {
+          "name": "Claims & Underwriting",
+          "count": 1
+        },
+        {
+          "name": "Property & Cat",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager"
+      ],
+      "related": [
+        {
+          "slug": "y-combinator",
+          "name": "Y Combinator",
+          "count": 1
+        },
+        {
+          "slug": "ageospatial",
+          "name": "Ageospatial",
+          "count": 1
+        },
+        {
+          "slug": "redoubt",
+          "name": "Redoubt",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Y Combinator backs Ageospatial, Redoubt and Elithia",
+          "link": "https://coverager.com/y-combinator-backs-ageospatial-redoubt-and-elithia/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-06T13:05:59.000Z",
+          "tags": [
+            "Claims & Underwriting",
+            "Property & Cat"
+          ],
+          "summary": "They focus on commercial property underwriting, trucking insurance and medical record review for injury claims.",
+          "co": [
+            "y-combinator",
+            "ageospatial",
+            "redoubt"
           ]
         }
       ]
@@ -99,22 +308,24 @@
     {
       "slug": "cognizant",
       "name": "Cognizant",
-      "count": 12,
+      "count": 14,
       "firstSeen": "2026-01-15T08:00:00.000Z",
-      "lastSeen": "2026-12-05T04:19:36.000Z",
+      "lastSeen": "2026-12-06T11:02:27.000Z",
       "topics": [
         {
           "name": "M&A",
-          "count": 10
+          "count": 11
         },
         {
           "name": "AI & Automation",
-          "count": 4
+          "count": 5
         }
       ],
       "sources": [
+        "Smartkarma",
         "Pulse 2.0",
         "SMEStreet",
+        "Yahoo Finance",
         "Venture Intelligence News",
         "Beinsure",
         "citybiz",
@@ -130,10 +341,24 @@
         {
           "slug": "illumifin",
           "name": "illumifin",
-          "count": 11
+          "count": 13
         }
       ],
       "articles": [
+        {
+          "title": "Cognizant’s Illumifin Acquisition: The Beginning Of An Insurance AI Revolution?",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0tpUE1hSDFvU2NQbkpfNHFqTXRrMzJRNzBkQmVlYU03dGxpMWhaME5BaGpRWVhvY0pIVmpVa0xoRkZCVDNiUmVULUJaSzFVN0ZVTm1ka3ZnVGZPV3JDMDZmRE83NmpLSGxkRW5JRlF0WHpOTHN6ZUFZSDgyMnYyaGs5Vm5ERFBwUURRVENuSjc2Sl9FSEZzWDBDZUVVSUJMOEVoQVRzM0dHZGtUVDRYYWRDRC1iLWF3eWxrTU1WMHZfMGRFdUE1NXFpQURodFJtTUpjaDROTHhlb3Nr?oc=5",
+          "source": "Smartkarma",
+          "publishedAt": "2026-12-06T11:02:27.000Z",
+          "tags": [
+            "M&A",
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": [
+            "illumifin"
+          ]
+        },
         {
           "title": "Cognizant Completes illumifin Acquisition, Adding Administration For 2.5 Million Insurance Policies",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkdNdk0yZjB0cVlZcFNhSV9ocldqMGd0RENyS3cwQWlRM3QwV2FkWnVoS3RJcGJTLUxINjNRZXpFZ2lFWDNrNkxVRjgtV2xMamM2QU1tX244WVVkQWtNczItY2VrdUlEd2VyeEdfbUExWkxiWC1hajFwb2Fibzc4S1RabFV6UGxBOEJwdnVrWlFTQU81OGVFQ3VWV3lKU2JSU2tDclVvTXdNZ2NaSXpyQ0FQTFFDU2phelE?oc=5",
@@ -154,6 +379,19 @@
           "publishedAt": "2026-12-03T10:07:50.000Z",
           "tags": [
             "M&A"
+          ],
+          "summary": "",
+          "co": [
+            "illumifin"
+          ]
+        },
+        {
+          "title": "Cognizant Technology Solutions (CTSH) Following Illumifin Deal Is The Stock Still Undervalued",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3VVb1V1MTV5TGJHbkJKVHoxZVl6SDlMbUJiT28xT2FoTFprZGRmMlpGLTBObFNCSExlLUNPc3BtNmhPeHNVbnpKX29ucEdWSEtwLXlCc0hkOVVMT0JiSFhsMEpfMUFIdFBfUk1Rb1pGVHk2c2ltOUtMd3FVOFRkT291WDAwNm9PVExtZjFDS0t4blBYNU5qMG5mZWx3T25JZ0Q2UVJtUjlhSlhFYlhj?oc=5",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-12-03T05:13:00.000Z",
+          "tags": [
+            "Industry"
           ],
           "summary": "",
           "co": [
@@ -297,22 +535,24 @@
     {
       "slug": "illumifin",
       "name": "illumifin",
-      "count": 11,
+      "count": 13,
       "firstSeen": "2026-12-02T11:00:00.000Z",
-      "lastSeen": "2026-12-05T04:19:36.000Z",
+      "lastSeen": "2026-12-06T11:02:27.000Z",
       "topics": [
         {
           "name": "M&A",
-          "count": 10
+          "count": 11
         },
         {
           "name": "AI & Automation",
-          "count": 4
+          "count": 5
         }
       ],
       "sources": [
+        "Smartkarma",
         "Pulse 2.0",
         "SMEStreet",
+        "Yahoo Finance",
         "Venture Intelligence News",
         "Beinsure",
         "citybiz",
@@ -327,10 +567,24 @@
         {
           "slug": "cognizant",
           "name": "Cognizant",
-          "count": 11
+          "count": 13
         }
       ],
       "articles": [
+        {
+          "title": "Cognizant’s Illumifin Acquisition: The Beginning Of An Insurance AI Revolution?",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ0tpUE1hSDFvU2NQbkpfNHFqTXRrMzJRNzBkQmVlYU03dGxpMWhaME5BaGpRWVhvY0pIVmpVa0xoRkZCVDNiUmVULUJaSzFVN0ZVTm1ka3ZnVGZPV3JDMDZmRE83NmpLSGxkRW5JRlF0WHpOTHN6ZUFZSDgyMnYyaGs5Vm5ERFBwUURRVENuSjc2Sl9FSEZzWDBDZUVVSUJMOEVoQVRzM0dHZGtUVDRYYWRDRC1iLWF3eWxrTU1WMHZfMGRFdUE1NXFpQURodFJtTUpjaDROTHhlb3Nr?oc=5",
+          "source": "Smartkarma",
+          "publishedAt": "2026-12-06T11:02:27.000Z",
+          "tags": [
+            "M&A",
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": [
+            "cognizant"
+          ]
+        },
         {
           "title": "Cognizant Completes illumifin Acquisition, Adding Administration For 2.5 Million Insurance Policies",
           "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSkdNdk0yZjB0cVlZcFNhSV9ocldqMGd0RENyS3cwQWlRM3QwV2FkWnVoS3RJcGJTLUxINjNRZXpFZ2lFWDNrNkxVRjgtV2xMamM2QU1tX244WVVkQWtNczItY2VrdUlEd2VyeEdfbUExWkxiWC1hajFwb2Fibzc4S1RabFV6UGxBOEJwdnVrWlFTQU81OGVFQ3VWV3lKU2JSU2tDclVvTXdNZ2NaSXpyQ0FQTFFDU2phelE?oc=5",
@@ -351,6 +605,19 @@
           "publishedAt": "2026-12-03T10:07:50.000Z",
           "tags": [
             "M&A"
+          ],
+          "summary": "",
+          "co": [
+            "cognizant"
+          ]
+        },
+        {
+          "title": "Cognizant Technology Solutions (CTSH) Following Illumifin Deal Is The Stock Still Undervalued",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQV3VVb1V1MTV5TGJHbkJKVHoxZVl6SDlMbUJiT28xT2FoTFprZGRmMlpGLTBObFNCSExlLUNPc3BtNmhPeHNVbnpKX29ucEdWSEtwLXlCc0hkOVVMT0JiSFhsMEpfMUFIdFBfUk1Rb1pGVHk2c2ltOUtMd3FVOFRkT291WDAwNm9PVExtZjFDS0t4blBYNU5qMG5mZWx3T25JZ0Q2UVJtUjlhSlhFYlhj?oc=5",
+          "source": "Yahoo Finance",
+          "publishedAt": "2026-12-03T05:13:00.000Z",
+          "tags": [
+            "Industry"
           ],
           "summary": "",
           "co": [
@@ -481,12 +748,110 @@
       ]
     },
     {
+      "slug": "freeway",
+      "name": "Freeway",
+      "count": 4,
+      "firstSeen": "2026-08-10T14:20:02.000Z",
+      "lastSeen": "2026-12-05T19:09:40.000Z",
+      "topics": [
+        {
+          "name": "Auto & Mobility",
+          "count": 2
+        },
+        {
+          "name": "Partnerships",
+          "count": 1
+        },
+        {
+          "name": "Product & Launches",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager",
+        "Insurance Business"
+      ],
+      "related": [
+        {
+          "slug": "national-debt-relief",
+          "name": "National Debt Relief",
+          "count": 1
+        },
+        {
+          "slug": "chatgpt",
+          "name": "ChatGPT",
+          "count": 1
+        },
+        {
+          "slug": "openai",
+          "name": "OpenAI",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Freeway Insurance expands franchise network",
+          "link": "https://coverager.com/freeway-insurance-expands-franchise-network/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-05T19:09:40.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "The new franchisees serve Selma, California; Pearland, Texas; Charlotte, North Carolina; Longwood, Florida; and New Bedford, Massachusetts.",
+          "co": []
+        },
+        {
+          "title": "Auto rates fall in most high-cost states, but Rhode Island jumps 27%: Freeway",
+          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/auto-rates-fall-in-most-highcost-states-but-rhode-island-jumps-27-freeway-595554.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-10-30T02:05:10.000Z",
+          "tags": [
+            "Auto & Mobility"
+          ],
+          "summary": "Six of the 10 most expensive auto insurance markets in Freeway’s customer data saw premiums fall in the first half of 2026",
+          "co": []
+        },
+        {
+          "title": "Freeway Insurance partners with National Debt Relief",
+          "link": "https://coverager.com/freeway-insurance-partners-with-national-debt-relief/",
+          "source": "Coverager",
+          "publishedAt": "2026-10-02T13:27:24.000Z",
+          "tags": [
+            "Partnerships"
+          ],
+          "summary": "Freeway operates more than 650 locations across the US, offering personal lines insurance from multiple carriers.",
+          "co": [
+            "national-debt-relief"
+          ]
+        },
+        {
+          "title": "Freeway launches auto insurance quoting in ChatGPT",
+          "link": "https://coverager.com/freeway-launches-auto-insurance-quoting-in-chatgpt/",
+          "source": "Coverager",
+          "publishedAt": "2026-08-10T14:20:02.000Z",
+          "tags": [
+            "Product & Launches",
+            "Auto & Mobility"
+          ],
+          "summary": "Freeway joins a growing list of insurance companies and distributors building inside ChatGPT.",
+          "co": [
+            "chatgpt",
+            "openai"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "mordor-intelligence",
       "name": "Mordor Intelligence",
-      "count": 3,
+      "count": 4,
       "firstSeen": "2026-11-05T22:34:54.000Z",
-      "lastSeen": "2026-12-05T01:55:48.000Z",
+      "lastSeen": "2026-12-05T04:35:48.000Z",
       "topics": [
+        {
+          "name": "Health & Life",
+          "count": 1
+        },
         {
           "name": "Cyber",
           "count": 1
@@ -501,6 +866,17 @@
       ],
       "related": [],
       "articles": [
+        {
+          "title": "China Health Insurance Market to Reach USD 225.30 Billion by 2032, Driven by Broader Commercial Coverage, Aging-Related Demand and Digital Insurance Services, Says Mordor Intelligence",
+          "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOU0FRZWtLVGRMUDhuc3NteTRudVJaczUyd2QyZXRYOUZ6ajR3eUtTUkRxZUFVTkZvWmhNcktvNC1hUFZSMEpmTEYtS1pUbDJqdl9MSTZRallxS1lRYk0xVFBfcXdWWG03YlVJVmx6d1lqWFAyQ01QT3hnd0VVbEFuRXNOaHRsdFpsb3htQUZLWFVxemhHWEtFMHZrX1F0OVRkZ1pZbHZvYzNjMWJWY05pWE5VYURwcy10Nm9SQ2ZVb1dYVnI5R3poV0g2WUhkMVV5TnJ1d0N2RG1mN0JlYnBrb3lCQnR3VkduNXNwTEoxekZybVZBdWhocUN3WURDcTJEYVhuMkYxOVJMWXl1Qi1aaU1vX1FiVU85VllEOU5uNlpfU1BETVZMWEJYRS11V3RIclpSa3JKNFd2cGlDNFBlZnZmU3VvbjN3NmxlejNXRnlQQWdsdFRscDV4MDZBdw?oc=5",
+          "source": "StreetInsider",
+          "publishedAt": "2026-12-05T04:35:48.000Z",
+          "tags": [
+            "Health & Life"
+          ],
+          "summary": "",
+          "co": []
+        },
         {
           "title": "SME Insurance Market to Reach USD 559.10 Billion by 2032, Driven by Business Formalization, Rising Cyber Risk and Digital Insurance Distribution, Says Mordor Intelligence",
           "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQODlHUjc4c25lSjlzRjNVbHRiakpXZ3NIQ0FMdGhWcFB2OHhQdUw3YVBiVS1USUNyVWRjUUNZU1FHTHlIUjljN294VzhNUE9xOTFBRmFYVDVPd0NNamk4N3d1aENtRkxsUDNFUXAzQ0tEeFNDMW1HQTE3REVLTF9Oc1c1SkRpT1RRNHpTRFhXdEpkd1RvaG9EM2N2d3BVd1BIN2VHMEJrNlAzX0l4SjNleTd2Sk1rY0RvR3hzYkozVmgxNUFXa3B4NzlTdThDLXNhZEJHSXJTTTJrX1o0OTdSMHhTaUJueUJpMVh1ZG1leHhDVVlrWTZiam96aGlLSXJaVnNsV0F0UmpNd0NaTDlORHBWYmNzZGhfQzlPQzdfSER6djlzRDRKWFRMbmpLNkZNTk5vMlE1TDVsSjFkd2RFY2xPd29iUmc2QUI4cA?oc=5",
@@ -678,7 +1054,7 @@
           "title": "GhostDraft Named Guidewire 2026 Marketplace Technology Partner of the Year",
           "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXpqellIZjhFQ2NYV0taYmJfUWNhTkRfLWNLZXV0RG1jS1V0S2tmQ0UyaVJ4bDIxT2tFX0xiNHlFSW42N0loa2ZYQ2dDcDRwbkhIMko3Uy1qbjcxYmpSRFljblBqTWlIaG5xTkNxeTZJbU9VT1FOLTdDNGYxSDRBbmFYN3pRWjBuTHVQRHVIYUxlWnJ1Rm95N2ZXNEdjZGhkWm9KYTZHUkRqUDBxOXNRbDdiWFZyRnhZYWJobUdnT1VVdw?oc=5",
           "source": "The Journal News | lohud.com",
-          "publishedAt": "2026-11-17T13:51:50.000Z",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
           "tags": [
             "Partnerships"
           ],
@@ -11489,21 +11865,22 @@
     {
       "slug": "owit-global",
       "name": "OWIT Global",
-      "count": 1,
-      "firstSeen": "2026-12-02T15:57:08.000Z",
+      "count": 2,
+      "firstSeen": "2026-12-02T15:48:36.000Z",
       "lastSeen": "2026-12-02T15:57:08.000Z",
       "topics": [
         {
           "name": "Partnerships",
-          "count": 1
+          "count": 2
         },
         {
           "name": "Property & Cat",
-          "count": 1
+          "count": 2
         }
       ],
       "sources": [
-        "The Des Moines Register"
+        "The Des Moines Register",
+        "The Courier-Journal"
       ],
       "related": [],
       "articles": [
@@ -11512,6 +11889,18 @@
           "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOamxEMUFQQkdkUWYxM1JUZTNBSHZOa1F2cXpIVnBqMXdONG9LV0k5N1JzcHh1djJjMEZpQ3VMUk9yQktIQU0tVFEwd2lQaFZQLXRTMVVoem9UZlhWckI5Y0g3XzgzZXNfNjV2NndHS3VCc0Z3NDA5U3NIV1ltaFB2RjZLR1RrZ1ZTWW5pRjJfODhOdHhiN1YwNGJMTkE0WGdPaE5WeVZ3ZEJqSVlHcDFKRkpZN1VWOXFpX295NlZYcHNfUVBsaGxHblJOTWpZZzI3VmItQ0JPcGRxV1N4bTl1eXNwdVYwcnBSd2NEZGRwcU5haVJ2NFpucg?oc=5",
           "source": "The Des Moines Register",
           "publishedAt": "2026-12-02T15:57:08.000Z",
+          "tags": [
+            "Partnerships",
+            "Property & Cat"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Large-tier U.S. P&C Reinsurer Selects OWIT Global’s Insurance Workbench to Modernize Bordereaux Management",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeGRLR3h5SGt0WDVGVXJycmQxRUIyOGFjLTZoZ01qMEpsbzd4ZzJpR19qQzRYRFJZQUFmRk1ZUWlvZUc2RXRCNGxWdllMNnV0bEVmeEEwOFNNNU9BUlkyTUNVdURvcE5KNWZucE5xb3k0SnhkREJ2V3c2eF9PRDB6QmsxNU9NbWZVRUN2cEpmQmF6ZWZTUWJaUmlNRWN4T0RaM3N0ODRKelR6X0xYd3k2ZUNGQzQtaG9FYXRzR2MyT2w3NXRjMFBRandlVTk5amZrYU1NLXJmT0xXRF9wWWRsZ0RqYXpabkpjTDEta2lUc3VnMXpILUE?oc=5",
+          "source": "The Courier-Journal",
+          "publishedAt": "2026-12-02T15:48:36.000Z",
           "tags": [
             "Partnerships",
             "Property & Cat"
@@ -16852,7 +17241,7 @@
           "title": "Igloo debuts in Gulf with Dubai insurtech Democrance purchase",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnZhbE5mUG4zNUhvRXU2aHRkbndkSjcyZ3UzYkE4Ti1aQVoyRmh1WUs1ZGhJM1dJT3R6Z3FqNjVHVV91VmxOZGR2ODF0ZjlnTXdUcEE5dnNYd2Zkd29sZi1PdkpUZlhRV3pGUVkxcjM2SDVvSUk2bzJGQ0prUXozQnhDTWxtMWpWLVAyWA?oc=5",
           "source": "Life Insurance International",
-          "publishedAt": "2026-11-27T10:15:09.000Z",
+          "publishedAt": "2026-11-27T08:00:00.000Z",
           "tags": [
             "Product & Launches"
           ],
@@ -17438,7 +17827,7 @@
           "title": "Igloo debuts in Gulf with Dubai insurtech Democrance purchase",
           "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnZhbE5mUG4zNUhvRXU2aHRkbndkSjcyZ3UzYkE4Ti1aQVoyRmh1WUs1ZGhJM1dJT3R6Z3FqNjVHVV91VmxOZGR2ODF0ZjlnTXdUcEE5dnNYd2Zkd29sZi1PdkpUZlhRV3pGUVkxcjM2SDVvSUk2bzJGQ0prUXozQnhDTWxtMWpWLVAyWA?oc=5",
           "source": "Life Insurance International",
-          "publishedAt": "2026-11-27T10:15:09.000Z",
+          "publishedAt": "2026-11-27T08:00:00.000Z",
           "tags": [
             "Product & Launches"
           ],
@@ -41559,6 +41948,175 @@
       ]
     },
     {
+      "slug": "justos",
+      "name": "Justos",
+      "count": 2,
+      "firstSeen": "2025-06-23T07:00:00.000Z",
+      "lastSeen": "2026-11-17T14:55:54.000Z",
+      "topics": [
+        {
+          "name": "M&A",
+          "count": 1
+        },
+        {
+          "name": "Funding",
+          "count": 1
+        },
+        {
+          "name": "AI & Automation",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Dealroom",
+        "LatamList"
+      ],
+      "related": [
+        {
+          "slug": "loovi",
+          "name": "Loovi",
+          "count": 1
+        },
+        {
+          "slug": "softbank",
+          "name": "SoftBank",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFJEOXhhcVVtYXc5MDlvU0xfU1VFVnJ3MXFpUHVTVlJ6cVZBSnROSldHWFFQLXhmUVY4SWlRczZ1M21TbVpiZ000Tmo1RHpuTW95YlhUMWZ5RVV5TGowZ29MRmF3QnFkZ3k1ZnV3b1ZaX3ZMMTk1aHlMYzZpZTNwMXZObUdYTGZBc2dTZW1EbUNwUXlo?oc=5",
+          "source": "Dealroom",
+          "publishedAt": "2026-11-17T14:55:54.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "",
+          "co": [
+            "loovi",
+            "softbank"
+          ]
+        },
+        {
+          "title": "Justos lands $16.5M to expand AI tools for brokers",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WaGo0NklsSTZRNkROZmFjZDdLLWF4RGgzVEx1T0lZNjVRQnFMOFVrZV9PNTV0bm81eTYxemtzMTQ1S3NMM0h3RzUxdEFjWGpkN0w1N0V3MFB5WUpfYy1JRnh2RUR0U0RKNFFPaEtOUmFSaWxCWW5vVWdJMTLSAYIBQVVfeXFMTU5VVmZrVlMtOFJfd01tNUVadWRER29VckFLTjh2TVllWXJNdE9nTFB2bGpIQXJ6NnRERE9VNjlPZ3VOQlFpdXRJN2t1bGNTd2M1cE0td3FDV0x1amRHc1JRTGR3M2VqVDEtczNTY1g3STE2X1NCSVlPM3E0WGx2b01uUQ?oc=5",
+          "source": "LatamList",
+          "publishedAt": "2025-06-23T07:00:00.000Z",
+          "tags": [
+            "Funding",
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": []
+        }
+      ]
+    },
+    {
+      "slug": "softbank",
+      "name": "SoftBank",
+      "count": 2,
+      "firstSeen": "2026-11-12T11:47:01.000Z",
+      "lastSeen": "2026-11-17T14:55:54.000Z",
+      "topics": [
+        {
+          "name": "M&A",
+          "count": 1
+        },
+        {
+          "name": "AI & Automation",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Dealroom",
+        "Beinsure"
+      ],
+      "related": [
+        {
+          "slug": "loovi",
+          "name": "Loovi",
+          "count": 1
+        },
+        {
+          "slug": "justos",
+          "name": "Justos",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFJEOXhhcVVtYXc5MDlvU0xfU1VFVnJ3MXFpUHVTVlJ6cVZBSnROSldHWFFQLXhmUVY4SWlRczZ1M21TbVpiZ000Tmo1RHpuTW95YlhUMWZ5RVV5TGowZ29MRmF3QnFkZ3k1ZnV3b1ZaX3ZMMTk1aHlMYzZpZTNwMXZObUdYTGZBc2dTZW1EbUNwUXlo?oc=5",
+          "source": "Dealroom",
+          "publishedAt": "2026-11-17T14:55:54.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "",
+          "co": [
+            "loovi",
+            "justos"
+          ]
+        },
+        {
+          "title": "SoftBank reports $7 bn quarterly loss after $3.7 bn AI turbine writedown",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVm9Vb19qZ2ViLTVmVjFSaVIyV3U3QjhJbk1sNkk3RC1Vc1d1NlNoWHVZaEFybDhDREk5SGhVcTlyVjVWRUhDU2ZtR093cm9kNExqUlNnMjR2UWMwMmkwNm42UWRKbnNkMzhsVzlvb2hBcUlQUHc2dVk4NS0taDJTOXlIVDNCUjdacThsZkptb3dKdGJoek1Hd1c1VQ?oc=5",
+          "source": "Beinsure",
+          "publishedAt": "2026-11-12T11:47:01.000Z",
+          "tags": [
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": []
+        }
+      ]
+    },
+    {
+      "slug": "loovi",
+      "name": "Loovi",
+      "count": 1,
+      "firstSeen": "2026-11-17T14:55:54.000Z",
+      "lastSeen": "2026-11-17T14:55:54.000Z",
+      "topics": [
+        {
+          "name": "M&A",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Dealroom"
+      ],
+      "related": [
+        {
+          "slug": "justos",
+          "name": "Justos",
+          "count": 1
+        },
+        {
+          "slug": "softbank",
+          "name": "SoftBank",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFJEOXhhcVVtYXc5MDlvU0xfU1VFVnJ3MXFpUHVTVlJ6cVZBSnROSldHWFFQLXhmUVY4SWlRczZ1M21TbVpiZ000Tmo1RHpuTW95YlhUMWZ5RVV5TGowZ29MRmF3QnFkZ3k1ZnV3b1ZaX3ZMMTk1aHlMYzZpZTNwMXZObUdYTGZBc2dTZW1EbUNwUXlo?oc=5",
+          "source": "Dealroom",
+          "publishedAt": "2026-11-17T14:55:54.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "",
+          "co": [
+            "justos",
+            "softbank"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "transamerica",
       "name": "Transamerica",
       "count": 2,
@@ -41923,44 +42481,6 @@
           ],
           "summary": "",
           "co": []
-        }
-      ]
-    },
-    {
-      "slug": "ghostdraft",
-      "name": "GhostDraft",
-      "count": 1,
-      "firstSeen": "2026-11-17T13:51:50.000Z",
-      "lastSeen": "2026-11-17T13:51:50.000Z",
-      "topics": [
-        {
-          "name": "Partnerships",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "The Journal News | lohud.com"
-      ],
-      "related": [
-        {
-          "slug": "guidewire",
-          "name": "Guidewire",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "GhostDraft Named Guidewire 2026 Marketplace Technology Partner of the Year",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXpqellIZjhFQ2NYV0taYmJfUWNhTkRfLWNLZXV0RG1jS1V0S2tmQ0UyaVJ4bDIxT2tFX0xiNHlFSW42N0loa2ZYQ2dDcDRwbkhIMko3Uy1qbjcxYmpSRFljblBqTWlIaG5xTkNxeTZJbU9VT1FOLTdDNGYxSDRBbmFYN3pRWjBuTHVQRHVIYUxlWnJ1Rm95N2ZXNEdjZGhkWm9KYTZHUkRqUDBxOXNRbDdiWFZyRnhZYWJobUdnT1VVdw?oc=5",
-          "source": "The Journal News | lohud.com",
-          "publishedAt": "2026-11-17T13:51:50.000Z",
-          "tags": [
-            "Partnerships"
-          ],
-          "summary": "",
-          "co": [
-            "guidewire"
-          ]
         }
       ]
     },
@@ -42508,170 +43028,247 @@
       ]
     },
     {
-      "slug": "justos",
-      "name": "Justos",
-      "count": 2,
-      "firstSeen": "2025-06-23T07:00:00.000Z",
-      "lastSeen": "2026-11-17T09:55:20.000Z",
+      "slug": "baldwin-insurance-group",
+      "name": "Baldwin Insurance Group",
+      "count": 6,
+      "firstSeen": "2026-01-13T08:00:00.000Z",
+      "lastSeen": "2026-11-17T08:06:10.000Z",
       "topics": [
         {
           "name": "M&A",
+          "count": 3
+        },
+        {
+          "name": "Partnerships",
           "count": 1
         },
         {
-          "name": "Funding",
+          "name": "Product & Launches",
           "count": 1
         },
         {
-          "name": "AI & Automation",
+          "name": "Property & Cat",
           "count": 1
         }
       ],
       "sources": [
-        "Dealroom",
-        "LatamList"
+        "Insurance Business",
+        "Coverager",
+        "Sahm",
+        "theinsurer.com",
+        "Business Wire"
       ],
       "related": [
         {
-          "slug": "loovi",
-          "name": "Loovi",
-          "count": 1
+          "slug": "obie",
+          "name": "Obie",
+          "count": 2
         },
         {
-          "slug": "softbank",
-          "name": "SoftBank",
+          "slug": "fairway",
+          "name": "Fairway",
           "count": 1
         }
       ],
       "articles": [
         {
-          "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFJEOXhhcVVtYXc5MDlvU0xfU1VFVnJ3MXFpUHVTVlJ6cVZBSnROSldHWFFQLXhmUVY4SWlRczZ1M21TbVpiZ000Tmo1RHpuTW95YlhUMWZ5RVV5TGowZ29MRmF3QnFkZ3k1ZnV3b1ZaX3ZMMTk1aHlMYzZpZTNwMXZObUdYTGZBc2dTZW1EbUNwUXlo?oc=5",
-          "source": "Dealroom",
-          "publishedAt": "2026-11-17T09:55:20.000Z",
+          "title": "Baldwin Insurance Group take-private draws sixth shareholder probe",
+          "link": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/baldwin-insurance-group-takeprivate-draws-sixth-shareholder-probe-597659.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-11-17T08:06:10.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "Contested broker acquisitions reveal how tech capital is reshaping insurance brokerage consolidation",
+          "co": []
+        },
+        {
+          "title": "Founder Shield rebrands as The Baldwin Group",
+          "link": "https://coverager.com/founder-shield-rebrands-as-the-baldwin-group/",
+          "source": "Coverager",
+          "publishedAt": "2026-10-16T15:57:43.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Founder Shield serves ~20,000 clients through its digital insurance platform.",
+          "co": []
+        },
+        {
+          "title": "How Shifting Sentiment Around Growth and Risk Will Impact Baldwin Insurance Group (BWIN) Investors",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGY1R3pkeGpqY0M4NUZlSUtrbENVM0VIS19JU0ZVeS1kaXNiaGQ3WXFRQjNjN1p1WkFQd0FpQXQ2SllrNjJwN2lWVTBObjdmbVFBbjVQanJHOHhVUFRqMldyOW1CcFduVDhsUlRUZEJ3V3kwMk5lODNDVzV2YnRXUXdFUUMzUHhPTlZPUDl5TGxPN0lMRnFLckNFbFJtVUVuSWJidWpNUHcwZ2Y2ajdRWVZmZV9ON21WYl8xVHNYb3M4YU42UlJ5VVU0TElXTXFNOGVoTzVGWDI5eXlYLWI5c1Jn?oc=5",
+          "source": "Sahm",
+          "publishedAt": "2026-07-19T07:00:00.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Baldwin Group partners with Fairway to launch home insurance agency",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlMwelVsdnlPNGJqVzlJTTRKTTNrZjNRR0MzcS1GWlFDd0N4akduX0RaRDB3ekQ2V1NrNmxWZW53SkczcHFsaHF0bTNMeXJaNWhpSDFaQWt1ZnJ3QWpocXlheTBLRFVBLU14TE5iam1PdU1jQ1AtTmR3OVhQblJ1czFkSTdHX095c19wbEU0cGUzWXBBYU1yOHQxYlZsNWZpWXJYZmIwdUxPMEJtWElqMDMycGRkdHlhbkowaWluZnJfU0tkbzZtT3RzWUo2Zw?oc=5",
+          "source": "Insurance Business",
+          "publishedAt": "2026-02-26T08:00:00.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "fairway"
+          ]
+        },
+        {
+          "title": "The Baldwin Group acquires real estate insurtech Obie",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHNDd1B3SHo2aFBBSm55SEJTbkhyWTFTaWN5WkJkT0JYV0lkM09xbkFXbHNoalJjQWhIU0ZPcmYxbHVVeDhybWZXQ3hEZkRILWZFZmZWMFdsYmYwOTV0OWZNQ05RaDFhTUNVMGxoMzY1ZU1GZzJmT2dXLXdydkphLTVDdnhILXhyOGJHSERFSG16dnBRelpGNGdDR3FmNlQzREE?oc=5",
+          "source": "theinsurer.com",
+          "publishedAt": "2026-01-13T08:00:00.000Z",
           "tags": [
             "M&A"
           ],
           "summary": "",
           "co": [
-            "loovi",
-            "softbank"
+            "obie"
           ]
         },
         {
-          "title": "Justos lands $16.5M to expand AI tools for brokers",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9WaGo0NklsSTZRNkROZmFjZDdLLWF4RGgzVEx1T0lZNjVRQnFMOFVrZV9PNTV0bm81eTYxemtzMTQ1S3NMM0h3RzUxdEFjWGpkN0w1N0V3MFB5WUpfYy1JRnh2RUR0U0RKNFFPaEtOUmFSaWxCWW5vVWdJMTLSAYIBQVVfeXFMTU5VVmZrVlMtOFJfd01tNUVadWRER29VckFLTjh2TVllWXJNdE9nTFB2bGpIQXJ6NnRERE9VNjlPZ3VOQlFpdXRJN2t1bGNTd2M1cE0td3FDV0x1amRHc1JRTGR3M2VqVDEtczNTY1g3STE2X1NCSVlPM3E0WGx2b01uUQ?oc=5",
-          "source": "LatamList",
-          "publishedAt": "2025-06-23T07:00:00.000Z",
+          "title": "The Baldwin Group Completes Acquisition of Obie, a Leading Investment Property Insurance Platform",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3ZaSktLVGJxSEN2WTVaUkRkYktXU1NCVDE3akoyQXBHZHVfeDF4NXdtMDFjWGxyTDR2WXNvOXRITmNxVHJSa1h4TnZZeWFrd1k2T0xuWlJDX1hHaEstMEk5M3UyamRuR1NfMUxHLUFsOXhJaXF5b3pwbW4wWFZBbFhxRktSUnVnWksxUFlBNE8wM3ZFOC1TLXFMeko5Z3lKSE1aNkNoUmF5UDhsT1dwSWhSMjluS2plRGQxV1g4TlN2SWUxbWR2Z25ycGpBWXNiNEl6VGNYZ0tBNVpwaTlNTzNuV3N4VnJp?oc=5",
+          "source": "Business Wire",
+          "publishedAt": "2026-01-13T08:00:00.000Z",
           "tags": [
-            "Funding",
-            "AI & Automation"
+            "M&A",
+            "Property & Cat"
           ],
           "summary": "",
-          "co": []
+          "co": [
+            "obie"
+          ]
         }
       ]
     },
     {
-      "slug": "softbank",
-      "name": "SoftBank",
+      "slug": "lloyds-banking-group",
+      "name": "Lloyds Banking Group",
       "count": 2,
-      "firstSeen": "2026-11-12T11:47:01.000Z",
-      "lastSeen": "2026-11-17T09:55:20.000Z",
+      "firstSeen": "2026-09-15T11:05:00.000Z",
+      "lastSeen": "2026-11-17T08:00:00.000Z",
       "topics": [
         {
-          "name": "M&A",
-          "count": 1
-        },
-        {
-          "name": "AI & Automation",
+          "name": "Partnerships",
           "count": 1
         }
       ],
       "sources": [
-        "Dealroom",
-        "Beinsure"
+        "FinTech Global",
+        "Finextra"
       ],
       "related": [
         {
-          "slug": "loovi",
-          "name": "Loovi",
-          "count": 1
-        },
-        {
-          "slug": "justos",
-          "name": "Justos",
+          "slug": "superscript",
+          "name": "Superscript",
           "count": 1
         }
       ],
       "articles": [
         {
-          "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFJEOXhhcVVtYXc5MDlvU0xfU1VFVnJ3MXFpUHVTVlJ6cVZBSnROSldHWFFQLXhmUVY4SWlRczZ1M21TbVpiZ000Tmo1RHpuTW95YlhUMWZ5RVV5TGowZ29MRmF3QnFkZ3k1ZnV3b1ZaX3ZMMTk1aHlMYzZpZTNwMXZObUdYTGZBc2dTZW1EbUNwUXlo?oc=5",
-          "source": "Dealroom",
-          "publishedAt": "2026-11-17T09:55:20.000Z",
+          "title": "Lloyds taps Superscript for small business insurance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3Z5MEpCTGM1Q1FyTDh3VzlaVzhEOEktdzd1X2tSRlJtN1gzU3daMlJaTWp6ODJBTnZSZUdOVktRSU94VW1ia0FZY05HcDBydno1T0J1QVVuWVJGd2t2RTlKdUs1QXVWTy10cnduaVo2T0hhSjJWMVpicG5CRlo4WC1PNHJ6QjVUN29qU1EtVGY?oc=5",
+          "source": "FinTech Global",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
           "tags": [
-            "M&A"
+            "Partnerships"
           ],
           "summary": "",
           "co": [
-            "loovi",
-            "justos"
+            "superscript"
           ]
         },
         {
-          "title": "SoftBank reports $7 bn quarterly loss after $3.7 bn AI turbine writedown",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVm9Vb19qZ2ViLTVmVjFSaVIyV3U3QjhJbk1sNkk3RC1Vc1d1NlNoWHVZaEFybDhDREk5SGhVcTlyVjVWRUhDU2ZtR093cm9kNExqUlNnMjR2UWMwMmkwNm42UWRKbnNkMzhsVzlvb2hBcUlQUHc2dVk4NS0taDJTOXlIVDNCUjdacThsZkptb3dKdGJoek1Hd1c1VQ?oc=5",
-          "source": "Beinsure",
-          "publishedAt": "2026-11-12T11:47:01.000Z",
+          "title": "Lloyds Banking Group hunts for the UK’s next standout start-ups and scale-ups",
+          "link": "https://www.finextra.com/newsarticle/48403/lloyds-banking-group-hunts-for-the-uks-next-standout-start-ups-and-scale-ups?utm_medium=rssfinextra&utm_source=finextrafeed",
+          "source": "Finextra",
+          "publishedAt": "2026-09-15T11:05:00.000Z",
           "tags": [
-            "AI & Automation"
+            "Industry"
           ],
-          "summary": "",
+          "summary": "Lloyds Banking Group is inviting ambitious start-ups and scale-ups to pitch technology that can address a range of customer needs across banking, mortgages, insurance, investments and motor finance.",
           "co": []
         }
       ]
     },
     {
-      "slug": "loovi",
-      "name": "Loovi",
+      "slug": "superscript",
+      "name": "Superscript",
       "count": 1,
-      "firstSeen": "2026-11-17T09:55:20.000Z",
-      "lastSeen": "2026-11-17T09:55:20.000Z",
+      "firstSeen": "2026-11-17T08:00:00.000Z",
+      "lastSeen": "2026-11-17T08:00:00.000Z",
       "topics": [
         {
-          "name": "M&A",
+          "name": "Partnerships",
           "count": 1
         }
       ],
       "sources": [
-        "Dealroom"
+        "FinTech Global"
       ],
       "related": [
         {
-          "slug": "justos",
-          "name": "Justos",
-          "count": 1
-        },
-        {
-          "slug": "softbank",
-          "name": "SoftBank",
+          "slug": "lloyds-banking-group",
+          "name": "Lloyds Banking Group",
           "count": 1
         }
       ],
       "articles": [
         {
-          "title": "Brazil's Loovi acquires SoftBank-backed insurtech Justos",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTFJEOXhhcVVtYXc5MDlvU0xfU1VFVnJ3MXFpUHVTVlJ6cVZBSnROSldHWFFQLXhmUVY4SWlRczZ1M21TbVpiZ000Tmo1RHpuTW95YlhUMWZ5RVV5TGowZ29MRmF3QnFkZ3k1ZnV3b1ZaX3ZMMTk1aHlMYzZpZTNwMXZObUdYTGZBc2dTZW1EbUNwUXlo?oc=5",
-          "source": "Dealroom",
-          "publishedAt": "2026-11-17T09:55:20.000Z",
+          "title": "Lloyds taps Superscript for small business insurance",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3Z5MEpCTGM1Q1FyTDh3VzlaVzhEOEktdzd1X2tSRlJtN1gzU3daMlJaTWp6ODJBTnZSZUdOVktRSU94VW1ia0FZY05HcDBydno1T0J1QVVuWVJGd2t2RTlKdUs1QXVWTy10cnduaVo2T0hhSjJWMVpicG5CRlo4WC1PNHJ6QjVUN29qU1EtVGY?oc=5",
+          "source": "FinTech Global",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
           "tags": [
-            "M&A"
+            "Partnerships"
           ],
           "summary": "",
           "co": [
-            "justos",
-            "softbank"
+            "lloyds-banking-group"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ghostdraft",
+      "name": "GhostDraft",
+      "count": 1,
+      "firstSeen": "2026-11-17T08:00:00.000Z",
+      "lastSeen": "2026-11-17T08:00:00.000Z",
+      "topics": [
+        {
+          "name": "Partnerships",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "The Journal News | lohud.com"
+      ],
+      "related": [
+        {
+          "slug": "guidewire",
+          "name": "Guidewire",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "GhostDraft Named Guidewire 2026 Marketplace Technology Partner of the Year",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRXpqellIZjhFQ2NYV0taYmJfUWNhTkRfLWNLZXV0RG1jS1V0S2tmQ0UyaVJ4bDIxT2tFX0xiNHlFSW42N0loa2ZYQ2dDcDRwbkhIMko3Uy1qbjcxYmpSRFljblBqTWlIaG5xTkNxeTZJbU9VT1FOLTdDNGYxSDRBbmFYN3pRWjBuTHVQRHVIYUxlWnJ1Rm95N2ZXNEdjZGhkWm9KYTZHUkRqUDBxOXNRbDdiWFZyRnhZYWJobUdnT1VVdw?oc=5",
+          "source": "The Journal News | lohud.com",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
+          "tags": [
+            "Partnerships"
+          ],
+          "summary": "",
+          "co": [
+            "guidewire"
           ]
         }
       ]
@@ -42681,7 +43278,7 @@
       "name": "Slingshot",
       "count": 17,
       "firstSeen": "2026-10-22T07:00:00.000Z",
-      "lastSeen": "2026-11-17T09:11:01.000Z",
+      "lastSeen": "2026-11-17T08:00:00.000Z",
       "topics": [
         {
           "name": "Funding",
@@ -42736,7 +43333,7 @@
           "title": "InsurTech November 2026: Slingshot $27M, Agentic Claims Rise",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZkEyM2pKMUtHb21FUTRlQXl6eEZMNE5DNkVqUW1IekNHT1BNMnc4OEZIalNjMUZMbEkxNzFkQTZ5bWxrMlBmaVUtRDhUSEF4LVZYNmNDWnpsU3V3REcxLVdleDl5LXgxb2dBNFNWWmFrRi1CdzBGOHEyM2lSYThtUXR1bThka3owMXJySXlnWlpjdTNrVTEtVllaU1pneHdjVEtrSGhRZXFOYklJNWhDdTk0UUlYbDRFVUVkMlMtQmtMNWx3YmtuLUNoVW5rMEEt?oc=5",
           "source": "FinanceX Magazine",
-          "publishedAt": "2026-11-17T09:11:01.000Z",
+          "publishedAt": "2026-11-17T08:00:00.000Z",
           "tags": [
             "AI & Automation",
             "Claims & Underwriting"
@@ -42948,214 +43545,6 @@
           ],
           "summary": "",
           "co": []
-        }
-      ]
-    },
-    {
-      "slug": "baldwin-insurance-group",
-      "name": "Baldwin Insurance Group",
-      "count": 6,
-      "firstSeen": "2026-01-13T08:00:00.000Z",
-      "lastSeen": "2026-11-17T08:06:10.000Z",
-      "topics": [
-        {
-          "name": "M&A",
-          "count": 3
-        },
-        {
-          "name": "Partnerships",
-          "count": 1
-        },
-        {
-          "name": "Product & Launches",
-          "count": 1
-        },
-        {
-          "name": "Property & Cat",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "Insurance Business",
-        "Coverager",
-        "Sahm",
-        "theinsurer.com",
-        "Business Wire"
-      ],
-      "related": [
-        {
-          "slug": "obie",
-          "name": "Obie",
-          "count": 2
-        },
-        {
-          "slug": "fairway",
-          "name": "Fairway",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Baldwin Insurance Group take-private draws sixth shareholder probe",
-          "link": "https://www.insurancebusinessmag.com/us/news/mergers-acquisitions/baldwin-insurance-group-takeprivate-draws-sixth-shareholder-probe-597659.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-11-17T08:06:10.000Z",
-          "tags": [
-            "M&A"
-          ],
-          "summary": "Contested broker acquisitions reveal how tech capital is reshaping insurance brokerage consolidation",
-          "co": []
-        },
-        {
-          "title": "Founder Shield rebrands as The Baldwin Group",
-          "link": "https://coverager.com/founder-shield-rebrands-as-the-baldwin-group/",
-          "source": "Coverager",
-          "publishedAt": "2026-10-16T15:57:43.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "Founder Shield serves ~20,000 clients through its digital insurance platform.",
-          "co": []
-        },
-        {
-          "title": "How Shifting Sentiment Around Growth and Risk Will Impact Baldwin Insurance Group (BWIN) Investors",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQaGY1R3pkeGpqY0M4NUZlSUtrbENVM0VIS19JU0ZVeS1kaXNiaGQ3WXFRQjNjN1p1WkFQd0FpQXQ2SllrNjJwN2lWVTBObjdmbVFBbjVQanJHOHhVUFRqMldyOW1CcFduVDhsUlRUZEJ3V3kwMk5lODNDVzV2YnRXUXdFUUMzUHhPTlZPUDl5TGxPN0lMRnFLckNFbFJtVUVuSWJidWpNUHcwZ2Y2ajdRWVZmZV9ON21WYl8xVHNYb3M4YU42UlJ5VVU0TElXTXFNOGVoTzVGWDI5eXlYLWI5c1Jn?oc=5",
-          "source": "Sahm",
-          "publishedAt": "2026-07-19T07:00:00.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Baldwin Group partners with Fairway to launch home insurance agency",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTlMwelVsdnlPNGJqVzlJTTRKTTNrZjNRR0MzcS1GWlFDd0N4akduX0RaRDB3ekQ2V1NrNmxWZW53SkczcHFsaHF0bTNMeXJaNWhpSDFaQWt1ZnJ3QWpocXlheTBLRFVBLU14TE5iam1PdU1jQ1AtTmR3OVhQblJ1czFkSTdHX095c19wbEU0cGUzWXBBYU1yOHQxYlZsNWZpWXJYZmIwdUxPMEJtWElqMDMycGRkdHlhbkowaWluZnJfU0tkbzZtT3RzWUo2Zw?oc=5",
-          "source": "Insurance Business",
-          "publishedAt": "2026-02-26T08:00:00.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "fairway"
-          ]
-        },
-        {
-          "title": "The Baldwin Group acquires real estate insurtech Obie",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOHNDd1B3SHo2aFBBSm55SEJTbkhyWTFTaWN5WkJkT0JYV0lkM09xbkFXbHNoalJjQWhIU0ZPcmYxbHVVeDhybWZXQ3hEZkRILWZFZmZWMFdsYmYwOTV0OWZNQ05RaDFhTUNVMGxoMzY1ZU1GZzJmT2dXLXdydkphLTVDdnhILXhyOGJHSERFSG16dnBRelpGNGdDR3FmNlQzREE?oc=5",
-          "source": "theinsurer.com",
-          "publishedAt": "2026-01-13T08:00:00.000Z",
-          "tags": [
-            "M&A"
-          ],
-          "summary": "",
-          "co": [
-            "obie"
-          ]
-        },
-        {
-          "title": "The Baldwin Group Completes Acquisition of Obie, a Leading Investment Property Insurance Platform",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPX3ZaSktLVGJxSEN2WTVaUkRkYktXU1NCVDE3akoyQXBHZHVfeDF4NXdtMDFjWGxyTDR2WXNvOXRITmNxVHJSa1h4TnZZeWFrd1k2T0xuWlJDX1hHaEstMEk5M3UyamRuR1NfMUxHLUFsOXhJaXF5b3pwbW4wWFZBbFhxRktSUnVnWksxUFlBNE8wM3ZFOC1TLXFMeko5Z3lKSE1aNkNoUmF5UDhsT1dwSWhSMjluS2plRGQxV1g4TlN2SWUxbWR2Z25ycGpBWXNiNEl6VGNYZ0tBNVpwaTlNTzNuV3N4VnJp?oc=5",
-          "source": "Business Wire",
-          "publishedAt": "2026-01-13T08:00:00.000Z",
-          "tags": [
-            "M&A",
-            "Property & Cat"
-          ],
-          "summary": "",
-          "co": [
-            "obie"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "lloyds-banking-group",
-      "name": "Lloyds Banking Group",
-      "count": 2,
-      "firstSeen": "2026-09-15T11:05:00.000Z",
-      "lastSeen": "2026-11-17T08:00:00.000Z",
-      "topics": [
-        {
-          "name": "Partnerships",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "FinTech Global",
-        "Finextra"
-      ],
-      "related": [
-        {
-          "slug": "superscript",
-          "name": "Superscript",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Lloyds taps Superscript for small business insurance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3Z5MEpCTGM1Q1FyTDh3VzlaVzhEOEktdzd1X2tSRlJtN1gzU3daMlJaTWp6ODJBTnZSZUdOVktRSU94VW1ia0FZY05HcDBydno1T0J1QVVuWVJGd2t2RTlKdUs1QXVWTy10cnduaVo2T0hhSjJWMVpicG5CRlo4WC1PNHJ6QjVUN29qU1EtVGY?oc=5",
-          "source": "FinTech Global",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "tags": [
-            "Partnerships"
-          ],
-          "summary": "",
-          "co": [
-            "superscript"
-          ]
-        },
-        {
-          "title": "Lloyds Banking Group hunts for the UK’s next standout start-ups and scale-ups",
-          "link": "https://www.finextra.com/newsarticle/48403/lloyds-banking-group-hunts-for-the-uks-next-standout-start-ups-and-scale-ups?utm_medium=rssfinextra&utm_source=finextrafeed",
-          "source": "Finextra",
-          "publishedAt": "2026-09-15T11:05:00.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "Lloyds Banking Group is inviting ambitious start-ups and scale-ups to pitch technology that can address a range of customer needs across banking, mortgages, insurance, investments and motor finance.",
-          "co": []
-        }
-      ]
-    },
-    {
-      "slug": "superscript",
-      "name": "Superscript",
-      "count": 1,
-      "firstSeen": "2026-11-17T08:00:00.000Z",
-      "lastSeen": "2026-11-17T08:00:00.000Z",
-      "topics": [
-        {
-          "name": "Partnerships",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "FinTech Global"
-      ],
-      "related": [
-        {
-          "slug": "lloyds-banking-group",
-          "name": "Lloyds Banking Group",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Lloyds taps Superscript for small business insurance",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZ3Z5MEpCTGM1Q1FyTDh3VzlaVzhEOEktdzd1X2tSRlJtN1gzU3daMlJaTWp6ODJBTnZSZUdOVktRSU94VW1ia0FZY05HcDBydno1T0J1QVVuWVJGd2t2RTlKdUs1QXVWTy10cnduaVo2T0hhSjJWMVpicG5CRlo4WC1PNHJ6QjVUN29qU1EtVGY?oc=5",
-          "source": "FinTech Global",
-          "publishedAt": "2026-11-17T08:00:00.000Z",
-          "tags": [
-            "Partnerships"
-          ],
-          "summary": "",
-          "co": [
-            "lloyds-banking-group"
-          ]
         }
       ]
     },
@@ -66940,95 +67329,6 @@
       ]
     },
     {
-      "slug": "y-combinator",
-      "name": "Y Combinator",
-      "count": 4,
-      "firstSeen": "2026-02-25T08:00:00.000Z",
-      "lastSeen": "2026-10-29T11:28:29.000Z",
-      "topics": [
-        {
-          "name": "AI & Automation",
-          "count": 3
-        },
-        {
-          "name": "Funding",
-          "count": 2
-        }
-      ],
-      "sources": [
-        "Beinsure",
-        "Dealroom",
-        "TechCrunch",
-        "The Tech Buzz"
-      ],
-      "related": [
-        {
-          "slug": "harper",
-          "name": "Harper",
-          "count": 2
-        },
-        {
-          "slug": "ageospatial",
-          "name": "Ageospatial",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Y Combinator’s Winter 2027 startup priorities focus on AI, insurance, fintech, and robotics",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ya0VUTG5aemE1UDJULXY3ODRacnNVWlVRYklialVGdWdZUnNwMzd3VWVlWUU2T0x3NzlxZjc4YTVaZDRCTHowUnAxbC1WSDZqUmhqamVkcmtvSkt0VjNEWFFlZGF0WVNOa3NsRzNmWjhlVUJJWUx6TkxRVQ?oc=5",
-          "source": "Beinsure",
-          "publishedAt": "2026-10-29T11:28:29.000Z",
-          "tags": [
-            "AI & Automation"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Y Combinator backs Swiss insurtech Ageospatial for Fall 2026 cohort",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3dLQ0dHMzlQOU1aWVFtYmlwRnNOSmtiS3Ezdm5PbVRVZTdGOUduTW1Pd0djNEZXUmZfTHFIVzFPeEp2a0xQQzFJNFdWOWtfcmZuQU9UT01QSFJDb05tbUNwRVRrb1Y3MWRzUk9ZLU9DcTNYRENpaVdVUXIxNkdEV1RlX3hBQVhCVHhBUlA0MEhJYU1zQTVFVm9iNFlyQU0xOEtN?oc=5",
-          "source": "Dealroom",
-          "publishedAt": "2026-10-07T20:35:08.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "",
-          "co": [
-            "ageospatial"
-          ]
-        },
-        {
-          "title": "Y Combinator grad and AI insurance brokerage Harper raises $47M",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTRWWXdKUXVFejYxZi1PWEVMa0Y5ZmhueG52Y09iVnNBdzVxQlZsZHJ6Y05vNXlWWmE1elRyM1p6aVMxWV92a1ExTFVmZkl5eXl5N2Z4UjFlUGxKNnBqYTBxa2g3QVplanktbGZUaG9sSUlKYnRNdE9YTUstcC1NOGRTWTNWZFR2N256OWx1MkVxV2ZWMUxOUA?oc=5",
-          "source": "TechCrunch",
-          "publishedAt": "2026-02-25T08:00:00.000Z",
-          "tags": [
-            "Funding",
-            "AI & Automation"
-          ],
-          "summary": "",
-          "co": [
-            "harper"
-          ]
-        },
-        {
-          "title": "YC-Backed Harper Raises $47M to Automate Insurance Brokerage",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRGRhdHBXNGxUcFlOQVZkdUZHcWJDSUpjSHdVOV9JNlNyR0tUS2lXVms3MGJHU2VBTXZ2ZGhTeGg0OG5wNnc3dmpLOTh2c05Ebl9xQ192blJCbC1jLUlBTjZQM2VfUUlaTDdMVERJWllyUFlrX0V6VXVGeFZQRWpoZGU0ZW8weHdjd3MzYjAyZHQyT1ktV1Nz?oc=5",
-          "source": "The Tech Buzz",
-          "publishedAt": "2026-02-25T08:00:00.000Z",
-          "tags": [
-            "Funding",
-            "AI & Automation"
-          ],
-          "summary": "",
-          "co": [
-            "harper"
-          ]
-        }
-      ]
-    },
-    {
       "slug": "employers-holdings",
       "name": "Employers Holdings",
       "count": 1,
@@ -89880,39 +90180,6 @@
           "summary": "",
           "co": [
             "chubb"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "ageospatial",
-      "name": "Ageospatial",
-      "count": 1,
-      "firstSeen": "2026-10-07T20:35:08.000Z",
-      "lastSeen": "2026-10-07T20:35:08.000Z",
-      "topics": [],
-      "sources": [
-        "Dealroom"
-      ],
-      "related": [
-        {
-          "slug": "y-combinator",
-          "name": "Y Combinator",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Y Combinator backs Swiss insurtech Ageospatial for Fall 2026 cohort",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3dLQ0dHMzlQOU1aWVFtYmlwRnNOSmtiS3Ezdm5PbVRVZTdGOUduTW1Pd0djNEZXUmZfTHFIVzFPeEp2a0xQQzFJNFdWOWtfcmZuQU9UT01QSFJDb05tbUNwRVRrb1Y3MWRzUk9ZLU9DcTNYRENpaVdVUXIxNkdEV1RlX3hBQVhCVHhBUlA0MEhJYU1zQTVFVm9iNFlyQU0xOEtN?oc=5",
-          "source": "Dealroom",
-          "publishedAt": "2026-10-07T20:35:08.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "",
-          "co": [
-            "y-combinator"
           ]
         }
       ]
