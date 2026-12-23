@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-23T14:29:48.444Z",
-  "count": 2803,
+  "updatedAt": "2026-12-23T20:17:33.983Z",
+  "count": 2806,
   "companies": [
     {
       "slug": "applied-systems",
       "name": "Applied Systems",
-      "count": 30,
+      "count": 32,
       "firstSeen": "2025-06-10T07:00:00.000Z",
-      "lastSeen": "2026-12-23T13:34:17.000Z",
+      "lastSeen": "2026-12-23T17:00:47.000Z",
       "topics": [
         {
           "name": "M&A",
-          "count": 9
+          "count": 11
         },
         {
           "name": "AI & Automation",
@@ -30,13 +30,14 @@
           "count": 2
         },
         {
-          "name": "Regulation",
+          "name": "Claims & Underwriting",
           "count": 1
         }
       ],
       "sources": [
-        "Insurance Journal",
         "Reinsurance News",
+        "Coverager",
+        "Insurance Journal",
         "Beinsure",
         "Program Business",
         "Built In Chicago",
@@ -46,7 +47,6 @@
         "Carrier Management",
         "Captive Insurance Times",
         "FinTech Global",
-        "Coverager",
         "FF News",
         "Insurtech Insights",
         "GlobeNewswire",
@@ -69,6 +69,16 @@
           "count": 4
         },
         {
+          "slug": "gtcr",
+          "name": "GTCR",
+          "count": 3
+        },
+        {
+          "slug": "hellman-and-friedman",
+          "name": "Hellman & Friedman",
+          "count": 2
+        },
+        {
           "slug": "open",
           "name": "Open",
           "count": 2
@@ -82,19 +92,37 @@
           "slug": "zen-insurance",
           "name": "Zen Insurance",
           "count": 2
-        },
-        {
-          "slug": "gtcr",
-          "name": "GTCR",
-          "count": 1
-        },
-        {
-          "slug": "the-zebra",
-          "name": "The Zebra",
-          "count": 1
         }
       ],
       "articles": [
+        {
+          "title": "Applied Systems to be acquired by GTCR as Hellman & Friedman retains minority stake",
+          "link": "https://www.reinsurancene.ws/applied-systems-to-be-acquired-by-gtcr-as-hellman-friedman-retains-minority-stake/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-12-23T17:00:47.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "Applied Systems, a global supplier of software and technology solutions for the insurance sector, has agreed to a change in majority ownership following a definitive agreement with private equity investor GTCR. The deal…",
+          "co": [
+            "gtcr",
+            "hellman-and-friedman"
+          ]
+        },
+        {
+          "title": "GTCR to acquire majority stake in Applied Systems",
+          "link": "https://coverager.com/gtcr-to-acquire-majority-stake-in-applied-systems/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T14:30:28.000Z",
+          "tags": [
+            "M&A",
+            "Claims & Underwriting"
+          ],
+          "summary": "The news follows GTCR’s October agreement to acquire claims technology provider CCC alongside Elliott Investment Management in a $6.1 billion deal.",
+          "co": [
+            "gtcr"
+          ]
+        },
         {
           "title": "GTCR Nears Deal to Acquire Applied Systems, Sources Say",
           "link": "https://www.insurancejournal.com/news/national/2026/12/23/896969.htm",
@@ -492,15 +520,77 @@
       ]
     },
     {
-      "slug": "gtcr",
-      "name": "GTCR",
-      "count": 3,
-      "firstSeen": "2026-10-15T18:30:37.000Z",
-      "lastSeen": "2026-12-23T13:34:17.000Z",
+      "slug": "hellman-and-friedman",
+      "name": "Hellman & Friedman",
+      "count": 2,
+      "firstSeen": "2026-09-24T14:02:34.000Z",
+      "lastSeen": "2026-12-23T17:00:47.000Z",
       "topics": [
         {
           "name": "M&A",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Reinsurance News",
+        "Insurance Journal"
+      ],
+      "related": [
+        {
+          "slug": "applied-systems",
+          "name": "Applied Systems",
           "count": 2
+        },
+        {
+          "slug": "gtcr",
+          "name": "GTCR",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Applied Systems to be acquired by GTCR as Hellman & Friedman retains minority stake",
+          "link": "https://www.reinsurancene.ws/applied-systems-to-be-acquired-by-gtcr-as-hellman-friedman-retains-minority-stake/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-12-23T17:00:47.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "Applied Systems, a global supplier of software and technology solutions for the insurance sector, has agreed to a change in majority ownership following a definitive agreement with private equity investor GTCR. The deal…",
+          "co": [
+            "applied-systems",
+            "gtcr"
+          ]
+        },
+        {
+          "title": "Hellman & Friedman Explores Sale of Applied Systems at Up to $10B, Sources Say",
+          "link": "https://www.insurancejournal.com/news/national/2026/09/24/886717.htm",
+          "source": "Insurance Journal",
+          "publishedAt": "2026-09-24T14:02:34.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Private equity firm Hellman & Friedman is exploring a sale of insurance software provider Applied Systems that could value the company at up to $10 billion, according to people familiar with the matter. The private…",
+          "co": [
+            "applied-systems"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gtcr",
+      "name": "GTCR",
+      "count": 5,
+      "firstSeen": "2026-10-15T18:30:37.000Z",
+      "lastSeen": "2026-12-23T17:00:47.000Z",
+      "topics": [
+        {
+          "name": "M&A",
+          "count": 4
+        },
+        {
+          "name": "Claims & Underwriting",
+          "count": 1
         },
         {
           "name": "Funding",
@@ -508,6 +598,8 @@
         }
       ],
       "sources": [
+        "Reinsurance News",
+        "Coverager",
         "Insurance Journal",
         "PEI Private Equity",
         "Claims Journal"
@@ -516,6 +608,11 @@
         {
           "slug": "applied-systems",
           "name": "Applied Systems",
+          "count": 3
+        },
+        {
+          "slug": "hellman-and-friedman",
+          "name": "Hellman & Friedman",
           "count": 1
         },
         {
@@ -535,6 +632,34 @@
         }
       ],
       "articles": [
+        {
+          "title": "Applied Systems to be acquired by GTCR as Hellman & Friedman retains minority stake",
+          "link": "https://www.reinsurancene.ws/applied-systems-to-be-acquired-by-gtcr-as-hellman-friedman-retains-minority-stake/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-12-23T17:00:47.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "Applied Systems, a global supplier of software and technology solutions for the insurance sector, has agreed to a change in majority ownership following a definitive agreement with private equity investor GTCR. The deal…",
+          "co": [
+            "applied-systems",
+            "hellman-and-friedman"
+          ]
+        },
+        {
+          "title": "GTCR to acquire majority stake in Applied Systems",
+          "link": "https://coverager.com/gtcr-to-acquire-majority-stake-in-applied-systems/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T14:30:28.000Z",
+          "tags": [
+            "M&A",
+            "Claims & Underwriting"
+          ],
+          "summary": "The news follows GTCR’s October agreement to acquire claims technology provider CCC alongside Elliott Investment Management in a $6.1 billion deal.",
+          "co": [
+            "applied-systems"
+          ]
+        },
         {
           "title": "GTCR Nears Deal to Acquire Applied Systems, Sources Say",
           "link": "https://www.insurancejournal.com/news/national/2026/12/23/896969.htm",
@@ -581,17 +706,17 @@
     {
       "slug": "damco",
       "name": "Damco",
-      "count": 2,
+      "count": 3,
       "firstSeen": "2026-10-08T15:34:20.000Z",
-      "lastSeen": "2026-12-23T13:30:00.000Z",
+      "lastSeen": "2026-12-23T16:30:00.000Z",
       "topics": [
         {
           "name": "AI & Automation",
-          "count": 2
+          "count": 3
         },
         {
           "name": "Product & Launches",
-          "count": 1
+          "count": 2
         },
         {
           "name": "Property & Cat",
@@ -599,11 +724,24 @@
         }
       ],
       "sources": [
+        "01net",
         "Business Wire",
         "The Manila Times"
       ],
       "related": [],
       "articles": [
+        {
+          "title": "Damco Solutions Introduces AI Voice Agents for Insurance Workflows",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPemZreUg4eVp5TW40TUtMRnJpWVlKX1BEc1I1MkxSajNtalhwMkU4UnpwZTJ4andVNlROOXhuZExpdGdma0xIaHRPQUJnamwxRXJyTWlaUGRQMlZrek5XcVQ4RGxBWGtYZEQ2OGlTdVZVV1k4LTRQazRuTTE1NWVqWHBsTkVsbFdNY0QySXBWeTNWdw?oc=5",
+          "source": "01net",
+          "publishedAt": "2026-12-23T16:30:00.000Z",
+          "tags": [
+            "Product & Launches",
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": []
+        },
         {
           "title": "Damco Solutions Introduces AI Voice Agents for Insurance Workflows",
           "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOURKZm5YamhMUmN2UUVJZEFsZDBmX2Q2YmVPTFZYMWlLS05QYnNVUEZMUHIwTWJJeVNQcHhqTXc2T3dQTkhJNmdGbktxZUtPSzVOVElaaFZoR2VEN2pMaUl3ZHM0MG5LQ3cwc0JZZ21EdHZFS25iRE5BcWVmV29DRlM3ZzRRaDktb3pDbElJMXJJWEgwM3lDX283bXlFbnZPLWZqNnpYd3AtR2NJbzljSFd2T3hKSVJkV214d0Z3M00?oc=5",
@@ -626,6 +764,718 @@
             "Property & Cat"
           ],
           "summary": "",
+          "co": []
+        }
+      ]
+    },
+    {
+      "slug": "sumitomo-life",
+      "name": "Sumitomo Life",
+      "count": 2,
+      "firstSeen": "2026-10-16T14:46:07.000Z",
+      "lastSeen": "2026-12-23T15:18:41.000Z",
+      "topics": [
+        {
+          "name": "M&A",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager",
+        "Insurance Business"
+      ],
+      "related": [
+        {
+          "slug": "dai-ichi-life",
+          "name": "Dai-ichi Life",
+          "count": 1
+        },
+        {
+          "slug": "japan-post-insurance",
+          "name": "Japan Post Insurance",
+          "count": 1
+        },
+        {
+          "slug": "yoyogi-animation-group",
+          "name": "Yoyogi Animation Group",
+          "count": 1
+        },
+        {
+          "slug": "symetra",
+          "name": "Symetra",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Dai-ichi Life, Sumitomo Life and Japan Post Insurance back Yoyogi Animation Group",
+          "link": "https://coverager.com/dai-ichi-life-sumitomo-life-and-japan-post-insurance-back-yoyogi-animation-group/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T15:18:41.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Sumitomo Life tied the investment to its broader well-being strategy.",
+          "co": [
+            "dai-ichi-life",
+            "japan-post-insurance",
+            "yoyogi-animation-group"
+          ]
+        },
+        {
+          "title": "Sumitomo Life sets Symetra loose on US deal hunt as Japan’s insurers keep buying American",
+          "link": "https://www.insurancebusinessmag.com/us/news/life-insurance/sumitomo-life-sets-symetra-loose-on-us-deal-hunt-as-japans-insurers-keep-buying-american-593864.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-10-16T14:46:07.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "The Japanese mutual has earmarked up to ¥1 trillion for acquisitions, and wants its Bellevue-based subsidiary to find targets that fit alongside, not on top of, what it already does",
+          "co": [
+            "symetra"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "japan-post-insurance",
+      "name": "Japan Post Insurance",
+      "count": 4,
+      "firstSeen": "2026-11-27T10:00:28.000Z",
+      "lastSeen": "2026-12-23T15:18:41.000Z",
+      "topics": [
+        {
+          "name": "Property & Cat",
+          "count": 3
+        },
+        {
+          "name": "Auto & Mobility",
+          "count": 2
+        },
+        {
+          "name": "Partnerships",
+          "count": 2
+        },
+        {
+          "name": "Health & Life",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager",
+        "Reinsurance News",
+        "Artemis"
+      ],
+      "related": [
+        {
+          "slug": "scor",
+          "name": "SCOR",
+          "count": 3
+        },
+        {
+          "slug": "dai-ichi-life",
+          "name": "Dai-ichi Life",
+          "count": 1
+        },
+        {
+          "slug": "sumitomo-life",
+          "name": "Sumitomo Life",
+          "count": 1
+        },
+        {
+          "slug": "yoyogi-animation-group",
+          "name": "Yoyogi Animation Group",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Dai-ichi Life, Sumitomo Life and Japan Post Insurance back Yoyogi Animation Group",
+          "link": "https://coverager.com/dai-ichi-life-sumitomo-life-and-japan-post-insurance-back-yoyogi-animation-group/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T15:18:41.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Sumitomo Life tied the investment to its broader well-being strategy.",
+          "co": [
+            "dai-ichi-life",
+            "sumitomo-life",
+            "yoyogi-animation-group"
+          ]
+        },
+        {
+          "title": "SCOR finalises reinsurance transactions with Japan Post Insurance",
+          "link": "https://www.reinsurancene.ws/scor-finalises-reinsurance-transactions-with-japan-post-insurance/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-12-18T12:30:12.000Z",
+          "tags": [
+            "Health & Life",
+            "Auto & Mobility",
+            "Property & Cat"
+          ],
+          "summary": "Global reinsurer SCOR has announced the completion of the reinsurance transactions relating to the cession of Japan Post Insurance’s Postal Life Insurance policies, alongside the investment in a reinsurance vehicle…",
+          "co": [
+            "scor"
+          ]
+        },
+        {
+          "title": "Boards approve SCOR and Japan Post Insurance’s reinsurance vehicle partnership",
+          "link": "https://www.artemis.bm/news/boards-approve-scor-and-japan-post-insurances-reinsurance-vehicle-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=boards-approve-scor-and-japan-post-insurances-reinsurance-vehicle-partnership",
+          "source": "Artemis",
+          "publishedAt": "2026-11-27T11:30:49.000Z",
+          "tags": [
+            "Partnerships",
+            "Auto & Mobility",
+            "Property & Cat"
+          ],
+          "summary": "",
+          "co": [
+            "scor"
+          ]
+        },
+        {
+          "title": "Boards of SCOR and Japan Post Insurance approve reinsurance partnership",
+          "link": "https://www.reinsurancene.ws/boards-of-scor-and-japan-post-insurance-approve-reinsurance-partnership/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-11-27T10:00:28.000Z",
+          "tags": [
+            "Partnerships",
+            "Property & Cat"
+          ],
+          "summary": "The boards of SCOR and Japan Post Insurance Co., Ltd. have approved the implementation of a previously announced transaction, under which Japan Post Insurance will cede to SCOR the longevity risk associated with a…",
+          "co": [
+            "scor"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "dai-ichi-life",
+      "name": "Dai-ichi Life",
+      "count": 1,
+      "firstSeen": "2026-12-23T15:18:41.000Z",
+      "lastSeen": "2026-12-23T15:18:41.000Z",
+      "topics": [],
+      "sources": [
+        "Coverager"
+      ],
+      "related": [
+        {
+          "slug": "sumitomo-life",
+          "name": "Sumitomo Life",
+          "count": 1
+        },
+        {
+          "slug": "japan-post-insurance",
+          "name": "Japan Post Insurance",
+          "count": 1
+        },
+        {
+          "slug": "yoyogi-animation-group",
+          "name": "Yoyogi Animation Group",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Dai-ichi Life, Sumitomo Life and Japan Post Insurance back Yoyogi Animation Group",
+          "link": "https://coverager.com/dai-ichi-life-sumitomo-life-and-japan-post-insurance-back-yoyogi-animation-group/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T15:18:41.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Sumitomo Life tied the investment to its broader well-being strategy.",
+          "co": [
+            "sumitomo-life",
+            "japan-post-insurance",
+            "yoyogi-animation-group"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "yoyogi-animation-group",
+      "name": "Yoyogi Animation Group",
+      "count": 1,
+      "firstSeen": "2026-12-23T15:18:41.000Z",
+      "lastSeen": "2026-12-23T15:18:41.000Z",
+      "topics": [],
+      "sources": [
+        "Coverager"
+      ],
+      "related": [
+        {
+          "slug": "dai-ichi-life",
+          "name": "Dai-ichi Life",
+          "count": 1
+        },
+        {
+          "slug": "sumitomo-life",
+          "name": "Sumitomo Life",
+          "count": 1
+        },
+        {
+          "slug": "japan-post-insurance",
+          "name": "Japan Post Insurance",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Dai-ichi Life, Sumitomo Life and Japan Post Insurance back Yoyogi Animation Group",
+          "link": "https://coverager.com/dai-ichi-life-sumitomo-life-and-japan-post-insurance-back-yoyogi-animation-group/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T15:18:41.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Sumitomo Life tied the investment to its broader well-being strategy.",
+          "co": [
+            "dai-ichi-life",
+            "sumitomo-life",
+            "japan-post-insurance"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "verisk",
+      "name": "Verisk",
+      "count": 24,
+      "firstSeen": "2026-03-18T07:00:00.000Z",
+      "lastSeen": "2026-12-23T15:00:03.000Z",
+      "topics": [
+        {
+          "name": "Product & Launches",
+          "count": 10
+        },
+        {
+          "name": "Claims & Underwriting",
+          "count": 9
+        },
+        {
+          "name": "AI & Automation",
+          "count": 9
+        },
+        {
+          "name": "Partnerships",
+          "count": 7
+        },
+        {
+          "name": "Property & Cat",
+          "count": 5
+        },
+        {
+          "name": "Leadership",
+          "count": 2
+        }
+      ],
+      "sources": [
+        "Reinsurance News",
+        "Coverager",
+        "Insurance Business",
+        "Captive Insurance Times",
+        "Insurtech Insights",
+        "Insurance Journal",
+        "citybiz",
+        "GlobeNewswire",
+        "ROI-NJ"
+      ],
+      "related": [
+        {
+          "slug": "one-call",
+          "name": "One Call",
+          "count": 4
+        },
+        {
+          "slug": "applied-systems",
+          "name": "Applied Systems",
+          "count": 4
+        },
+        {
+          "slug": "mckenzie-intelligence-services",
+          "name": "McKenzie Intelligence Services",
+          "count": 2
+        },
+        {
+          "slug": "zen-insurance",
+          "name": "Zen Insurance",
+          "count": 2
+        },
+        {
+          "slug": "amazon",
+          "name": "Amazon",
+          "count": 1
+        },
+        {
+          "slug": "microsoft",
+          "name": "Microsoft",
+          "count": 1
+        },
+        {
+          "slug": "acculynx",
+          "name": "AccuLynx",
+          "count": 1
+        },
+        {
+          "slug": "qantev",
+          "name": "Qantev",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Property claims rise across US and Canada as Verisk reports continued pressure on rebuilding costs",
+          "link": "https://www.reinsurancene.ws/property-claims-rise-across-us-and-canada-as-verisk-reports-continued-pressure-on-rebuilding-costs/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-12-23T15:00:03.000Z",
+          "tags": [
+            "Claims & Underwriting"
+          ],
+          "summary": "Verisk, a data analytics and technology company specialising in risk assessment and solutions for the insurance and property restoration sectors, has published its Quarterly Property Report for July to September 2026.…",
+          "co": []
+        },
+        {
+          "title": "Verisk expands insurance intelligence access across AI platforms",
+          "link": "https://www.reinsurancene.ws/verisk-expands-insurance-intelligence-access-across-ai-platforms/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-10-28T15:30:36.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches",
+            "AI & Automation"
+          ],
+          "summary": "Verisk, a strategic data analytics and technology partner to the global insurance industry, has broadened insurers’ access to its proprietary intelligence through enterprise AI platforms. The firm has unveiled new…",
+          "co": []
+        },
+        {
+          "title": "Verisk brings insurance intelligence to AI platforms",
+          "link": "https://coverager.com/verisk-brings-insurance-intelligence-to-ai-platforms/",
+          "source": "Coverager",
+          "publishedAt": "2026-10-28T14:28:29.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches",
+            "AI & Automation",
+            "Claims & Underwriting"
+          ],
+          "summary": "The new integrations build on the launch of Verisk Underwriting Intelligence in Claude earlier this year.",
+          "co": []
+        },
+        {
+          "title": "Verisk adds Amazon Quick and Microsoft Copilot integrations",
+          "link": "https://coverager.com/verisk-adds-amazon-quick-and-microsoft-copilot-integrations/",
+          "source": "Coverager",
+          "publishedAt": "2026-10-28T14:28:29.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches",
+            "AI & Automation",
+            "Claims & Underwriting"
+          ],
+          "summary": "The integrations follow the launch of Verisk Underwriting Intelligence in Claude earlier this year.",
+          "co": [
+            "amazon",
+            "microsoft"
+          ]
+        },
+        {
+          "title": "Verisk loses Delaware Supreme Court appeal and keeps pursuing AccuLynx deal",
+          "link": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/verisk-loses-delaware-supreme-court-appeal-and-keeps-pursuing-acculynx-deal-594837.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-10-25T16:15:50.000Z",
+          "tags": [
+            "Regulation"
+          ],
+          "summary": "The insurance data giant tried to walk away from buying the roofing software firm after an FTC review dragged on. Delaware’s highest court has now upheld an order requiring it to see the process through.",
+          "co": [
+            "acculynx"
+          ]
+        },
+        {
+          "title": "One Call launches digital-first Zen Insurance with Verisk and Applied Systems",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU0FhY003NUdsS01qWnlVaDgwUV9mdUhSWFU0UzdDNk9odXhuWHFyYlVIdXp2N1FkSF9XQTdmVGJxUnVsdWtSY0VqWjJuVjlYTWRlLWhhRTBENHRvWGFRQi1kMnNrS3hkOUVjWkt3Wm9KbmlubXBlNmpwcFhKOHFGX3ozdUs0Qk9DajU3QWRLMmZWTXBtcUtXZFJ2cmhGWk5qa2lHd24tdEZ0dEltRDlJZ1pyRUtVU0RWU1ZEOEJ3anFMSkp0eFlXMHJBRXZ5bkZHN050NXZjMC1MczQzRE9zRjFFZlIzRTRVZGplOTZMT2pQUlNCZ196M1U0VkZJMG9vdDVwQQ?oc=5",
+          "source": "Captive Insurance Times",
+          "publishedAt": "2026-10-08T03:34:27.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "one-call",
+            "applied-systems"
+          ]
+        },
+        {
+          "title": "One Call launches digital-first Zen Insurance with Verisk and Applied Systems",
+          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNDRKQkNtNWx5YmZNSEdiWlllaFJQb0dXWjBGaVBEYm8xNkQ1bjVBZFBFMzFOT0FUMVRyWldlaU1yWUxXdVBIbUFrX2JGZTNBdXdJR1c2cnkyZzhJRWMyODB3Y0JwcFM0NnUzTGVIRnhWRUd5VWJVOHBqcFlqMWhUZ1lUUUhhRTd2YXJpY1R1Q3FPVXpRT29HN2Nfakt3VXcycE02WGozUklLaFpfYWFEWG1Xei0zUjRpOUp4emJEOXJXeVlfcjhYNEdyR1NkM1BIWklqQ1hxaTNGZDd2UkpTUE5MQll5QzhQQ2JqbXIxUlZoWk1xSnlsdm1JcXI5RmVFTUJCclk3eTBEaXdIMkxDLVBCcFI3SXZ4Vm4zV2htdjg0YTVEVjhLVzF3?oc=5",
+          "source": "Captive Insurance Times",
+          "publishedAt": "2026-10-04T13:50:49.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "one-call",
+            "applied-systems"
+          ]
+        },
+        {
+          "title": "Greg Alling joins Verisk as President of Casualty Solutions",
+          "link": "https://www.reinsurancene.ws/greg-alling-joins-verisk-as-president-of-casualty-solutions/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-09-16T10:00:11.000Z",
+          "tags": [
+            "Partnerships",
+            "Leadership"
+          ],
+          "summary": "Verisk, a strategic data analytics and technology partner serving the global insurance industry, has appointed Greg Alling as President of its Casualty Solutions business, effective immediately. In his new role, Alling…",
+          "co": []
+        },
+        {
+          "title": "Verisk and Qantev collaborate to help health insurers in APAC and GCC markets",
+          "link": "https://www.insurtechinsights.com/verisk-and-qantev-collaborate-to-help-health-insurers-in-apac-and-gcc-markets/",
+          "source": "Insurtech Insights",
+          "publishedAt": "2026-09-16T09:47:11.000Z",
+          "tags": [
+            "Partnerships",
+            "AI & Automation",
+            "Claims & Underwriting",
+            "Health & Life"
+          ],
+          "summary": "Verisk and Qantev, an AI claims intelligence platform for health and life insurers, have announced a collaboration for insurers in the Asia-Pacific and Gulf Cooperation Council markets, designed to help health and life…",
+          "co": [
+            "qantev"
+          ]
+        },
+        {
+          "title": "Insurance moves: Skyline Public, Marsh, Smart Choice, HDI and Verisk",
+          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/insurance-moves-skyline-public-marsh-smart-choice-hdi-and-verisk-589888.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-09-16T02:05:59.000Z",
+          "tags": [
+            "AI & Automation"
+          ],
+          "summary": "They include a new VP of AI strategy and a new CMO",
+          "co": [
+            "skyline-public",
+            "marsh",
+            "smart-choice",
+            "hdi-global"
+          ]
+        },
+        {
+          "title": "Verisk releases Fraud Discovery platform connecting intelligence, analytics, and investigations",
+          "link": "https://www.insurtechinsights.com/verisk-releases-fraud-discovery-platform-connecting-intelligence-analytics-and-investigations/",
+          "source": "Insurtech Insights",
+          "publishedAt": "2026-09-10T13:01:40.000Z",
+          "tags": [
+            "Product & Launches",
+            "Claims & Underwriting"
+          ],
+          "summary": "Verisk has announced Verisk Fraud Discovery, a fraud prevention platform that unifies fraud intelligence, advanced analytics, network analysis, digital media forensics, and case management into a single, scalable…",
+          "co": []
+        },
+        {
+          "title": "Verisk launches US data centre database to help insurers assess growing AI infrastructure risks",
+          "link": "https://www.reinsurancene.ws/verisk-launches-us-data-centre-database-to-help-insurers-assess-growing-ai-infrastructure-risks/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-09-03T12:00:21.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches",
+            "AI & Automation",
+            "Property & Cat"
+          ],
+          "summary": "Verisk, a strategic data analytics and technology partner serving the global insurance industry, has introduced a new US Data Center Exposure Database aimed at helping insurers, reinsurers and brokers assess the growing…",
+          "co": []
+        },
+        {
+          "title": "Global insurers must prepare to absorb $171bn in insured cat losses each year: Verisk",
+          "link": "https://www.insurtechinsights.com/global-insurers-must-prepare-to-absorb-171bn-in-insured-cat-losses-each-year-verisk/",
+          "source": "Insurtech Insights",
+          "publishedAt": "2026-09-01T16:47:11.000Z",
+          "tags": [
+            "Property & Cat"
+          ],
+          "summary": "The insurance industry should be prepared to withstand $171bn in insured catastrophe losses on average in a given year, according to Verisk's 2026 Global Modelled Catastrophe Losses Report. That figure is up $19bn from…",
+          "co": []
+        },
+        {
+          "title": "Global Insured Catastrophe Losses Expected to Average $171 Billion Annually: Verisk",
+          "link": "https://www.insurancejournal.com/news/international/2026/09/01/883555.htm",
+          "source": "Insurance Journal",
+          "publishedAt": "2026-09-01T15:00:33.000Z",
+          "tags": [
+            "Property & Cat"
+          ],
+          "summary": "The insurance industry should be prepared to withstand $171 billion in insured catastrophe losses, on average in a given year, up $19 billion from a year ago, according to Verisk, the data analytics and technology…",
+          "co": []
+        },
+        {
+          "title": "Verisk promotes Harry White to Head of Property Claim Services",
+          "link": "https://www.reinsurancene.ws/verisk-promotes-harry-white-to-head-of-property-claim-services/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-08-28T08:30:56.000Z",
+          "tags": [
+            "Claims & Underwriting",
+            "Leadership"
+          ],
+          "summary": "Verisk, a data analytics and technology provider to the global re/insurance industry, has promoted Harry White to Head of Property Claim Services (PCS). PCS is a Verisk business providing independent industry loss…",
+          "co": []
+        },
+        {
+          "title": "Verisk’s revenue expands to $1.59bn in H1’26",
+          "link": "https://www.reinsurancene.ws/verisks-revenue-expands-to-1-59bn-in-h126/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-07-30T09:00:41.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "Verisk, a data analytics and technology provider to the global re/insurance industry, has reported revenues of $1.589 billion for H1 2026, up 4.1% from the same period of 2025. Despite the top-line growth, the firm’s…",
+          "co": []
+        },
+        {
+          "title": "Verisk acquires McKenzie Intelligence Services to strengthen catastrophe analytics",
+          "link": "https://www.insurtechinsights.com/verisk-acquires-mckenzie-intelligence-services-to-strengthen-catastrophe-analytics/",
+          "source": "Insurtech Insights",
+          "publishedAt": "2026-07-29T16:59:09.000Z",
+          "tags": [
+            "M&A",
+            "Claims & Underwriting",
+            "Property & Cat"
+          ],
+          "summary": "Verisk has acquired McKenzie Intelligence Services (MIS), a UK-based provider of geospatial intelligence and event-response analytics, expanding its catastrophe risk and claims capabilities with real-time disaster…",
+          "co": [
+            "mckenzie-intelligence-services"
+          ]
+        },
+        {
+          "title": "Verisk acquires McKenzie Intelligence Services to enhance catastrophe event insights",
+          "link": "https://www.reinsurancene.ws/verisk-acquires-mckenzie-intelligence-services-to-enhance-catastrophe-event-insights/",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-07-29T12:30:36.000Z",
+          "tags": [
+            "M&A",
+            "Property & Cat"
+          ],
+          "summary": "Verisk, a global data analytics and technology provider to the insurance industry, has acquired McKenzie Intelligence Services (MIS), a geospatial intelligence and event response company specialising in global real-time…",
+          "co": [
+            "mckenzie-intelligence-services"
+          ]
+        },
+        {
+          "title": "Insurance moves: Verisk, MSIG USA, Arch Insurance",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHBoRk9HNzN4S0NyTFBPczAzWFVWallPMERnYTJXWDl2QlFGTkcwRkdrU3Q4TzUwVTRVX196SzlxWFJnN2xwQklscUt3UHczUDdNVWRGVWI2TFlZUkZzQzZueEw1S0pILUVTUTlEbnpNdzhHUzYweGxtZEdfeGR4RVR3azRpRjA0Q0cyLXRWWUdqZmxLdTUySEp0Y0l2NkVfU1U2ekhma0RLczRiTk5valhxWFNpNGd0?oc=5",
+          "source": "Insurance Business",
+          "publishedAt": "2026-05-21T07:00:00.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "",
+          "co": [
+            "msig-usa",
+            "arch-insurance"
+          ]
+        },
+        {
+          "title": "Verisk Adds McKinsey Insurance and AI Strategist Pradip Patiath to Board as Data Analytics Competition Intensifies",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOODlpbVpqWFhIXzFxbFRuZTJrc1hVZWxLLVdoekptdHB0UXhmYkl5T21oVTJDcTl6SVp3WkVONjBDYVI0N1V0YVZ3Q25jME9heVlYTFN2eTctb3VhcXgwaU5yLVQ1R05faEFva2dKR3JudDNxQTdGYVp3cWs4YThadVFMQ0ZzRDZwYjBJU3E4UTFBeG0wZFprck9Ndk05NGV6a2Y4T19pd0xyQ1lEcDFkZVVFRHB0YXBFLVlFV1l2R1VHZUxrQk9fcnc3T1FVY1ctZmZ4QnVWNDU2Y3ZGc3Bhek9xNWR5WEFp?oc=5",
+          "source": "citybiz",
+          "publishedAt": "2026-05-20T07:00:00.000Z",
+          "tags": [
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": [
+            "mckinsey"
+          ]
+        },
+        {
+          "title": "One Call launches digital-first Zen Insurance with Verisk and Applied Systems",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWkduNEhFaS1UQTlVYW41SW1HVXVqTDZIbUtHUVd3QWFsdzF1QVd2aDZhVTB5ZXJLRWdwX2NuVEIwdDBUNFJVaVNKUXpmX0p0c0NicDVOTW54eTRKOFNVbzhsRnFBVWZIckVJT1ZGbXhMZ01lempGNVNIakFBcWJzZXhzUW1PckxpWnNzYXBMNGlOLUVjb3lfbWpCVmgyOVpDb2tmbXBKREdCeDluNVdzbU1tQ1JOTHNqbGRobW5aNlNUUUx3OTBaeVR3V0ZsQ1pGMlA2M2x0QXpxU0FHT3NoVlUzY2k0N1k?oc=5",
+          "source": "Captive Insurance Times",
+          "publishedAt": "2026-05-11T07:00:00.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "one-call",
+            "zen-insurance",
+            "applied-systems"
+          ]
+        },
+        {
+          "title": "Digital-First Insurer Zen Insurance Launches in the UK via New Applied Systems, One Call and Verisk Collaboration",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcG55aFZ6RVNFc2VvdDFyeW1JRnJ5bno4b1pWUU9jY2pYNVpabG5JdENfRW94a0Y3ajdQU25pWXlGRml0WmprcWQtTkpHcEt2MnM1TG0ydHV0YmloeDJZcEpmR1gyQXZUaVBfTU1kOW95bzMzU2FhSVdjMUtRaFl3LXl6NTRvR3N6OHZtUGFidXNOUkVBOUo2NGlMOENEbVhYUUJ0LVRnZDJpcTFqSnZnandSV2swVE5SVmJkUDJTeUNqV2xEQzE5NWwxODlWa1owbGFlQjg1YWpKRmFRZUhNdENicW1UNFBLeVhoSC1odDh0UFVaZ2tCclB3WkxqZy01R3RkZEV5VmtiTE1zN1dTblJn?oc=5",
+          "source": "GlobeNewswire",
+          "publishedAt": "2026-05-11T07:00:00.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "zen-insurance",
+            "applied-systems",
+            "one-call"
+          ]
+        },
+        {
+          "title": "Verisk study: AI image edits are accelerating digital insurance claims fraud",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRE53QUQwM2NyTFVwUDBfdHNNQnRZRGtqb0VvRFdOX1RoRGRiUmhBTUEwN1hXY053WXRRZEhNNERVQnR5NFNIOEo5Q3JyREdCdFIzdmw5eXBxUjFZNzIyelhDUlEzZ0wwQTI5NWkxME1jMGdlWklpdDlaeW9fV1JpRzFNTk1pdW1fbmdIczNmVUFlX0JLTkthRGJHMkFyZ0JxRHJPY0d4SGlIeXNPN2RDNHgxUm8tQQ?oc=5",
+          "source": "ROI-NJ",
+          "publishedAt": "2026-03-18T07:00:00.000Z",
+          "tags": [
+            "AI & Automation",
+            "Claims & Underwriting"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "AI editing tools linked to rising insurance fraud, Verisk reports",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTZtMl9sSFFUWnJfWUVib1hxNGk4MWM5Z2tWdVM0eFhjbGdFNkwyd05md0lSYkdScGdHSVBFMEtjUzEwOFBSZENMSDBGeWpONzU4TVNUcDBOSkFqT0g2Nmp6RE0tblp1SlpFeUczNGxQdm45aUZ5WmZ3TXJCLWFVN0hoOXJsY0JjS1VWNXpLcWdrSG5WeWdxak9n?oc=5",
+          "source": "Reinsurance News",
+          "publishedAt": "2026-03-18T07:00:00.000Z",
+          "tags": [
+            "AI & Automation",
+            "Claims & Underwriting"
+          ],
+          "summary": "",
+          "co": []
+        }
+      ]
+    },
+    {
+      "slug": "brightway",
+      "name": "Brightway",
+      "count": 1,
+      "firstSeen": "2026-12-23T14:44:36.000Z",
+      "lastSeen": "2026-12-23T14:44:36.000Z",
+      "topics": [
+        {
+          "name": "M&A",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "Coverager"
+      ],
+      "related": [],
+      "articles": [
+        {
+          "title": "Brightway franchise acquires Florida insurance agency",
+          "link": "https://coverager.com/brightway-franchise-acquires-florida-insurance-agency/",
+          "source": "Coverager",
+          "publishedAt": "2026-12-23T14:44:36.000Z",
+          "tags": [
+            "M&A"
+          ],
+          "summary": "Brightway has agencies in 45 states and over $1.7 billion in premium.",
           "co": []
         }
       ]
@@ -752,10 +1602,14 @@
     {
       "slug": "bima-sugam-india-federation",
       "name": "Bima Sugam India Federation",
-      "count": 3,
-      "firstSeen": "2026-12-20T21:21:45.000Z",
+      "count": 4,
+      "firstSeen": "2026-12-20T08:00:00.000Z",
       "lastSeen": "2026-12-23T11:37:07.000Z",
       "topics": [
+        {
+          "name": "Claims & Underwriting",
+          "count": 1
+        },
         {
           "name": "Health & Life",
           "count": 1
@@ -763,10 +1617,17 @@
       ],
       "sources": [
         "Livemint",
-        "Elets BFSI",
-        "Asia Insurance Post"
+        "bfsi.economictimes.indiatimes.com",
+        "Asia Insurance Post",
+        "Elets BFSI"
       ],
-      "related": [],
+      "related": [
+        {
+          "slug": "policybazaar",
+          "name": "Policybazaar",
+          "count": 1
+        }
+      ],
       "articles": [
         {
           "title": "Bima Sugam is live: what works, what doesn't on the new insurance marketplace",
@@ -780,15 +1641,17 @@
           "co": []
         },
         {
-          "title": "Bima Sugam Health Insurance Set for Jan, Term Life in March",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wT1AyNVlQX0lBc3lETVJraTduM1hDbk1KMkljTHVFRXFMdGZGWUVVbVNpWHA5dC1pMWZ1ZEgwNHU2TEg3STBWUTJZdlpJck5xXzFCaDZ1X0RtUXhjWExjd1VLYmwzc1hra3dReE00cWlSSjA?oc=5",
-          "source": "Elets BFSI",
-          "publishedAt": "2026-12-21T08:00:00.000Z",
+          "title": "Bima Sugam may disrupt insurance distribution, but Policybazaar retains pricing edge",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa180MTk0Sjlqai1wSUpxdlFyT005WEZTQjNuekU3eUc0YUstdU1SN1A0OHZ1MU44R0xIYnZoVzh6Y2tlN2RYRG50eEFiSlRMUU1JOVkxRzBWVzR2WlAxLVhVWVlsbkhVVU8yNkJ0SVBRbXhwZ2xDaHRfOEdZUUw1X0RyU3ZUSTNxazIzN1Jib0NTcVFFclcwVmNiQzg3NS0wS0NpR1JnVFpNSmd1cmxfZTROWEd0Y2s1NDdSOXBDMDk2MXVGS0c0MjRzbzN2SEhLQnlXb2ZDZ3gtMWZQ0gHiAUFVX3lxTE4wVlJpUnVTS3RRZWdKVTNORDV3YVF0aUp2dzRPdEIxYmNiY1FnV3F5R2wtWnpGcVJQWUl4MHM0MV9MYWNGdWRQQ213dmQ3LUdVMVlsS2VqYi1kdXhBWnlGVGVNTzZWLTBzNmU2TEowUmY0TnJIMnMzQzQ3eVVSMmtiQi0tdERXUmZlRTJqQkVBYnFjbkpkaTdpLUNOVzl2YkVmOGsybVFOOE8zQV9udFhESHFRanRXZW5KU2lsNEpOOHlKZjVvdlNzaGk5djdCaU1JZ3hYMWkxVEJpeGx1WlRjNmc?oc=5",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-23T04:38:51.000Z",
           "tags": [
-            "Health & Life"
+            "Claims & Underwriting"
           ],
           "summary": "",
-          "co": []
+          "co": [
+            "policybazaar"
+          ]
         },
         {
           "title": "Bima Sugam: Transforming Insurance Distribution in India",
@@ -797,6 +1660,17 @@
           "publishedAt": "2026-12-20T21:21:45.000Z",
           "tags": [
             "Industry"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Bima Sugam Health Insurance Set for Jan, Term Life in March",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8wT1AyNVlQX0lBc3lETVJraTduM1hDbk1KMkljTHVFRXFMdGZGWUVVbVNpWHA5dC1pMWZ1ZEgwNHU2TEg3STBWUTJZdlpJck5xXzFCaDZ1X0RtUXhjWExjd1VLYmwzc1hra3dReE00cWlSSjA?oc=5",
+          "source": "Elets BFSI",
+          "publishedAt": "2026-12-20T08:00:00.000Z",
+          "tags": [
+            "Health & Life"
           ],
           "summary": "",
           "co": []
@@ -3725,6 +4599,223 @@
       ]
     },
     {
+      "slug": "policybazaar",
+      "name": "Policybazaar",
+      "count": 11,
+      "firstSeen": "2025-05-08T07:00:00.000Z",
+      "lastSeen": "2026-12-23T04:38:51.000Z",
+      "topics": [
+        {
+          "name": "Product & Launches",
+          "count": 4
+        },
+        {
+          "name": "Partnerships",
+          "count": 3
+        },
+        {
+          "name": "Claims & Underwriting",
+          "count": 2
+        },
+        {
+          "name": "Health & Life",
+          "count": 2
+        },
+        {
+          "name": "Property & Cat",
+          "count": 2
+        },
+        {
+          "name": "Funding",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "bfsi.economictimes.indiatimes.com",
+        "Press Trust of India",
+        "IBS Intelligence",
+        "Elets BFSI",
+        "CNBC TV18",
+        "Beinsure",
+        "Passionate In Marketing",
+        "Gulf News",
+        "Business Standard"
+      ],
+      "related": [
+        {
+          "slug": "ageas-federal-life",
+          "name": "Ageas Federal Life",
+          "count": 2
+        },
+        {
+          "slug": "bima-sugam-india-federation",
+          "name": "Bima Sugam India Federation",
+          "count": 1
+        },
+        {
+          "slug": "watania-takaful",
+          "name": "Watania Takaful",
+          "count": 1
+        },
+        {
+          "slug": "pnb-metlife",
+          "name": "PNB MetLife",
+          "count": 1
+        },
+        {
+          "slug": "galaxy-health-insurance",
+          "name": "Galaxy Health Insurance",
+          "count": 1
+        },
+        {
+          "slug": "pb-fintech",
+          "name": "PB Fintech",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Bima Sugam may disrupt insurance distribution, but Policybazaar retains pricing edge",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOa180MTk0Sjlqai1wSUpxdlFyT005WEZTQjNuekU3eUc0YUstdU1SN1A0OHZ1MU44R0xIYnZoVzh6Y2tlN2RYRG50eEFiSlRMUU1JOVkxRzBWVzR2WlAxLVhVWVlsbkhVVU8yNkJ0SVBRbXhwZ2xDaHRfOEdZUUw1X0RyU3ZUSTNxazIzN1Jib0NTcVFFclcwVmNiQzg3NS0wS0NpR1JnVFpNSmd1cmxfZTROWEd0Y2s1NDdSOXBDMDk2MXVGS0c0MjRzbzN2SEhLQnlXb2ZDZ3gtMWZQ0gHiAUFVX3lxTE4wVlJpUnVTS3RRZWdKVTNORDV3YVF0aUp2dzRPdEIxYmNiY1FnV3F5R2wtWnpGcVJQWUl4MHM0MV9MYWNGdWRQQ213dmQ3LUdVMVlsS2VqYi1kdXhBWnlGVGVNTzZWLTBzNmU2TEowUmY0TnJIMnMzQzQ3eVVSMmtiQi0tdERXUmZlRTJqQkVBYnFjbkpkaTdpLUNOVzl2YkVmOGsybVFOOE8zQV9udFhESHFRanRXZW5KU2lsNEpOOHlKZjVvdlNzaGk5djdCaU1JZ3hYMWkxVEJpeGx1WlRjNmc?oc=5",
+          "source": "bfsi.economictimes.indiatimes.com",
+          "publishedAt": "2026-12-23T04:38:51.000Z",
+          "tags": [
+            "Claims & Underwriting"
+          ],
+          "summary": "",
+          "co": [
+            "bima-sugam-india-federation"
+          ]
+        },
+        {
+          "title": "Policybazaar facilitates ₹3,016 Crore in Term Insurance Claims, reinforcing its Claims Support Commitment",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFhxYjZRaGxERzhCX1FXd1pMakhhS1JfbTBaNzhTUDJ5ZWZiNmk1QTJaREtBSmlXR3hIY0dTNjdPY3NkV2pCM1pwUzhtTHV1dWM2NjlTeTlmd2JVTTVaZlB6aURFOWZiMU9SWVhqZ21TZHlpdTdlb3dZVDU2ekNVZzBoeFZ5dUhtUV9GaUdXZXFlLXJYUXRoSFBodDAwZGFvQkRWTGRSampXeTc3OEJmQjBlZ2gwcmowbU5FZmpiNzg3c1d1VC1mWDI1MmV5akhYU3o3YUpFYVRVZEg1WUhhQzQyUQ?oc=5",
+          "source": "Press Trust of India",
+          "publishedAt": "2026-07-17T18:56:55.000Z",
+          "tags": [
+            "Claims & Underwriting"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Policybazaar and Ageas Federal partner for online insurance expansion",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWRGVTB2MzR0RjlsT3VMbFRmSlZQS1hXaVRlcGRrb2ZNM3dIR05WRGlRVDB4UnZ0c0FNWnpRM3JXTUpYZWVXTEcxNG9aR2tMNVFGOEZGWTFXRGdGWkNhZnhkT0I5UDdzbkIzb00xaGhtYVNFNXRoaDZQdzg1SlEtakdva21oV29kQS1Sbk9TYnR5eDJGcHZxYWY5cnBXU3JPd3F1SHJDVVlvY0p6?oc=5",
+          "source": "IBS Intelligence",
+          "publishedAt": "2026-05-29T07:00:00.000Z",
+          "tags": [
+            "Partnerships"
+          ],
+          "summary": "",
+          "co": [
+            "ageas-federal-life"
+          ]
+        },
+        {
+          "title": "Ageas Federal Life, Policybazaar Partner to Expand Digital Life Insurance Distribution",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORThucVVVZXJPM255U2VqWDJieDE0d1N2ZFp4bGFNci02V1duUW9vLXkwZ3haeFhfU2Exemtya1RQbjhBZjhBc3d1Q3pjSU1hWGFNd3VvLW1GVmJZSElWU3ZEdi1ROGlKU2hBYXYzMHV1R0tzX0xHQVhqcmpXdnMxTUx6UFhqSEZPRTBtT2lQSjk1TlNsc01kTzhtd25BSG5Ta2RvUFZYbjJ1QUZUWXF0OWRCb2Jadw?oc=5",
+          "source": "Elets BFSI",
+          "publishedAt": "2026-05-29T07:00:00.000Z",
+          "tags": [
+            "Partnerships",
+            "Health & Life"
+          ],
+          "summary": "",
+          "co": [
+            "ageas-federal-life"
+          ]
+        },
+        {
+          "title": "Policybazaar data shows 47% of insurance premiums come from cities with populations under 1 million",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHRXUExuNUVJRkNlM1FvbUdzc3RmNEg1enF5TWRXNkM4ZFI3TEtWajREMFBrb2UzV0xPbk5LZ1JUZEdsS1dxMUFQZnEzMC1ZVWFzZlA1cXFtM1dUQ2pJLW5RWVp6VmJ0TVM1NWNjTDAtVUhUNHBuN2V4eGs3cVZ0VHNDRVJKTnhYNVhEN1lVQkxEWmNBV20xSU55WjFnUGUyeFBwdEswQjNiX3hCaXk3YmRfQkpqVTIwVUJ5ZUl4dG1USDM3VGNaTGEtTEwtN2dLOUHSAdcBQVVfeXFMUERuYzRiSUpaUVQwOXB1dzQxSFlyZVNFcTJXODFaLTVaVVBONEk2WnBVNFNiT0Q3U01jeVowTDVwd0kzZENzNy1EM05Jall2a1hjQTdUVWNSblZwcEhsRW5UNDNDT2lJUWM4S1Jndlc2MGN3U1Q1RjlZQ1dVd2tUYTktMEZ4ZlNwVWFmVGZHZERTYlBMQ0xzNE8xMWNaOE5XTUNEN1lVbEZvdENPTHpkU0FqV2duRHR0cTFsTTJyVWd6Y0dSaE9iX3dQZUMtcVg1RUNxMnFENkk?oc=5",
+          "source": "CNBC TV18",
+          "publishedAt": "2026-04-06T07:00:00.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Insurtech Policybazaar launches garage-backed motor plan with Watania Takaful",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdW1oVGpQS3FTWlVyMHZqQkVzUy1FVHl3THRPbE1hNl9Mc3pBVFlEZHI3V1UzZ3VjQlIzcE1HYzVPdnU3WUF1bWNUcWtlSU5lSk96d0VMSEU3dFpxM28tbDV1YmQyNG5IbTV2Z3dkQlpXWjhzSjJNbzl1VkZlUQ?oc=5",
+          "source": "Beinsure",
+          "publishedAt": "2026-02-23T08:00:00.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "watania-takaful"
+          ]
+        },
+        {
+          "title": "Insurtech Policybazaar launches reinsurance across Sri Lanka, Qatar, Oman, UAE",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYnBRVVpiS0hLdHVmUWcwRWNuMFNIVGlqam1YOHdDb3FTM1l4cjkxNXh3SHZybDJsOG9kUEVvYTRYSnFTc1QzSXhwSzR0TkMycHdoXzZ5cUxvYlpndXk5ZWhMYTdvcHJ5dFF5aQ?oc=5",
+          "source": "Beinsure",
+          "publishedAt": "2026-02-02T08:00:00.000Z",
+          "tags": [
+            "Product & Launches",
+            "Property & Cat"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "PNB MetLife and Policybazaar launch DigiProtect Term Insurance for India’s salaried individuals",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3lERlkzVk1IbGFwajc0c0JvSU5TVmU5WXFXZXh2U2FIUjdQcDF2bS1GejY3bk4zV3VaNDRjdUxTMUtCM2JoVm5lVC1FeXd3UUtEY2duSzNiZFhwY1dtZFZKZ2NJVVVZaWlfRHRXYTZtMlR3UzV2YlM1eXI0RkVQMW9Zd191c1pxUHFHOUNTS013Z1JMYkt3d3NsOGNidWgwUXZCbFpXOGszbVRXaVkwWC1iWUwtT1UzV2ZqcEU2R0Z5dnB4b1dzVWVoYXNWUQ?oc=5",
+          "source": "Passionate In Marketing",
+          "publishedAt": "2025-12-18T08:00:00.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": [
+            "pnb-metlife"
+          ]
+        },
+        {
+          "title": "India's Policybazaar expands reinsurance operations to UAE",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjNBUDRNbmhteDhMS2ZGVzlrWDlLSXh3VGI3T2NFdmhRRWs0ZHZMc1AtMjVvc1I1c083aWJ2R0xoYVZ3a1VMTGdpMW9TVVpnbTRQYkdLWm4ydkx3VmNCeGNZNGZxc19oV0JSOFU2M1h3WkxGbVVrUm8xdHBVS0xnQ0ZIcU5xWXFKS3M4cm5EZTM0MGpaUE15VUY4ZHpBUl9yMXfSAbQBQVVfeXFMTl9KRW5qMFFyaWFIS3BYZFFmSmdUb0Z5eHpEc0cwcHlmcE9nUV91V2NGNHpsRHVnb21mQ3RwNmNqeTU5ZHVLX2dRaWR4enBFeWVDUWZ4UllBWjBRVEVNLWVMWG4xU3dUQ3RZV0R2cXNaNlVORTVrU0N6NGVBSms1eVpNV216Nl9XeXNONHFkMUhaSXR0eUZoNWJ0SmVfWmZhU2dfMTV5bUxadlRtNldBNnl4Vm5a?oc=5",
+          "source": "Gulf News",
+          "publishedAt": "2025-09-01T07:00:00.000Z",
+          "tags": [
+            "Property & Cat"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Galaxy Health Insurance launches new wellness-linked product in partnership with Policybazaar",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcmhkZUZmS3dBalppRnc1eUF3N3pOaUdHSGpXOGRRN0RvWWlmZjN2bC11bzBvVHdOd1VqbW9kMDN4OVlSRmgyOEJwNWJ3YlpyUjIzVmJsSGJtdlVkOXNLUk5iM1lJbDlmYXVFYkhpa0VjU05rODZZWlA3SFdqYlZkVGVQUFZvSlZYTGs0cGFKSng1MldyM0xVRC1XSDgxT1Q2SmJCMTg1V2FDWmNGVVlqVlBqY1lUMUlLVnhpZkNTSW5VQm03MEFjWnJVSms1ZDNOMUxGY05NTTd2X0gxZDBIYmN4UdIB6AFBVV95cUxQTmlMTXhtU0VoMkNrNEpQRlBLdUVsZmd5MlJYREExQUdBQjlhMm4yeDhxMk4yVS10RjhGN1NEaWJTaHVBUS1CY1dDRElPTnNxRGhzcXpfQkkta3R4OXFudFVxTnlYWEZYNG5ZQlZ2YWh6RlNmVUlfT3hHQl9DcDhvWFVYZ2o5U081aU5WcXlXSDdMemZ4d0JzUF9DRjc0TjB6TzQyVWxjMHJncmZEaTVuQVRDUzJpUERycmhUeWVMTVI3aEdCbVR2Z1lPYkVfcWY5a2F2THRqbEhqRkR2YWxFRTdiVzEteXZB?oc=5",
+          "source": "CNBC TV18",
+          "publishedAt": "2025-06-23T07:00:00.000Z",
+          "tags": [
+            "Partnerships",
+            "Product & Launches",
+            "Health & Life"
+          ],
+          "summary": "",
+          "co": [
+            "galaxy-health-insurance"
+          ]
+        },
+        {
+          "title": "Policybazaar parent PB Fintech's new India hospital venture raises $218 mn",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0NQZHVvcVE2N0pXMjZjYjNCZTBuRXBScW1aaUpLRnZGRVZsTHhiN0dwWFZrRGROT01tOEhON3ptYUdUem5heVpZZ2hfTVZOSVVkOGVpZTFFMkVLdU8tWXdfdjlBS0RVSmlzcXJ2ZGYzUnNBM2J2TDFSNGhHUUN1aHVnUTZGYXQ3Vk14LW5tdzZMUlhzNFBXTU9tYlZkeVZCNTFFR1pCVVdLUUR6VzRDLWNnbXNGNUlCVlNHaVNFVVFjbVZFY2FFcmh6aWpXRVU1Ulk5WXlnX09vd9IB3wFBVV95cUxPT1ZsWmZVdEI1dWxJY2NVSjh4aE5FSmNqeFpEclNqVlZWQ0NJV0Y4YVRsUHR6Umxrc0laWkNYNFN2R1JYaWFEUFNQdW1sSml1d21KMjYxVF9wZ04tNUViSGpoem81TFhSS2NxUXdzck1RWU9Yanh2c2t3bGdJUjR4RFZSWnd3dy1wYnp3cXZJa0RhQk9rWGZnNVpuYWtUaGFxbTdqandsaFRGSWxuT3FoaHVyM2VxQWRmU19FbmpqeFJIYkY3UGJwSzlKZzljekFpOVdoTmlsQkl1S2MtQW1F?oc=5",
+          "source": "Business Standard",
+          "publishedAt": "2025-05-08T07:00:00.000Z",
+          "tags": [
+            "Funding"
+          ],
+          "summary": "",
+          "co": [
+            "pb-fintech"
+          ]
+        }
+      ]
+    },
+    {
       "slug": "alliant",
       "name": "Alliant",
       "count": 12,
@@ -5290,6 +6381,60 @@
       ]
     },
     {
+      "slug": "erie-insurance",
+      "name": "Erie Insurance",
+      "count": 3,
+      "firstSeen": "2026-10-31T11:07:39.000Z",
+      "lastSeen": "2026-12-22T14:56:53.000Z",
+      "topics": [
+        {
+          "name": "Cyber",
+          "count": 2
+        }
+      ],
+      "sources": [
+        "Claims Journal",
+        "Insurance Journal",
+        "Coverager"
+      ],
+      "related": [],
+      "articles": [
+        {
+          "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
+          "link": "https://www.claimsjournal.com/uncategorized/2026/12/22/341980.htm",
+          "source": "Claims Journal",
+          "publishedAt": "2026-12-22T14:56:53.000Z",
+          "tags": [
+            "Cyber"
+          ],
+          "summary": "Erie Insurance is telling customers that its online account services and mobile app are temporarily unavailable as the insurer deals with a data breach. According to a Dec. 21 filing with the U.S. Securities and…",
+          "co": []
+        },
+        {
+          "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
+          "link": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm",
+          "source": "Insurance Journal",
+          "publishedAt": "2026-12-22T13:21:34.000Z",
+          "tags": [
+            "Cyber"
+          ],
+          "summary": "Erie Insurance is telling customers that its online account services and mobile app are temporarily unavailable as the insurer deals with a data breach. According to a Dec. 21 filing with the U.S. Securities and…",
+          "co": []
+        },
+        {
+          "title": "Erie Insurance names Raghu Parthasarathy SVP of IT",
+          "link": "https://coverager.com/erie-insurance-names-raghu-parthasarathy-svp-of-it/",
+          "source": "Coverager",
+          "publishedAt": "2026-10-31T11:07:39.000Z",
+          "tags": [
+            "Industry"
+          ],
+          "summary": "Parthasarathy joins from The Hartford.",
+          "co": []
+        }
+      ]
+    },
+    {
       "slug": "neptune-flood",
       "name": "Neptune Flood",
       "count": 1,
@@ -5538,48 +6683,6 @@
           "co": [
             "shields"
           ]
-        }
-      ]
-    },
-    {
-      "slug": "erie-insurance",
-      "name": "Erie Insurance",
-      "count": 2,
-      "firstSeen": "2026-10-31T11:07:39.000Z",
-      "lastSeen": "2026-12-22T13:21:34.000Z",
-      "topics": [
-        {
-          "name": "Cyber",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "Insurance Journal",
-        "Coverager"
-      ],
-      "related": [],
-      "articles": [
-        {
-          "title": "Erie Insurance Discloses Data Breach, Shuts Down Online and App Services",
-          "link": "https://www.insurancejournal.com/news/national/2026/12/22/896770.htm",
-          "source": "Insurance Journal",
-          "publishedAt": "2026-12-22T13:21:34.000Z",
-          "tags": [
-            "Cyber"
-          ],
-          "summary": "Erie Insurance is telling customers that its online account services and mobile app are temporarily unavailable as the insurer deals with a data breach. According to a Dec. 21 filing with the U.S. Securities and…",
-          "co": []
-        },
-        {
-          "title": "Erie Insurance names Raghu Parthasarathy SVP of IT",
-          "link": "https://coverager.com/erie-insurance-names-raghu-parthasarathy-svp-of-it/",
-          "source": "Coverager",
-          "publishedAt": "2026-10-31T11:07:39.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "Parthasarathy joins from The Hartford.",
-          "co": []
         }
       ]
     },
@@ -16206,88 +17309,6 @@
           ],
           "summary": "",
           "co": []
-        }
-      ]
-    },
-    {
-      "slug": "japan-post-insurance",
-      "name": "Japan Post Insurance",
-      "count": 3,
-      "firstSeen": "2026-11-27T10:00:28.000Z",
-      "lastSeen": "2026-12-18T12:30:12.000Z",
-      "topics": [
-        {
-          "name": "Property & Cat",
-          "count": 3
-        },
-        {
-          "name": "Auto & Mobility",
-          "count": 2
-        },
-        {
-          "name": "Partnerships",
-          "count": 2
-        },
-        {
-          "name": "Health & Life",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "Reinsurance News",
-        "Artemis"
-      ],
-      "related": [
-        {
-          "slug": "scor",
-          "name": "SCOR",
-          "count": 3
-        }
-      ],
-      "articles": [
-        {
-          "title": "SCOR finalises reinsurance transactions with Japan Post Insurance",
-          "link": "https://www.reinsurancene.ws/scor-finalises-reinsurance-transactions-with-japan-post-insurance/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-12-18T12:30:12.000Z",
-          "tags": [
-            "Health & Life",
-            "Auto & Mobility",
-            "Property & Cat"
-          ],
-          "summary": "Global reinsurer SCOR has announced the completion of the reinsurance transactions relating to the cession of Japan Post Insurance’s Postal Life Insurance policies, alongside the investment in a reinsurance vehicle…",
-          "co": [
-            "scor"
-          ]
-        },
-        {
-          "title": "Boards approve SCOR and Japan Post Insurance’s reinsurance vehicle partnership",
-          "link": "https://www.artemis.bm/news/boards-approve-scor-and-japan-post-insurances-reinsurance-vehicle-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=boards-approve-scor-and-japan-post-insurances-reinsurance-vehicle-partnership",
-          "source": "Artemis",
-          "publishedAt": "2026-11-27T11:30:49.000Z",
-          "tags": [
-            "Partnerships",
-            "Auto & Mobility",
-            "Property & Cat"
-          ],
-          "summary": "",
-          "co": [
-            "scor"
-          ]
-        },
-        {
-          "title": "Boards of SCOR and Japan Post Insurance approve reinsurance partnership",
-          "link": "https://www.reinsurancene.ws/boards-of-scor-and-japan-post-insurance-approve-reinsurance-partnership/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-11-27T10:00:28.000Z",
-          "tags": [
-            "Partnerships",
-            "Property & Cat"
-          ],
-          "summary": "The boards of SCOR and Japan Post Insurance Co., Ltd. have approved the implementation of a previously announced transaction, under which Japan Post Insurance will cede to SCOR the longevity risk associated with a…",
-          "co": [
-            "scor"
-          ]
         }
       ]
     },
@@ -29808,6 +30829,174 @@
       ]
     },
     {
+      "slug": "guardian",
+      "name": "Guardian",
+      "count": 7,
+      "firstSeen": "2025-09-01T15:39:07.000Z",
+      "lastSeen": "2026-12-14T08:00:00.000Z",
+      "topics": [
+        {
+          "name": "Health & Life",
+          "count": 4
+        },
+        {
+          "name": "AI & Automation",
+          "count": 3
+        },
+        {
+          "name": "Product & Launches",
+          "count": 3
+        },
+        {
+          "name": "Partnerships",
+          "count": 2
+        },
+        {
+          "name": "Regulation",
+          "count": 1
+        },
+        {
+          "name": "Leadership",
+          "count": 1
+        }
+      ],
+      "sources": [
+        "TradingView",
+        "Coverager",
+        "Insurance Business",
+        "The Business Standard",
+        "The Financial Express",
+        "The Daily Star"
+      ],
+      "related": [
+        {
+          "slug": "sierra",
+          "name": "Sierra",
+          "count": 1
+        },
+        {
+          "slug": "nfp",
+          "name": "NFP",
+          "count": 1
+        },
+        {
+          "slug": "starkweather",
+          "name": "Starkweather",
+          "count": 1
+        },
+        {
+          "slug": "centene",
+          "name": "Centene",
+          "count": 1
+        },
+        {
+          "slug": "corgi",
+          "name": "Corgi",
+          "count": 1
+        },
+        {
+          "slug": "city-bank",
+          "name": "City Bank",
+          "count": 1
+        }
+      ],
+      "articles": [
+        {
+          "title": "Weekly Recap: Guardian Life Insurance tech transfer and fund clarification",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlNVNWlHczR0bU83Nm1BeDhmS2FFOTNEQVlwWV9KQ0tmV2psRndoRTcxWmMydjQ3VnNfcW9BYTczVTVnRk9kRHd3aVhieGo1MHNnM1VmVDVPaEM4RHVXNGRiVDYwMHo2QXhjQm45MjB6SzlUNWZxU0hXR0xSX2ZWb3VWNUlRWG1ZdHF4N3llQ1pxWm9DM0NJQjJ6T1VRaGNBZmk2V3h5X2MyejlMalAzbm9pQ0tlRU5TcVVreGlHaVJGa2FMUkxyMzNFeGdYMVJP?oc=5",
+          "source": "TradingView",
+          "publishedAt": "2026-12-14T08:00:00.000Z",
+          "tags": [
+            "Health & Life"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Guardian partners with Sierra on AI customer service",
+          "link": "https://coverager.com/guardian-partners-with-sierra-on-ai-customer-service/",
+          "source": "Coverager",
+          "publishedAt": "2026-11-06T12:00:31.000Z",
+          "tags": [
+            "Partnerships",
+            "AI & Automation",
+            "Health & Life"
+          ],
+          "summary": "The insurer will use Sierra for routine requests, including about 1 million dental benefit verification calls a year.",
+          "co": [
+            "sierra"
+          ]
+        },
+        {
+          "title": "AI agents are already calling insurers, warns Guardian Life tech chief",
+          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/ai-agents-are-already-calling-insurers-warns-guardian-life-tech-chief-593051.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-10-09T19:20:56.000Z",
+          "tags": [
+            "AI & Automation"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Insurance moves: NFP, Starkweather, Centene, Guardian and Corgi Insurance",
+          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/insurance-moves-nfp-starkweather-centene-guardian-and-corgi-insurance-584075.aspx",
+          "source": "Insurance Business",
+          "publishedAt": "2026-07-29T03:43:44.000Z",
+          "tags": [
+            "Product & Launches",
+            "AI & Automation",
+            "Regulation",
+            "Leadership"
+          ],
+          "summary": "Centene's board sees a retirement and a new appointment, while an SEC enforcement veteran joins an AI-native startup carrier as compliance chief",
+          "co": [
+            "nfp",
+            "starkweather",
+            "centene",
+            "corgi"
+          ]
+        },
+        {
+          "title": "City Bank integrates Guardian Life insurance on Citytouch app",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUhqT0ZnVnZydGU3a01IZGcxWXZSdS1Uc3ZVSlZjOWZuLXZfdUJOMHdtS3JoUzZoaVMtT3VfdHZaNjRYZkFXanlYcUtPcEh6azVzMDZUOFNMTmR4ZGM3MHk1ZlphYjNRWHI3cnFrVkFMNVJxLXpKUVNIS2J2RU4xcTRPSk9TTl9FQnJBdW5mRFYzZ2cxUUwxZXVtNkRjQXpwMmMzQ2tLdUU0QkRjN2fSAbMBQVVfeXFMT0NMUWhmeE1BX2REdU9JLXNOQm5hZWgxUlBaY19uck5abjJlRjB3SVVvZmQtc3R6UjI0YlJSS0h5cjN4dUx2NzdBR0xkLVFrLVVkckRMRGxmQXlNMEFveUFLWndoZ3BNQ2lyajNWclYwZU5WQWNhaWcwWVZld0lKZldqRmtZM3plNzNLOU1veXptTlkzZmNQRjFDN2dKeGFvVVpuRXhuN2Y3dWR0S0x5RDIwZDQ?oc=5",
+          "source": "The Business Standard",
+          "publishedAt": "2025-09-19T07:00:00.000Z",
+          "tags": [
+            "Partnerships",
+            "Health & Life"
+          ],
+          "summary": "",
+          "co": [
+            "city-bank"
+          ]
+        },
+        {
+          "title": "Guardian Life launches redesigned mobile app",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEVpZzNva1ZQYlZoQ0F5VzNjT2xkV2ZKU1p3QkRxV3BlNXEya1U2ZWJHVlpsX1pwUm03R0VqdTQ4aTFEeG0ycVBDYjctN2dHS1JTaEJmTmRoc1doUVNGNGhzUUxYdzYxQlFKQnlybTZLejFHMWUwVk1jWFo2Z0xfN3ZEcWJKeG5Pc2tHRVk1d0tVQ193M0pmVW1FRjNjUzhiMnlIWQ?oc=5",
+          "source": "The Financial Express",
+          "publishedAt": "2025-09-02T07:00:00.000Z",
+          "tags": [
+            "Product & Launches"
+          ],
+          "summary": "",
+          "co": []
+        },
+        {
+          "title": "Guardian Life Insurance launches redesigned mobile app",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjFES1ZZLTI1Y3JOMFJjX19xSmkxTFJUVUp1dVRDZHJIcXE2RVIybFMzTzd5ckxnNXo0WHJFVG5KVDFxX096ZHFKSFp1ckdZZzdqYnNuRkhmZmNTNXlGY2hTb0x2R0k3Y0k2ZGVEOURKc0JFYktRbkJlYUVIRThiUDB2UUlyN1RsR2lOekJkNEo1MWhuaFhXb3BEYjJIUXBIbHdmZklubnNON2lISGx5NF9Qd2kwSmFqc1NMMU91aUQ?oc=5",
+          "source": "The Daily Star",
+          "publishedAt": "2025-09-01T15:39:07.000Z",
+          "tags": [
+            "Product & Launches",
+            "Health & Life"
+          ],
+          "summary": "",
+          "co": []
+        }
+      ]
+    },
+    {
       "slug": "daman",
       "name": "Daman",
       "count": 3,
@@ -29950,174 +31139,6 @@
           "co": [
             "daman"
           ]
-        }
-      ]
-    },
-    {
-      "slug": "guardian",
-      "name": "Guardian",
-      "count": 7,
-      "firstSeen": "2025-09-01T15:39:07.000Z",
-      "lastSeen": "2026-12-14T01:00:00.000Z",
-      "topics": [
-        {
-          "name": "Health & Life",
-          "count": 4
-        },
-        {
-          "name": "AI & Automation",
-          "count": 3
-        },
-        {
-          "name": "Product & Launches",
-          "count": 3
-        },
-        {
-          "name": "Partnerships",
-          "count": 2
-        },
-        {
-          "name": "Regulation",
-          "count": 1
-        },
-        {
-          "name": "Leadership",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "TradingView",
-        "Coverager",
-        "Insurance Business",
-        "The Business Standard",
-        "The Financial Express",
-        "The Daily Star"
-      ],
-      "related": [
-        {
-          "slug": "sierra",
-          "name": "Sierra",
-          "count": 1
-        },
-        {
-          "slug": "nfp",
-          "name": "NFP",
-          "count": 1
-        },
-        {
-          "slug": "starkweather",
-          "name": "Starkweather",
-          "count": 1
-        },
-        {
-          "slug": "centene",
-          "name": "Centene",
-          "count": 1
-        },
-        {
-          "slug": "corgi",
-          "name": "Corgi",
-          "count": 1
-        },
-        {
-          "slug": "city-bank",
-          "name": "City Bank",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Weekly Recap: Guardian Life Insurance tech transfer and fund clarification",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSlNVNWlHczR0bU83Nm1BeDhmS2FFOTNEQVlwWV9KQ0tmV2psRndoRTcxWmMydjQ3VnNfcW9BYTczVTVnRk9kRHd3aVhieGo1MHNnM1VmVDVPaEM4RHVXNGRiVDYwMHo2QXhjQm45MjB6SzlUNWZxU0hXR0xSX2ZWb3VWNUlRWG1ZdHF4N3llQ1pxWm9DM0NJQjJ6T1VRaGNBZmk2V3h5X2MyejlMalAzbm9pQ0tlRU5TcVVreGlHaVJGa2FMUkxyMzNFeGdYMVJP?oc=5",
-          "source": "TradingView",
-          "publishedAt": "2026-12-14T01:00:00.000Z",
-          "tags": [
-            "Health & Life"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Guardian partners with Sierra on AI customer service",
-          "link": "https://coverager.com/guardian-partners-with-sierra-on-ai-customer-service/",
-          "source": "Coverager",
-          "publishedAt": "2026-11-06T12:00:31.000Z",
-          "tags": [
-            "Partnerships",
-            "AI & Automation",
-            "Health & Life"
-          ],
-          "summary": "The insurer will use Sierra for routine requests, including about 1 million dental benefit verification calls a year.",
-          "co": [
-            "sierra"
-          ]
-        },
-        {
-          "title": "AI agents are already calling insurers, warns Guardian Life tech chief",
-          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/ai-agents-are-already-calling-insurers-warns-guardian-life-tech-chief-593051.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-10-09T19:20:56.000Z",
-          "tags": [
-            "AI & Automation"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Insurance moves: NFP, Starkweather, Centene, Guardian and Corgi Insurance",
-          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/insurance-moves-nfp-starkweather-centene-guardian-and-corgi-insurance-584075.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-07-29T03:43:44.000Z",
-          "tags": [
-            "Product & Launches",
-            "AI & Automation",
-            "Regulation",
-            "Leadership"
-          ],
-          "summary": "Centene's board sees a retirement and a new appointment, while an SEC enforcement veteran joins an AI-native startup carrier as compliance chief",
-          "co": [
-            "nfp",
-            "starkweather",
-            "centene",
-            "corgi"
-          ]
-        },
-        {
-          "title": "City Bank integrates Guardian Life insurance on Citytouch app",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQUhqT0ZnVnZydGU3a01IZGcxWXZSdS1Uc3ZVSlZjOWZuLXZfdUJOMHdtS3JoUzZoaVMtT3VfdHZaNjRYZkFXanlYcUtPcEh6azVzMDZUOFNMTmR4ZGM3MHk1ZlphYjNRWHI3cnFrVkFMNVJxLXpKUVNIS2J2RU4xcTRPSk9TTl9FQnJBdW5mRFYzZ2cxUUwxZXVtNkRjQXpwMmMzQ2tLdUU0QkRjN2fSAbMBQVVfeXFMT0NMUWhmeE1BX2REdU9JLXNOQm5hZWgxUlBaY19uck5abjJlRjB3SVVvZmQtc3R6UjI0YlJSS0h5cjN4dUx2NzdBR0xkLVFrLVVkckRMRGxmQXlNMEFveUFLWndoZ3BNQ2lyajNWclYwZU5WQWNhaWcwWVZld0lKZldqRmtZM3plNzNLOU1veXptTlkzZmNQRjFDN2dKeGFvVVpuRXhuN2Y3dWR0S0x5RDIwZDQ?oc=5",
-          "source": "The Business Standard",
-          "publishedAt": "2025-09-19T07:00:00.000Z",
-          "tags": [
-            "Partnerships",
-            "Health & Life"
-          ],
-          "summary": "",
-          "co": [
-            "city-bank"
-          ]
-        },
-        {
-          "title": "Guardian Life launches redesigned mobile app",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeEVpZzNva1ZQYlZoQ0F5VzNjT2xkV2ZKU1p3QkRxV3BlNXEya1U2ZWJHVlpsX1pwUm03R0VqdTQ4aTFEeG0ycVBDYjctN2dHS1JTaEJmTmRoc1doUVNGNGhzUUxYdzYxQlFKQnlybTZLejFHMWUwVk1jWFo2Z0xfN3ZEcWJKeG5Pc2tHRVk1d0tVQ193M0pmVW1FRjNjUzhiMnlIWQ?oc=5",
-          "source": "The Financial Express",
-          "publishedAt": "2025-09-02T07:00:00.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Guardian Life Insurance launches redesigned mobile app",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQjFES1ZZLTI1Y3JOMFJjX19xSmkxTFJUVUp1dVRDZHJIcXE2RVIybFMzTzd5ckxnNXo0WHJFVG5KVDFxX096ZHFKSFp1ckdZZzdqYnNuRkhmZmNTNXlGY2hTb0x2R0k3Y0k2ZGVEOURKc0JFYktRbkJlYUVIRThiUDB2UUlyN1RsR2lOekJkNEo1MWhuaFhXb3BEYjJIUXBIbHdmZklubnNON2lISGx5NF9Qd2kwSmFqc1NMMU91aUQ?oc=5",
-          "source": "The Daily Star",
-          "publishedAt": "2025-09-01T15:39:07.000Z",
-          "tags": [
-            "Product & Launches",
-            "Health & Life"
-          ],
-          "summary": "",
-          "co": []
         }
       ]
     },
@@ -87558,405 +88579,6 @@
       ]
     },
     {
-      "slug": "verisk",
-      "name": "Verisk",
-      "count": 23,
-      "firstSeen": "2026-03-18T07:00:00.000Z",
-      "lastSeen": "2026-10-28T15:30:36.000Z",
-      "topics": [
-        {
-          "name": "Product & Launches",
-          "count": 10
-        },
-        {
-          "name": "AI & Automation",
-          "count": 9
-        },
-        {
-          "name": "Claims & Underwriting",
-          "count": 8
-        },
-        {
-          "name": "Partnerships",
-          "count": 7
-        },
-        {
-          "name": "Property & Cat",
-          "count": 5
-        },
-        {
-          "name": "Leadership",
-          "count": 2
-        }
-      ],
-      "sources": [
-        "Reinsurance News",
-        "Coverager",
-        "Insurance Business",
-        "Captive Insurance Times",
-        "Insurtech Insights",
-        "Insurance Journal",
-        "citybiz",
-        "GlobeNewswire",
-        "ROI-NJ"
-      ],
-      "related": [
-        {
-          "slug": "one-call",
-          "name": "One Call",
-          "count": 4
-        },
-        {
-          "slug": "applied-systems",
-          "name": "Applied Systems",
-          "count": 4
-        },
-        {
-          "slug": "mckenzie-intelligence-services",
-          "name": "McKenzie Intelligence Services",
-          "count": 2
-        },
-        {
-          "slug": "zen-insurance",
-          "name": "Zen Insurance",
-          "count": 2
-        },
-        {
-          "slug": "amazon",
-          "name": "Amazon",
-          "count": 1
-        },
-        {
-          "slug": "microsoft",
-          "name": "Microsoft",
-          "count": 1
-        },
-        {
-          "slug": "acculynx",
-          "name": "AccuLynx",
-          "count": 1
-        },
-        {
-          "slug": "qantev",
-          "name": "Qantev",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Verisk expands insurance intelligence access across AI platforms",
-          "link": "https://www.reinsurancene.ws/verisk-expands-insurance-intelligence-access-across-ai-platforms/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-10-28T15:30:36.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches",
-            "AI & Automation"
-          ],
-          "summary": "Verisk, a strategic data analytics and technology partner to the global insurance industry, has broadened insurers’ access to its proprietary intelligence through enterprise AI platforms. The firm has unveiled new…",
-          "co": []
-        },
-        {
-          "title": "Verisk brings insurance intelligence to AI platforms",
-          "link": "https://coverager.com/verisk-brings-insurance-intelligence-to-ai-platforms/",
-          "source": "Coverager",
-          "publishedAt": "2026-10-28T14:28:29.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches",
-            "AI & Automation",
-            "Claims & Underwriting"
-          ],
-          "summary": "The new integrations build on the launch of Verisk Underwriting Intelligence in Claude earlier this year.",
-          "co": []
-        },
-        {
-          "title": "Verisk adds Amazon Quick and Microsoft Copilot integrations",
-          "link": "https://coverager.com/verisk-adds-amazon-quick-and-microsoft-copilot-integrations/",
-          "source": "Coverager",
-          "publishedAt": "2026-10-28T14:28:29.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches",
-            "AI & Automation",
-            "Claims & Underwriting"
-          ],
-          "summary": "The integrations follow the launch of Verisk Underwriting Intelligence in Claude earlier this year.",
-          "co": [
-            "amazon",
-            "microsoft"
-          ]
-        },
-        {
-          "title": "Verisk loses Delaware Supreme Court appeal and keeps pursuing AccuLynx deal",
-          "link": "https://www.insurancebusinessmag.com/us/news/risk-compliance-legal/verisk-loses-delaware-supreme-court-appeal-and-keeps-pursuing-acculynx-deal-594837.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-10-25T16:15:50.000Z",
-          "tags": [
-            "Regulation"
-          ],
-          "summary": "The insurance data giant tried to walk away from buying the roofing software firm after an FTC review dragged on. Delaware’s highest court has now upheld an order requiring it to see the process through.",
-          "co": [
-            "acculynx"
-          ]
-        },
-        {
-          "title": "One Call launches digital-first Zen Insurance with Verisk and Applied Systems",
-          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQU0FhY003NUdsS01qWnlVaDgwUV9mdUhSWFU0UzdDNk9odXhuWHFyYlVIdXp2N1FkSF9XQTdmVGJxUnVsdWtSY0VqWjJuVjlYTWRlLWhhRTBENHRvWGFRQi1kMnNrS3hkOUVjWkt3Wm9KbmlubXBlNmpwcFhKOHFGX3ozdUs0Qk9DajU3QWRLMmZWTXBtcUtXZFJ2cmhGWk5qa2lHd24tdEZ0dEltRDlJZ1pyRUtVU0RWU1ZEOEJ3anFMSkp0eFlXMHJBRXZ5bkZHN050NXZjMC1MczQzRE9zRjFFZlIzRTRVZGplOTZMT2pQUlNCZ196M1U0VkZJMG9vdDVwQQ?oc=5",
-          "source": "Captive Insurance Times",
-          "publishedAt": "2026-10-08T03:34:27.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "one-call",
-            "applied-systems"
-          ]
-        },
-        {
-          "title": "One Call launches digital-first Zen Insurance with Verisk and Applied Systems",
-          "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPNDRKQkNtNWx5YmZNSEdiWlllaFJQb0dXWjBGaVBEYm8xNkQ1bjVBZFBFMzFOT0FUMVRyWldlaU1yWUxXdVBIbUFrX2JGZTNBdXdJR1c2cnkyZzhJRWMyODB3Y0JwcFM0NnUzTGVIRnhWRUd5VWJVOHBqcFlqMWhUZ1lUUUhhRTd2YXJpY1R1Q3FPVXpRT29HN2Nfakt3VXcycE02WGozUklLaFpfYWFEWG1Xei0zUjRpOUp4emJEOXJXeVlfcjhYNEdyR1NkM1BIWklqQ1hxaTNGZDd2UkpTUE5MQll5QzhQQ2JqbXIxUlZoWk1xSnlsdm1JcXI5RmVFTUJCclk3eTBEaXdIMkxDLVBCcFI3SXZ4Vm4zV2htdjg0YTVEVjhLVzF3?oc=5",
-          "source": "Captive Insurance Times",
-          "publishedAt": "2026-10-04T13:50:49.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "one-call",
-            "applied-systems"
-          ]
-        },
-        {
-          "title": "Greg Alling joins Verisk as President of Casualty Solutions",
-          "link": "https://www.reinsurancene.ws/greg-alling-joins-verisk-as-president-of-casualty-solutions/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-09-16T10:00:11.000Z",
-          "tags": [
-            "Partnerships",
-            "Leadership"
-          ],
-          "summary": "Verisk, a strategic data analytics and technology partner serving the global insurance industry, has appointed Greg Alling as President of its Casualty Solutions business, effective immediately. In his new role, Alling…",
-          "co": []
-        },
-        {
-          "title": "Verisk and Qantev collaborate to help health insurers in APAC and GCC markets",
-          "link": "https://www.insurtechinsights.com/verisk-and-qantev-collaborate-to-help-health-insurers-in-apac-and-gcc-markets/",
-          "source": "Insurtech Insights",
-          "publishedAt": "2026-09-16T09:47:11.000Z",
-          "tags": [
-            "Partnerships",
-            "AI & Automation",
-            "Claims & Underwriting",
-            "Health & Life"
-          ],
-          "summary": "Verisk and Qantev, an AI claims intelligence platform for health and life insurers, have announced a collaboration for insurers in the Asia-Pacific and Gulf Cooperation Council markets, designed to help health and life…",
-          "co": [
-            "qantev"
-          ]
-        },
-        {
-          "title": "Insurance moves: Skyline Public, Marsh, Smart Choice, HDI and Verisk",
-          "link": "https://www.insurancebusinessmag.com/us/news/breaking-news/insurance-moves-skyline-public-marsh-smart-choice-hdi-and-verisk-589888.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-09-16T02:05:59.000Z",
-          "tags": [
-            "AI & Automation"
-          ],
-          "summary": "They include a new VP of AI strategy and a new CMO",
-          "co": [
-            "skyline-public",
-            "marsh",
-            "smart-choice",
-            "hdi-global"
-          ]
-        },
-        {
-          "title": "Verisk releases Fraud Discovery platform connecting intelligence, analytics, and investigations",
-          "link": "https://www.insurtechinsights.com/verisk-releases-fraud-discovery-platform-connecting-intelligence-analytics-and-investigations/",
-          "source": "Insurtech Insights",
-          "publishedAt": "2026-09-10T13:01:40.000Z",
-          "tags": [
-            "Product & Launches",
-            "Claims & Underwriting"
-          ],
-          "summary": "Verisk has announced Verisk Fraud Discovery, a fraud prevention platform that unifies fraud intelligence, advanced analytics, network analysis, digital media forensics, and case management into a single, scalable…",
-          "co": []
-        },
-        {
-          "title": "Verisk launches US data centre database to help insurers assess growing AI infrastructure risks",
-          "link": "https://www.reinsurancene.ws/verisk-launches-us-data-centre-database-to-help-insurers-assess-growing-ai-infrastructure-risks/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-09-03T12:00:21.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches",
-            "AI & Automation",
-            "Property & Cat"
-          ],
-          "summary": "Verisk, a strategic data analytics and technology partner serving the global insurance industry, has introduced a new US Data Center Exposure Database aimed at helping insurers, reinsurers and brokers assess the growing…",
-          "co": []
-        },
-        {
-          "title": "Global insurers must prepare to absorb $171bn in insured cat losses each year: Verisk",
-          "link": "https://www.insurtechinsights.com/global-insurers-must-prepare-to-absorb-171bn-in-insured-cat-losses-each-year-verisk/",
-          "source": "Insurtech Insights",
-          "publishedAt": "2026-09-01T16:47:11.000Z",
-          "tags": [
-            "Property & Cat"
-          ],
-          "summary": "The insurance industry should be prepared to withstand $171bn in insured catastrophe losses on average in a given year, according to Verisk's 2026 Global Modelled Catastrophe Losses Report. That figure is up $19bn from…",
-          "co": []
-        },
-        {
-          "title": "Global Insured Catastrophe Losses Expected to Average $171 Billion Annually: Verisk",
-          "link": "https://www.insurancejournal.com/news/international/2026/09/01/883555.htm",
-          "source": "Insurance Journal",
-          "publishedAt": "2026-09-01T15:00:33.000Z",
-          "tags": [
-            "Property & Cat"
-          ],
-          "summary": "The insurance industry should be prepared to withstand $171 billion in insured catastrophe losses, on average in a given year, up $19 billion from a year ago, according to Verisk, the data analytics and technology…",
-          "co": []
-        },
-        {
-          "title": "Verisk promotes Harry White to Head of Property Claim Services",
-          "link": "https://www.reinsurancene.ws/verisk-promotes-harry-white-to-head-of-property-claim-services/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-08-28T08:30:56.000Z",
-          "tags": [
-            "Claims & Underwriting",
-            "Leadership"
-          ],
-          "summary": "Verisk, a data analytics and technology provider to the global re/insurance industry, has promoted Harry White to Head of Property Claim Services (PCS). PCS is a Verisk business providing independent industry loss…",
-          "co": []
-        },
-        {
-          "title": "Verisk’s revenue expands to $1.59bn in H1’26",
-          "link": "https://www.reinsurancene.ws/verisks-revenue-expands-to-1-59bn-in-h126/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-07-30T09:00:41.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "Verisk, a data analytics and technology provider to the global re/insurance industry, has reported revenues of $1.589 billion for H1 2026, up 4.1% from the same period of 2025. Despite the top-line growth, the firm’s…",
-          "co": []
-        },
-        {
-          "title": "Verisk acquires McKenzie Intelligence Services to strengthen catastrophe analytics",
-          "link": "https://www.insurtechinsights.com/verisk-acquires-mckenzie-intelligence-services-to-strengthen-catastrophe-analytics/",
-          "source": "Insurtech Insights",
-          "publishedAt": "2026-07-29T16:59:09.000Z",
-          "tags": [
-            "M&A",
-            "Claims & Underwriting",
-            "Property & Cat"
-          ],
-          "summary": "Verisk has acquired McKenzie Intelligence Services (MIS), a UK-based provider of geospatial intelligence and event-response analytics, expanding its catastrophe risk and claims capabilities with real-time disaster…",
-          "co": [
-            "mckenzie-intelligence-services"
-          ]
-        },
-        {
-          "title": "Verisk acquires McKenzie Intelligence Services to enhance catastrophe event insights",
-          "link": "https://www.reinsurancene.ws/verisk-acquires-mckenzie-intelligence-services-to-enhance-catastrophe-event-insights/",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-07-29T12:30:36.000Z",
-          "tags": [
-            "M&A",
-            "Property & Cat"
-          ],
-          "summary": "Verisk, a global data analytics and technology provider to the insurance industry, has acquired McKenzie Intelligence Services (MIS), a geospatial intelligence and event response company specialising in global real-time…",
-          "co": [
-            "mckenzie-intelligence-services"
-          ]
-        },
-        {
-          "title": "Insurance moves: Verisk, MSIG USA, Arch Insurance",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTHBoRk9HNzN4S0NyTFBPczAzWFVWallPMERnYTJXWDl2QlFGTkcwRkdrU3Q4TzUwVTRVX196SzlxWFJnN2xwQklscUt3UHczUDdNVWRGVWI2TFlZUkZzQzZueEw1S0pILUVTUTlEbnpNdzhHUzYweGxtZEdfeGR4RVR3azRpRjA0Q0cyLXRWWUdqZmxLdTUySEp0Y0l2NkVfU1U2ekhma0RLczRiTk5valhxWFNpNGd0?oc=5",
-          "source": "Insurance Business",
-          "publishedAt": "2026-05-21T07:00:00.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "",
-          "co": [
-            "msig-usa",
-            "arch-insurance"
-          ]
-        },
-        {
-          "title": "Verisk Adds McKinsey Insurance and AI Strategist Pradip Patiath to Board as Data Analytics Competition Intensifies",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOODlpbVpqWFhIXzFxbFRuZTJrc1hVZWxLLVdoekptdHB0UXhmYkl5T21oVTJDcTl6SVp3WkVONjBDYVI0N1V0YVZ3Q25jME9heVlYTFN2eTctb3VhcXgwaU5yLVQ1R05faEFva2dKR3JudDNxQTdGYVp3cWs4YThadVFMQ0ZzRDZwYjBJU3E4UTFBeG0wZFprck9Ndk05NGV6a2Y4T19pd0xyQ1lEcDFkZVVFRHB0YXBFLVlFV1l2R1VHZUxrQk9fcnc3T1FVY1ctZmZ4QnVWNDU2Y3ZGc3Bhek9xNWR5WEFp?oc=5",
-          "source": "citybiz",
-          "publishedAt": "2026-05-20T07:00:00.000Z",
-          "tags": [
-            "AI & Automation"
-          ],
-          "summary": "",
-          "co": [
-            "mckinsey"
-          ]
-        },
-        {
-          "title": "One Call launches digital-first Zen Insurance with Verisk and Applied Systems",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNWkduNEhFaS1UQTlVYW41SW1HVXVqTDZIbUtHUVd3QWFsdzF1QVd2aDZhVTB5ZXJLRWdwX2NuVEIwdDBUNFJVaVNKUXpmX0p0c0NicDVOTW54eTRKOFNVbzhsRnFBVWZIckVJT1ZGbXhMZ01lempGNVNIakFBcWJzZXhzUW1PckxpWnNzYXBMNGlOLUVjb3lfbWpCVmgyOVpDb2tmbXBKREdCeDluNVdzbU1tQ1JOTHNqbGRobW5aNlNUUUx3OTBaeVR3V0ZsQ1pGMlA2M2x0QXpxU0FHT3NoVlUzY2k0N1k?oc=5",
-          "source": "Captive Insurance Times",
-          "publishedAt": "2026-05-11T07:00:00.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "one-call",
-            "zen-insurance",
-            "applied-systems"
-          ]
-        },
-        {
-          "title": "Digital-First Insurer Zen Insurance Launches in the UK via New Applied Systems, One Call and Verisk Collaboration",
-          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPcG55aFZ6RVNFc2VvdDFyeW1JRnJ5bno4b1pWUU9jY2pYNVpabG5JdENfRW94a0Y3ajdQU25pWXlGRml0WmprcWQtTkpHcEt2MnM1TG0ydHV0YmloeDJZcEpmR1gyQXZUaVBfTU1kOW95bzMzU2FhSVdjMUtRaFl3LXl6NTRvR3N6OHZtUGFidXNOUkVBOUo2NGlMOENEbVhYUUJ0LVRnZDJpcTFqSnZnandSV2swVE5SVmJkUDJTeUNqV2xEQzE5NWwxODlWa1owbGFlQjg1YWpKRmFRZUhNdENicW1UNFBLeVhoSC1odDh0UFVaZ2tCclB3WkxqZy01R3RkZEV5VmtiTE1zN1dTblJn?oc=5",
-          "source": "GlobeNewswire",
-          "publishedAt": "2026-05-11T07:00:00.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "zen-insurance",
-            "applied-systems",
-            "one-call"
-          ]
-        },
-        {
-          "title": "Verisk study: AI image edits are accelerating digital insurance claims fraud",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRE53QUQwM2NyTFVwUDBfdHNNQnRZRGtqb0VvRFdOX1RoRGRiUmhBTUEwN1hXY053WXRRZEhNNERVQnR5NFNIOEo5Q3JyREdCdFIzdmw5eXBxUjFZNzIyelhDUlEzZ0wwQTI5NWkxME1jMGdlWklpdDlaeW9fV1JpRzFNTk1pdW1fbmdIczNmVUFlX0JLTkthRGJHMkFyZ0JxRHJPY0d4SGlIeXNPN2RDNHgxUm8tQQ?oc=5",
-          "source": "ROI-NJ",
-          "publishedAt": "2026-03-18T07:00:00.000Z",
-          "tags": [
-            "AI & Automation",
-            "Claims & Underwriting"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "AI editing tools linked to rising insurance fraud, Verisk reports",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYTZtMl9sSFFUWnJfWUVib1hxNGk4MWM5Z2tWdVM0eFhjbGdFNkwyd05md0lSYkdScGdHSVBFMEtjUzEwOFBSZENMSDBGeWpONzU4TVNUcDBOSkFqT0g2Nmp6RE0tblp1SlpFeUczNGxQdm45aUZ5WmZ3TXJCLWFVN0hoOXJsY0JjS1VWNXpLcWdrSG5WeWdxak9n?oc=5",
-          "source": "Reinsurance News",
-          "publishedAt": "2026-03-18T07:00:00.000Z",
-          "tags": [
-            "AI & Automation",
-            "Claims & Underwriting"
-          ],
-          "summary": "",
-          "co": []
-        }
-      ]
-    },
-    {
       "slug": "slide",
       "name": "Slide",
       "count": 6,
@@ -100028,44 +100650,6 @@
           ],
           "summary": "",
           "co": []
-        }
-      ]
-    },
-    {
-      "slug": "sumitomo-life",
-      "name": "Sumitomo Life",
-      "count": 1,
-      "firstSeen": "2026-10-16T14:46:07.000Z",
-      "lastSeen": "2026-10-16T14:46:07.000Z",
-      "topics": [
-        {
-          "name": "M&A",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "Insurance Business"
-      ],
-      "related": [
-        {
-          "slug": "symetra",
-          "name": "Symetra",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Sumitomo Life sets Symetra loose on US deal hunt as Japan’s insurers keep buying American",
-          "link": "https://www.insurancebusinessmag.com/us/news/life-insurance/sumitomo-life-sets-symetra-loose-on-us-deal-hunt-as-japans-insurers-keep-buying-american-593864.aspx",
-          "source": "Insurance Business",
-          "publishedAt": "2026-10-16T14:46:07.000Z",
-          "tags": [
-            "M&A"
-          ],
-          "summary": "The Japanese mutual has earmarked up to ¥1 trillion for acquisitions, and wants its Bellevue-based subsidiary to find targets that fit alongside, not on top of, what it already does",
-          "co": [
-            "symetra"
-          ]
         }
       ]
     },
@@ -117815,39 +118399,6 @@
           ],
           "summary": "Insurers allegedly follow the repricer's rates 87% of the time without human review",
           "co": []
-        }
-      ]
-    },
-    {
-      "slug": "hellman-and-friedman",
-      "name": "Hellman & Friedman",
-      "count": 1,
-      "firstSeen": "2026-09-24T14:02:34.000Z",
-      "lastSeen": "2026-09-24T14:02:34.000Z",
-      "topics": [],
-      "sources": [
-        "Insurance Journal"
-      ],
-      "related": [
-        {
-          "slug": "applied-systems",
-          "name": "Applied Systems",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Hellman & Friedman Explores Sale of Applied Systems at Up to $10B, Sources Say",
-          "link": "https://www.insurancejournal.com/news/national/2026/09/24/886717.htm",
-          "source": "Insurance Journal",
-          "publishedAt": "2026-09-24T14:02:34.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "Private equity firm Hellman & Friedman is exploring a sale of insurance software provider Applied Systems that could value the company at up to $10 billion, according to people familiar with the matter. The private…",
-          "co": [
-            "applied-systems"
-          ]
         }
       ]
     },
@@ -155227,204 +155778,6 @@
             "willis-towers-watson",
             "kayna",
             "kwant"
-          ]
-        }
-      ]
-    },
-    {
-      "slug": "policybazaar",
-      "name": "Policybazaar",
-      "count": 10,
-      "firstSeen": "2025-05-08T07:00:00.000Z",
-      "lastSeen": "2026-07-17T18:56:55.000Z",
-      "topics": [
-        {
-          "name": "Product & Launches",
-          "count": 4
-        },
-        {
-          "name": "Partnerships",
-          "count": 3
-        },
-        {
-          "name": "Health & Life",
-          "count": 2
-        },
-        {
-          "name": "Property & Cat",
-          "count": 2
-        },
-        {
-          "name": "Claims & Underwriting",
-          "count": 1
-        },
-        {
-          "name": "Funding",
-          "count": 1
-        }
-      ],
-      "sources": [
-        "Press Trust of India",
-        "IBS Intelligence",
-        "Elets BFSI",
-        "CNBC TV18",
-        "Beinsure",
-        "Passionate In Marketing",
-        "Gulf News",
-        "Business Standard"
-      ],
-      "related": [
-        {
-          "slug": "ageas-federal-life",
-          "name": "Ageas Federal Life",
-          "count": 2
-        },
-        {
-          "slug": "watania-takaful",
-          "name": "Watania Takaful",
-          "count": 1
-        },
-        {
-          "slug": "pnb-metlife",
-          "name": "PNB MetLife",
-          "count": 1
-        },
-        {
-          "slug": "galaxy-health-insurance",
-          "name": "Galaxy Health Insurance",
-          "count": 1
-        },
-        {
-          "slug": "pb-fintech",
-          "name": "PB Fintech",
-          "count": 1
-        }
-      ],
-      "articles": [
-        {
-          "title": "Policybazaar facilitates ₹3,016 Crore in Term Insurance Claims, reinforcing its Claims Support Commitment",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeFhxYjZRaGxERzhCX1FXd1pMakhhS1JfbTBaNzhTUDJ5ZWZiNmk1QTJaREtBSmlXR3hIY0dTNjdPY3NkV2pCM1pwUzhtTHV1dWM2NjlTeTlmd2JVTTVaZlB6aURFOWZiMU9SWVhqZ21TZHlpdTdlb3dZVDU2ekNVZzBoeFZ5dUhtUV9GaUdXZXFlLXJYUXRoSFBodDAwZGFvQkRWTGRSampXeTc3OEJmQjBlZ2gwcmowbU5FZmpiNzg3c1d1VC1mWDI1MmV5akhYU3o3YUpFYVRVZEg1WUhhQzQyUQ?oc=5",
-          "source": "Press Trust of India",
-          "publishedAt": "2026-07-17T18:56:55.000Z",
-          "tags": [
-            "Claims & Underwriting"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Policybazaar and Ageas Federal partner for online insurance expansion",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZWRGVTB2MzR0RjlsT3VMbFRmSlZQS1hXaVRlcGRrb2ZNM3dIR05WRGlRVDB4UnZ0c0FNWnpRM3JXTUpYZWVXTEcxNG9aR2tMNVFGOEZGWTFXRGdGWkNhZnhkT0I5UDdzbkIzb00xaGhtYVNFNXRoaDZQdzg1SlEtakdva21oV29kQS1Sbk9TYnR5eDJGcHZxYWY5cnBXU3JPd3F1SHJDVVlvY0p6?oc=5",
-          "source": "IBS Intelligence",
-          "publishedAt": "2026-05-29T07:00:00.000Z",
-          "tags": [
-            "Partnerships"
-          ],
-          "summary": "",
-          "co": [
-            "ageas-federal-life"
-          ]
-        },
-        {
-          "title": "Ageas Federal Life, Policybazaar Partner to Expand Digital Life Insurance Distribution",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORThucVVVZXJPM255U2VqWDJieDE0d1N2ZFp4bGFNci02V1duUW9vLXkwZ3haeFhfU2Exemtya1RQbjhBZjhBc3d1Q3pjSU1hWGFNd3VvLW1GVmJZSElWU3ZEdi1ROGlKU2hBYXYzMHV1R0tzX0xHQVhqcmpXdnMxTUx6UFhqSEZPRTBtT2lQSjk1TlNsc01kTzhtd25BSG5Ta2RvUFZYbjJ1QUZUWXF0OWRCb2Jadw?oc=5",
-          "source": "Elets BFSI",
-          "publishedAt": "2026-05-29T07:00:00.000Z",
-          "tags": [
-            "Partnerships",
-            "Health & Life"
-          ],
-          "summary": "",
-          "co": [
-            "ageas-federal-life"
-          ]
-        },
-        {
-          "title": "Policybazaar data shows 47% of insurance premiums come from cities with populations under 1 million",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUHRXUExuNUVJRkNlM1FvbUdzc3RmNEg1enF5TWRXNkM4ZFI3TEtWajREMFBrb2UzV0xPbk5LZ1JUZEdsS1dxMUFQZnEzMC1ZVWFzZlA1cXFtM1dUQ2pJLW5RWVp6VmJ0TVM1NWNjTDAtVUhUNHBuN2V4eGs3cVZ0VHNDRVJKTnhYNVhEN1lVQkxEWmNBV20xSU55WjFnUGUyeFBwdEswQjNiX3hCaXk3YmRfQkpqVTIwVUJ5ZUl4dG1USDM3VGNaTGEtTEwtN2dLOUHSAdcBQVVfeXFMUERuYzRiSUpaUVQwOXB1dzQxSFlyZVNFcTJXODFaLTVaVVBONEk2WnBVNFNiT0Q3U01jeVowTDVwd0kzZENzNy1EM05Jall2a1hjQTdUVWNSblZwcEhsRW5UNDNDT2lJUWM4S1Jndlc2MGN3U1Q1RjlZQ1dVd2tUYTktMEZ4ZlNwVWFmVGZHZERTYlBMQ0xzNE8xMWNaOE5XTUNEN1lVbEZvdENPTHpkU0FqV2duRHR0cTFsTTJyVWd6Y0dSaE9iX3dQZUMtcVg1RUNxMnFENkk?oc=5",
-          "source": "CNBC TV18",
-          "publishedAt": "2026-04-06T07:00:00.000Z",
-          "tags": [
-            "Industry"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Insurtech Policybazaar launches garage-backed motor plan with Watania Takaful",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CdW1oVGpQS3FTWlVyMHZqQkVzUy1FVHl3THRPbE1hNl9Mc3pBVFlEZHI3V1UzZ3VjQlIzcE1HYzVPdnU3WUF1bWNUcWtlSU5lSk96d0VMSEU3dFpxM28tbDV1YmQyNG5IbTV2Z3dkQlpXWjhzSjJNbzl1VkZlUQ?oc=5",
-          "source": "Beinsure",
-          "publishedAt": "2026-02-23T08:00:00.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "watania-takaful"
-          ]
-        },
-        {
-          "title": "Insurtech Policybazaar launches reinsurance across Sri Lanka, Qatar, Oman, UAE",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NYnBRVVpiS0hLdHVmUWcwRWNuMFNIVGlqam1YOHdDb3FTM1l4cjkxNXh3SHZybDJsOG9kUEVvYTRYSnFTc1QzSXhwSzR0TkMycHdoXzZ5cUxvYlpndXk5ZWhMYTdvcHJ5dFF5aQ?oc=5",
-          "source": "Beinsure",
-          "publishedAt": "2026-02-02T08:00:00.000Z",
-          "tags": [
-            "Product & Launches",
-            "Property & Cat"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "PNB MetLife and Policybazaar launch DigiProtect Term Insurance for India’s salaried individuals",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNa3lERlkzVk1IbGFwajc0c0JvSU5TVmU5WXFXZXh2U2FIUjdQcDF2bS1GejY3bk4zV3VaNDRjdUxTMUtCM2JoVm5lVC1FeXd3UUtEY2duSzNiZFhwY1dtZFZKZ2NJVVVZaWlfRHRXYTZtMlR3UzV2YlM1eXI0RkVQMW9Zd191c1pxUHFHOUNTS013Z1JMYkt3d3NsOGNidWgwUXZCbFpXOGszbVRXaVkwWC1iWUwtT1UzV2ZqcEU2R0Z5dnB4b1dzVWVoYXNWUQ?oc=5",
-          "source": "Passionate In Marketing",
-          "publishedAt": "2025-12-18T08:00:00.000Z",
-          "tags": [
-            "Product & Launches"
-          ],
-          "summary": "",
-          "co": [
-            "pnb-metlife"
-          ]
-        },
-        {
-          "title": "India's Policybazaar expands reinsurance operations to UAE",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQjNBUDRNbmhteDhMS2ZGVzlrWDlLSXh3VGI3T2NFdmhRRWs0ZHZMc1AtMjVvc1I1c083aWJ2R0xoYVZ3a1VMTGdpMW9TVVpnbTRQYkdLWm4ydkx3VmNCeGNZNGZxc19oV0JSOFU2M1h3WkxGbVVrUm8xdHBVS0xnQ0ZIcU5xWXFKS3M4cm5EZTM0MGpaUE15VUY4ZHpBUl9yMXfSAbQBQVVfeXFMTl9KRW5qMFFyaWFIS3BYZFFmSmdUb0Z5eHpEc0cwcHlmcE9nUV91V2NGNHpsRHVnb21mQ3RwNmNqeTU5ZHVLX2dRaWR4enBFeWVDUWZ4UllBWjBRVEVNLWVMWG4xU3dUQ3RZV0R2cXNaNlVORTVrU0N6NGVBSms1eVpNV216Nl9XeXNONHFkMUhaSXR0eUZoNWJ0SmVfWmZhU2dfMTV5bUxadlRtNldBNnl4Vm5a?oc=5",
-          "source": "Gulf News",
-          "publishedAt": "2025-09-01T07:00:00.000Z",
-          "tags": [
-            "Property & Cat"
-          ],
-          "summary": "",
-          "co": []
-        },
-        {
-          "title": "Galaxy Health Insurance launches new wellness-linked product in partnership with Policybazaar",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcmhkZUZmS3dBalppRnc1eUF3N3pOaUdHSGpXOGRRN0RvWWlmZjN2bC11bzBvVHdOd1VqbW9kMDN4OVlSRmgyOEJwNWJ3YlpyUjIzVmJsSGJtdlVkOXNLUk5iM1lJbDlmYXVFYkhpa0VjU05rODZZWlA3SFdqYlZkVGVQUFZvSlZYTGs0cGFKSng1MldyM0xVRC1XSDgxT1Q2SmJCMTg1V2FDWmNGVVlqVlBqY1lUMUlLVnhpZkNTSW5VQm03MEFjWnJVSms1ZDNOMUxGY05NTTd2X0gxZDBIYmN4UdIB6AFBVV95cUxQTmlMTXhtU0VoMkNrNEpQRlBLdUVsZmd5MlJYREExQUdBQjlhMm4yeDhxMk4yVS10RjhGN1NEaWJTaHVBUS1CY1dDRElPTnNxRGhzcXpfQkkta3R4OXFudFVxTnlYWEZYNG5ZQlZ2YWh6RlNmVUlfT3hHQl9DcDhvWFVYZ2o5U081aU5WcXlXSDdMemZ4d0JzUF9DRjc0TjB6TzQyVWxjMHJncmZEaTVuQVRDUzJpUERycmhUeWVMTVI3aEdCbVR2Z1lPYkVfcWY5a2F2THRqbEhqRkR2YWxFRTdiVzEteXZB?oc=5",
-          "source": "CNBC TV18",
-          "publishedAt": "2025-06-23T07:00:00.000Z",
-          "tags": [
-            "Partnerships",
-            "Product & Launches",
-            "Health & Life"
-          ],
-          "summary": "",
-          "co": [
-            "galaxy-health-insurance"
-          ]
-        },
-        {
-          "title": "Policybazaar parent PB Fintech's new India hospital venture raises $218 mn",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM0NQZHVvcVE2N0pXMjZjYjNCZTBuRXBScW1aaUpLRnZGRVZsTHhiN0dwWFZrRGROT01tOEhON3ptYUdUem5heVpZZ2hfTVZOSVVkOGVpZTFFMkVLdU8tWXdfdjlBS0RVSmlzcXJ2ZGYzUnNBM2J2TDFSNGhHUUN1aHVnUTZGYXQ3Vk14LW5tdzZMUlhzNFBXTU9tYlZkeVZCNTFFR1pCVVdLUUR6VzRDLWNnbXNGNUlCVlNHaVNFVVFjbVZFY2FFcmh6aWpXRVU1Ulk5WXlnX09vd9IB3wFBVV95cUxPT1ZsWmZVdEI1dWxJY2NVSjh4aE5FSmNqeFpEclNqVlZWQ0NJV0Y4YVRsUHR6Umxrc0laWkNYNFN2R1JYaWFEUFNQdW1sSml1d21KMjYxVF9wZ04tNUViSGpoem81TFhSS2NxUXdzck1RWU9Yanh2c2t3bGdJUjR4RFZSWnd3dy1wYnp3cXZJa0RhQk9rWGZnNVpuYWtUaGFxbTdqandsaFRGSWxuT3FoaHVyM2VxQWRmU19FbmpqeFJIYkY3UGJwSzlKZzljekFpOVdoTmlsQkl1S2MtQW1F?oc=5",
-          "source": "Business Standard",
-          "publishedAt": "2025-05-08T07:00:00.000Z",
-          "tags": [
-            "Funding"
-          ],
-          "summary": "",
-          "co": [
-            "pb-fintech"
           ]
         }
       ]
