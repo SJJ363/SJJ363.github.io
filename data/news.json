@@ -1,16 +1,15 @@
 {
-  "updatedAt": "2026-12-26T19:01:21.984Z",
+  "updatedAt": "2026-12-27T21:10:12.458Z",
   "count": 140,
   "sources": [
     "Atlas Magazine",
     "Beinsure",
-    "Bioengineer.org",
+    "Bizcommunity",
     "Built In",
     "Business Insurance",
     "Business Record",
     "Business Wire",
     "CTech",
-    "Captive Insurance Times",
     "Carrier Management",
     "Claims Journal",
     "ColoradoBiz",
@@ -20,36 +19,39 @@
     "Dealroom",
     "Deloitte",
     "Digital Insurance",
+    "Ethiopian Business Review",
     "Fast Company Middle East",
     "FinTech Global",
     "FinanceX Magazine",
+    "FintechNews CH",
+    "Frontiers",
     "Gulf News",
     "Inman Real Estate News",
-    "Inquirer.com",
     "Insurance Business",
     "Insurance Business UK",
     "Insurance Edge",
     "Insurance Journal",
-    "Insurance Times",
     "InsuranceNewsNet",
     "JD Power",
     "Legal 500",
-    "Modern Ghana",
+    "Life Insurance International",
     "Moneyweb",
     "Motor Trade News",
     "NJBIZ",
     "Nasdaq",
     "PR Newswire",
     "Program Business",
+    "PwC",
     "Reinsurance News",
     "Repairer Driven News",
-    "Socialnetlink",
     "Star Tribune",
     "StartUp Beat",
+    "StreetInsider",
     "Tekedia",
     "The Des Moines Register",
     "The Detroit News",
     "The Insurer",
+    "The Times of India",
     "TradingView",
     "Vietnam Investment Review - VIR",
     "Yahoo Finance",
@@ -70,27 +72,27 @@
   "taxonomy": [
     {
       "name": "Funding",
-      "count": 14
+      "count": 15
     },
     {
       "name": "M&A",
-      "count": 24
+      "count": 22
     },
     {
       "name": "Partnerships",
-      "count": 7
+      "count": 9
     },
     {
       "name": "Product & Launches",
-      "count": 16
+      "count": 17
     },
     {
       "name": "AI & Automation",
-      "count": 30
+      "count": 28
     },
     {
       "name": "Embedded",
-      "count": 12
+      "count": 13
     },
     {
       "name": "Cyber",
@@ -102,19 +104,19 @@
     },
     {
       "name": "Health & Life",
-      "count": 3
+      "count": 4
     },
     {
       "name": "Auto & Mobility",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Property & Cat",
-      "count": 6
+      "count": 7
     },
     {
       "name": "Regulation",
-      "count": 5
+      "count": 4
     },
     {
       "name": "Leadership",
@@ -126,32 +128,81 @@
     }
   ],
   "briefing": {
-    "headline": "Leak sensors and overseas deals show insurtech maturing",
-    "teaser": "Repeat orders for prevention tech, cross-border buying, an insurer breach",
-    "whatsHappening": "Loss prevention is earning repeat business, with Nationwide placing its sixth order with Ondo InsurTech, this time for 35,000 more LeakBot water-leak detectors. Dealmaking is also reaching across markets and business lines, as Igloo buys UAE-based insurtech Democrance and Harel moves to acquire the fintech Cover. Meanwhile, Erie Insurance has disclosed a data breach, a reminder that companies covering cyber risk are exposed to it too.",
-    "whyItMatters": "Repeat orders suggest some insurers see enough in prevention to keep spending, so watch whether others move from trials to large rollouts aimed at stopping claims before they happen. After the breach, look for details on what was exposed and for harder questions about how insurers and their technology suppliers protect customer data.",
-    "generatedAt": "2026-12-26T19:01:34.746Z",
+    "headline": "Insurance moves closer to the point of decision",
+    "teaser": "Cover built into Tesla, climate risk in an app",
+    "whatsHappening": "Insurers are trying to reach customers earlier and in more familiar places. Admiral and Tesla have launched what is billed as a UK-first embedded insurance offering, while Intact has added climate risk assessment to its app. Year-end coverage also shows AI still gaining ground, with regulators working to keep pace.",
+    "whyItMatters": "When cover comes built into a brand's offering, the partner gains more say over the customer relationship, so watch whether other carmakers and insurers pair up. Consolidation among insurance technology suppliers also deserves attention, since relying on fewer of them can concentrate risk for the firms that buy their software.",
+    "generatedAt": "2026-12-27T21:10:21.132Z",
     "by": "claude",
     "via": "cli",
     "window": {
-      "since": "2026-12-25T15:18:42.528Z",
-      "stories": 13,
+      "since": "2026-12-26T19:01:34.746Z",
+      "stories": 16,
       "of": 140,
-      "after": "2026-12-25"
+      "after": "2026-12-26",
+      "widened": "only 7 stories have landed since the 2026-12-26 briefing"
     },
     "companies": [
       "admiral",
       "cover",
+      "democrance",
       "erie-insurance",
+      "greeniere",
       "harel",
+      "igloo",
+      "intx",
+      "matic",
       "nationwide",
       "ondo-insurtech",
       "tesla",
       "wells-media-group"
     ],
-    "date": "2026-12-26"
+    "date": "2026-12-27"
   },
   "articles": [
+    {
+      "title": "Intact adds climate risk assessment to its app",
+      "link": "https://coverager.com/intact-adds-climate-risk-assessment-to-its-app/",
+      "source": "Coverager",
+      "summary": "The feature uses location-specific data to rate five risks.",
+      "tags": [
+        "Claims & Underwriting",
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-27T11:53:04.000Z",
+      "timestamp": 1798372384000,
+      "native": true,
+      "score": 2.698,
+      "clusterId": "t1",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Intact",
+          "slug": "intact"
+        }
+      ]
+    },
+    {
+      "title": "Ethio Life and General Insurance Grows Pre-tax Profit 96% to 254.2 Million Bir",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNREk1NFA2OU9pQm1TOG1UaFR2MzFTaHVXZmJ5bGhJcWNPRzV6ZjV1MnB3VmVOajktQ2dJM3lMWmU2Ym8wSGh4R1Nsd3BKckNEd28tQkFVSTZUMHVaVTZhU29uUFpVMDhZVTVsMXJlbldGTlhhR1ZnNmplTktOYWZKLUJmNmV1YzAyekVBMFQ0YklTM0VzMk00d2pYMW9vTldLU0w1T3ZnS21jQ1M1S2h2ZEtxLXo?oc=5",
+      "source": "Ethiopian Business Review",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-26T12:45:36.000Z",
+      "timestamp": 1798289136000,
+      "native": true,
+      "score": 0.648,
+      "clusterId": "t2",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Ethio Life and General Insurance",
+          "slug": "ethio-life-and-general-insurance"
+        }
+      ]
+    },
     {
       "title": "Digital Insurance Premiums in India Could Triple by 2031",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96Sk9jLTZCNVlQYzlDZjY5Ul9Qbkh3YjZ0d2tLaGxMTTFWX1Q4LVBIbXFHc1h6N09Qb0prRmtKY0dDLVZhWkphVEJsYmhsZzBNQXpXRl9RRmFwa3pnZ2c?oc=5",
@@ -163,8 +214,8 @@
       "publishedAt": "2026-12-26T12:25:45.000Z",
       "timestamp": 1798287945000,
       "native": true,
-      "score": 1.899,
-      "clusterId": "t1",
+      "score": 0.639,
+      "clusterId": "t3",
       "cluster": 1,
       "companies": []
     },
@@ -179,8 +230,8 @@
       "publishedAt": "2026-12-25T14:22:14.000Z",
       "timestamp": 1798208534000,
       "native": true,
-      "score": 2.258,
-      "clusterId": "t2",
+      "score": 1.755,
+      "clusterId": "t4",
       "cluster": 2,
       "companies": [
         {
@@ -201,8 +252,8 @@
       "publishedAt": "2026-12-25T11:03:59.000Z",
       "timestamp": 1798196639000,
       "native": true,
-      "score": 0.66,
-      "clusterId": "t3",
+      "score": 0.222,
+      "clusterId": "t5",
       "cluster": 1,
       "companies": []
     },
@@ -218,8 +269,8 @@
       ],
       "publishedAt": "2026-12-24T17:00:02.000Z",
       "timestamp": 1798131602000,
-      "score": 1.311,
-      "clusterId": "t4",
+      "score": 1.105,
+      "clusterId": "t6",
       "cluster": 1,
       "companies": [
         {
@@ -239,13 +290,35 @@
       "publishedAt": "2026-12-24T16:36:18.000Z",
       "timestamp": 1798130178000,
       "native": true,
-      "score": 1.506,
-      "clusterId": "t5",
+      "score": 1.303,
+      "clusterId": "t7",
       "cluster": 1,
       "companies": [
         {
           "name": "Allianz",
           "slug": "allianz"
+        }
+      ]
+    },
+    {
+      "title": "Plutas.ai raises Rs 12.5 crore to expand weather-linked insurance",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPandETnJZQ1RVNzFCSlQwUDlpeDREWS1ZdU5fMmJXZy05TndCdmVJbVpxWTNmMUg4T3RJcmU4SWs2MGZKNWZPSU5oRnFFVFJBbi03WlRNZXQzb0dmV0MzdkxRX21NZFFic1Q5T2twcUFBcUctNUJBLTdYQ2U3M2RKbEFQbnVZTE5GVmlJQ2k2MVQ0TG9lZHpJSHRTTFhfZUVaODVXaGpnb0hGcENUTzZDWVVyc195V0xvci11SUhkeHppUFlVTVRLY1g1Y1Z3NEtvOUJzTXlqYUlucmo0WGkzMlBpZ2E1UdIB6wFBVV95cUxQTHhqR1ItbjNnckJoMXdMNzl3N3FUR0NWclRCX1RCRzcxSkFKajRTaXNfS19EVjB2eUhTR1ZfZXYyd2lJcFRNaWlIYThvSHFvcVktcU1NLXlZYWdFQXRHcnVaYVFIT0h1cDhsQUl6MUF5dThpY2habDZpZTQzdHl6UXhUNFAyTXRuc09nV25xZVhzeGQ2SlBmYTh2NXgzNjc2NWwyYkhZejd0cXZoajkyNG13aExHR203NjAxekExT01WY0NaRWRnN0ROS2tKNUVLZ3VxTnhVTFZTb1IwOEpCWWMteDladnVNanJj?oc=5",
+      "source": "The Times of India",
+      "summary": "",
+      "tags": [
+        "Funding",
+        "AI & Automation"
+      ],
+      "publishedAt": "2026-12-24T15:11:00.000Z",
+      "timestamp": 1798125060000,
+      "native": true,
+      "score": 0.297,
+      "clusterId": "t8",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Plutas.ai",
+          "slug": "plutas-ai"
         }
       ]
     },
@@ -260,8 +333,8 @@
       "publishedAt": "2026-12-24T12:30:35.000Z",
       "timestamp": 1798115435000,
       "native": true,
-      "score": 0.258,
-      "clusterId": "t6",
+      "score": 0.087,
+      "clusterId": "t9",
       "cluster": 1,
       "companies": [
         {
@@ -281,34 +354,13 @@
       "publishedAt": "2026-12-24T11:53:00.000Z",
       "timestamp": 1798113180000,
       "native": true,
-      "score": 0.251,
-      "clusterId": "t7",
+      "score": 0.085,
+      "clusterId": "t10",
       "cluster": 1,
       "companies": [
         {
           "name": "InsuraGuest Technologies",
           "slug": "insuraguest-technologies"
-        }
-      ]
-    },
-    {
-      "title": "WithCoverage: How insurtechs can survive homegrown AI",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb1hFemZRWHN6TWlsRHpfaTY5b2tubmgwWFB1VDk1NmJweVFnNng2Z0hfUnluc1A2aFlOV0cxeC1sRk5zMUNBMkFhbzNacG81b0JXcEJHV2xVVVVPMi1Fa2dkVU5KTks5S3ZscjFhU1djNllSa1ZCak1uQzhYTkhfYW9aTlVwaTBySlpCUg?oc=5",
-      "source": "Digital Insurance",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "timestamp": 1798110000000,
-      "native": true,
-      "score": 1.242,
-      "clusterId": "t8",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "WithCoverage",
-          "slug": "withcoverage"
         }
       ]
     },
@@ -322,8 +374,8 @@
       ],
       "publishedAt": "2026-12-24T09:00:55.000Z",
       "timestamp": 1798102855000,
-      "score": 1.723,
-      "clusterId": "t9",
+      "score": 1.575,
+      "clusterId": "t11",
       "cluster": 1,
       "companies": [
         {
@@ -347,8 +399,8 @@
       ],
       "publishedAt": "2026-12-24T08:00:23.000Z",
       "timestamp": 1798099223000,
-      "score": 1.414,
-      "clusterId": "t10",
+      "score": 1.272,
+      "clusterId": "t12",
       "cluster": 1,
       "companies": [
         {
@@ -362,22 +414,6 @@
       ]
     },
     {
-      "title": "Hospital Digital Insurance Reviews Still Depend on Human Decisions",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZW5DQWlEWGNWcGw3NnRZdy1vWUNvWlYyQ1R5UGptOHV3aE83NFVjZV9kNmJBbXJSZ2stbXBxODlCeFVUYnFLb0NIU3FqYzFGM0d3R1hPVW9rNjhHRDlvSWJiREFnY05fRldTVXBVekxQbHkyYjNkOERyTXB3SkZ4RnpwZUxaMDNETVB0cnFjZ0I0TERGZ2c?oc=5",
-      "source": "Bioengineer.org",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-24T07:43:56.000Z",
-      "timestamp": 1798098236000,
-      "native": true,
-      "score": 0.211,
-      "clusterId": "t11",
-      "cluster": 1,
-      "companies": []
-    },
-    {
       "title": "Abu Dhabi launches digital insurance service for SMEs",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORDRMT1NDTjdOdl9HRGRVVmtlc1ozN2NEOFhxQ0lsV2NSRnhkVHV5QWh0VTU0bHppNlJEd2wxdUllY0JNNXdtMm8wbkFPMkd2cDBLWjBDUU9FbmxFTDFsNDY2MzhpOGM4cnUxZUVRVVZIU2w4X3puM2ZoVkpjQkpUUUF3M0VCVUZRUkl3NHdR?oc=5",
       "source": "Fast Company Middle East",
@@ -388,8 +424,8 @@
       "publishedAt": "2026-12-24T07:42:52.000Z",
       "timestamp": 1798098172000,
       "native": true,
-      "score": 0.911,
-      "clusterId": "t12",
+      "score": 0.771,
+      "clusterId": "t13",
       "cluster": 2,
       "companies": []
     },
@@ -404,8 +440,8 @@
       "publishedAt": "2026-12-24T01:35:20.000Z",
       "timestamp": 1798076120000,
       "native": true,
-      "score": 1.164,
-      "clusterId": "t13",
+      "score": 1.055,
+      "clusterId": "t14",
       "cluster": 1,
       "companies": [
         {
@@ -433,8 +469,8 @@
       "publishedAt": "2026-12-23T22:37:53.000Z",
       "timestamp": 1798065473000,
       "native": true,
-      "score": 0.145,
-      "clusterId": "t14",
+      "score": 0.049,
+      "clusterId": "t15",
       "cluster": 1,
       "companies": []
     },
@@ -449,8 +485,8 @@
       "publishedAt": "2026-12-23T21:47:10.000Z",
       "timestamp": 1798062430000,
       "native": true,
-      "score": 1.34,
-      "clusterId": "t15",
+      "score": 1.247,
+      "clusterId": "t16",
       "cluster": 1,
       "companies": [
         {
@@ -470,8 +506,8 @@
       "publishedAt": "2026-12-23T21:14:48.000Z",
       "timestamp": 1798060488000,
       "native": true,
-      "score": 2.137,
-      "clusterId": "t16",
+      "score": 2.046,
+      "clusterId": "t17",
       "cluster": 2,
       "companies": [
         {
@@ -496,8 +532,8 @@
       "publishedAt": "2026-12-23T20:37:12.000Z",
       "timestamp": 1798058232000,
       "native": true,
-      "score": 1.133,
-      "clusterId": "t17",
+      "score": 1.045,
+      "clusterId": "t18",
       "cluster": 1,
       "companies": [
         {
@@ -521,8 +557,8 @@
       "publishedAt": "2026-12-23T15:18:41.000Z",
       "timestamp": 1798039121000,
       "native": true,
-      "score": 1.107,
-      "clusterId": "t18",
+      "score": 1.036,
+      "clusterId": "t19",
       "cluster": 1,
       "companies": [
         {
@@ -554,8 +590,8 @@
       ],
       "publishedAt": "2026-12-23T15:03:21.000Z",
       "timestamp": 1798038201000,
-      "score": 1.106,
-      "clusterId": "t19",
+      "score": 1.035,
+      "clusterId": "t20",
       "cluster": 1,
       "companies": []
     },
@@ -570,8 +606,8 @@
       "publishedAt": "2026-12-23T14:44:36.000Z",
       "timestamp": 1798037076000,
       "native": true,
-      "score": 1.604,
-      "clusterId": "t20",
+      "score": 1.535,
+      "clusterId": "t21",
       "cluster": 1,
       "companies": [
         {
@@ -592,8 +628,8 @@
       "publishedAt": "2026-12-23T14:30:28.000Z",
       "timestamp": 1798036228000,
       "native": true,
-      "score": 2.103,
-      "clusterId": "t21",
+      "score": 2.035,
+      "clusterId": "t22",
       "cluster": 2,
       "companies": [
         {
@@ -616,8 +652,8 @@
       ],
       "publishedAt": "2026-12-23T13:34:17.000Z",
       "timestamp": 1798032857000,
-      "score": 2.099,
-      "clusterId": "t21",
+      "score": 2.033,
+      "clusterId": "t22",
       "cluster": 2,
       "companies": [
         {
@@ -642,8 +678,8 @@
       "publishedAt": "2026-12-23T13:30:00.000Z",
       "timestamp": 1798032600000,
       "native": true,
-      "score": -1.101,
-      "clusterId": "t22",
+      "score": -1.167,
+      "clusterId": "t23",
       "cluster": 1,
       "companies": [
         {
@@ -663,8 +699,8 @@
       "publishedAt": "2026-12-23T12:15:19.000Z",
       "timestamp": 1798028119000,
       "native": true,
-      "score": 1.094,
-      "clusterId": "t23",
+      "score": 1.032,
+      "clusterId": "t24",
       "cluster": 1,
       "companies": []
     },
@@ -679,8 +715,8 @@
       "publishedAt": "2026-12-23T11:32:11.000Z",
       "timestamp": 1798025531000,
       "native": true,
-      "score": 0.791,
-      "clusterId": "t12",
+      "score": 0.731,
+      "clusterId": "t13",
       "cluster": 2,
       "companies": []
     },
@@ -695,8 +731,8 @@
       "publishedAt": "2026-12-23T11:00:00.000Z",
       "timestamp": 1798023600000,
       "native": true,
-      "score": 1.089,
-      "clusterId": "t24",
+      "score": 1.03,
+      "clusterId": "t25",
       "cluster": 1,
       "companies": []
     },
@@ -712,8 +748,8 @@
       "publishedAt": "2026-12-23T11:00:00.000Z",
       "timestamp": 1798023600000,
       "native": true,
-      "score": 1.089,
-      "clusterId": "t25",
+      "score": 1.03,
+      "clusterId": "t26",
       "cluster": 1,
       "companies": [
         {
@@ -733,8 +769,8 @@
       "publishedAt": "2026-12-23T10:55:34.000Z",
       "timestamp": 1798023334000,
       "native": true,
-      "score": 0.089,
-      "clusterId": "t26",
+      "score": 0.03,
+      "clusterId": "t27",
       "cluster": 1,
       "companies": [
         {
@@ -754,9 +790,9 @@
       "publishedAt": "2026-12-23T10:17:59.000Z",
       "timestamp": 1798021079000,
       "native": true,
-      "score": 2.587,
-      "clusterId": "t27",
-      "cluster": 5,
+      "score": 2.529,
+      "clusterId": "t28",
+      "cluster": 4,
       "companies": [
         {
           "name": "Admiral",
@@ -778,36 +814,10 @@
       ],
       "publishedAt": "2026-12-23T10:00:37.000Z",
       "timestamp": 1798020037000,
-      "score": 1.086,
-      "clusterId": "t28",
+      "score": 1.029,
+      "clusterId": "t29",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "Admiral launches UK embedded insurance offering with Tesla",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcTJCRnNsUWhma2xtbWQ5OWVVdEtWWDdsM0NDcWMzSnJlamplaDluUTZpRFJBWlJtNUNQb25NM21NaVdBX3N3ZWp1ek9QNVo0c3dpVWh0TGlONzA2VWJqOU1HcHZvMjYtNklEaGJyR0lwdEFIVEIyUGFlSS1kX01Wek9SM3FwTGdDU0pEQXR3Y3hMNzVPb3FmeFFPSVlIUTdLQWxFNjN1SHVxbkdMVjBuOWhR?oc=5",
-      "source": "Insurance Times",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-23T09:36:52.000Z",
-      "timestamp": 1798018612000,
-      "native": true,
-      "score": 2.784,
-      "clusterId": "t27",
-      "cluster": 5,
-      "companies": [
-        {
-          "name": "Admiral",
-          "slug": "admiral"
-        },
-        {
-          "name": "Tesla",
-          "slug": "tesla"
-        }
-      ]
     },
     {
       "title": "Tesla adds insurance to app with Admiral",
@@ -820,9 +830,9 @@
       "publishedAt": "2026-12-23T08:55:05.000Z",
       "timestamp": 1798016105000,
       "native": true,
-      "score": 1.582,
-      "clusterId": "t27",
-      "cluster": 5,
+      "score": 1.527,
+      "clusterId": "t28",
+      "cluster": 4,
       "companies": [
         {
           "name": "Tesla",
@@ -844,8 +854,8 @@
       ],
       "publishedAt": "2026-12-23T08:39:59.000Z",
       "timestamp": 1798015199000,
-      "score": 2.081,
-      "clusterId": "t29",
+      "score": 2.027,
+      "clusterId": "t30",
       "cluster": 1,
       "companies": [
         {
@@ -866,9 +876,9 @@
       ],
       "publishedAt": "2026-12-23T08:38:14.000Z",
       "timestamp": 1798015094000,
-      "score": 1.781,
-      "clusterId": "t27",
-      "cluster": 5,
+      "score": 1.727,
+      "clusterId": "t28",
+      "cluster": 4,
       "companies": [
         {
           "name": "Admiral",
@@ -891,8 +901,8 @@
       "publishedAt": "2026-12-23T04:38:51.000Z",
       "timestamp": 1798000731000,
       "native": true,
-      "score": 0.068,
-      "clusterId": "t30",
+      "score": 0.023,
+      "clusterId": "t31",
       "cluster": 1,
       "companies": [
         {
@@ -916,8 +926,8 @@
       ],
       "publishedAt": "2026-12-22T17:20:29.000Z",
       "timestamp": 1797960029000,
-      "score": 1.043,
-      "clusterId": "t31",
+      "score": 1.014,
+      "clusterId": "t32",
       "cluster": 1,
       "companies": [
         {
@@ -936,8 +946,8 @@
       ],
       "publishedAt": "2026-12-22T17:12:24.000Z",
       "timestamp": 1797959544000,
-      "score": 2.042,
-      "clusterId": "t16",
+      "score": 2.014,
+      "clusterId": "t17",
       "cluster": 2,
       "companies": [
         {
@@ -947,57 +957,6 @@
         {
           "name": "Thrive Insurance",
           "slug": "thrive-insurance"
-        }
-      ]
-    },
-    {
-      "title": "Capital One to acquire Cars.com for $993 million",
-      "link": "https://coverager.com/capital-one-to-acquire-cars-com-for-993-million/",
-      "source": "Coverager",
-      "summary": "Cars.com's car insurance hub has focused on editorial content.",
-      "tags": [
-        "M&A",
-        "Auto & Mobility"
-      ],
-      "publishedAt": "2026-12-22T16:53:37.000Z",
-      "timestamp": 1797958417000,
-      "native": true,
-      "score": 2.042,
-      "clusterId": "t32",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Capital One",
-          "slug": "capital-one"
-        },
-        {
-          "name": "Cars.com",
-          "slug": "cars-com"
-        }
-      ]
-    },
-    {
-      "title": "Breckpoint licenses DICEUS platform to administer group captive funds",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNc2dZR3lnRC1NOG01UUcyMVFXZXFSdGZCbzA4ZWM5Um1lWngwbkJnS2xzNElRX25ETjJQQzRBMm9VN1gteWZlRDM5U3B5c3pRd0ZTWWhybmxYR2Y2a3ZzUmN1RWI0aTRUdnBTcnVPenJ1Mm8xOXV0WEIzTUFTTWd4eGlnMHYzUjFMM3JNQksyeU9QaEFfbngzYjhtRzFiNkw2cWI4QldHaGZQVE5wQko4ZERocnZuYmF6SUNtc2Jja0NiMjctTk9TUnhGV3lYQWFwVHJLdHdyaHVFVDdDazR2OGs2bWZNN1E?oc=5",
-      "source": "Captive Insurance Times",
-      "summary": "",
-      "tags": [
-        "Regulation"
-      ],
-      "publishedAt": "2026-12-22T16:40:34.000Z",
-      "timestamp": 1797957634000,
-      "native": true,
-      "score": 0.042,
-      "clusterId": "t33",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Breckpoint",
-          "slug": "breckpoint"
-        },
-        {
-          "name": "DICEUS",
-          "slug": "diceus"
         }
       ]
     },
@@ -1012,8 +971,8 @@
       "publishedAt": "2026-12-22T16:08:22.000Z",
       "timestamp": 1797955702000,
       "native": true,
-      "score": 1.041,
-      "clusterId": "t34",
+      "score": 1.014,
+      "clusterId": "t33",
       "cluster": 1,
       "companies": []
     },
@@ -1027,38 +986,13 @@
       ],
       "publishedAt": "2026-12-22T15:52:59.000Z",
       "timestamp": 1797954779000,
-      "score": 2.04,
-      "clusterId": "t35",
+      "score": 2.014,
+      "clusterId": "t34",
       "cluster": 1,
       "companies": [
         {
           "name": "Chubb",
           "slug": "chubb"
-        }
-      ]
-    },
-    {
-      "title": "A Philly-founded pet insurance company was just bought by Progressive for $1.2 billion",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2VtQkEydzl6cHh3aXUtbjRoZzVwSlNENWlVZldQMFlPOW5SZ1ZNdzNkOV9RUVdVQ2t4R0g2WU5UUGJPR1ZWUjh1ankxZ3FwMnpRRFhxeE1QT2xEMlBaN2Juc29CWEJSbEdwTWVUUWtoVEpfTjJ5LTlhNUFJUzBzQ2xwWWtRRHBkcFpfUFZiTQ?oc=5",
-      "source": "Inquirer.com",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-22T15:31:34.000Z",
-      "timestamp": 1797953494000,
-      "native": true,
-      "score": 0.64,
-      "clusterId": "t36",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Progressive",
-          "slug": "progressive"
-        },
-        {
-          "name": "Fetch Pet Insurance",
-          "slug": "fetch-pet-insurance"
         }
       ]
     },
@@ -1072,8 +1006,8 @@
       ],
       "publishedAt": "2026-12-22T15:21:57.000Z",
       "timestamp": 1797952917000,
-      "score": 1.039,
-      "clusterId": "t37",
+      "score": 1.013,
+      "clusterId": "t35",
       "cluster": 1,
       "companies": []
     },
@@ -1087,8 +1021,8 @@
       ],
       "publishedAt": "2026-12-22T14:56:53.000Z",
       "timestamp": 1797951413000,
-      "score": 0.539,
-      "clusterId": "t2",
+      "score": 0.513,
+      "clusterId": "t4",
       "cluster": 2,
       "companies": [
         {
@@ -1107,8 +1041,8 @@
       ],
       "publishedAt": "2026-12-22T14:20:13.000Z",
       "timestamp": 1797949213000,
-      "score": 1.038,
-      "clusterId": "t38",
+      "score": 1.013,
+      "clusterId": "t36",
       "cluster": 1,
       "companies": []
     },
@@ -1122,8 +1056,8 @@
       ],
       "publishedAt": "2026-12-22T11:37:15.000Z",
       "timestamp": 1797939435000,
-      "score": 1.034,
-      "clusterId": "t39",
+      "score": 1.011,
+      "clusterId": "t37",
       "cluster": 1,
       "companies": []
     },
@@ -1138,8 +1072,8 @@
       "publishedAt": "2026-12-22T11:00:00.000Z",
       "timestamp": 1797937200000,
       "native": true,
-      "score": 1.033,
-      "clusterId": "t40",
+      "score": 1.011,
+      "clusterId": "t38",
       "cluster": 1,
       "companies": []
     },
@@ -1155,9 +1089,9 @@
       "publishedAt": "2026-12-22T10:13:10.000Z",
       "timestamp": 1797934390000,
       "native": true,
-      "score": 1.732,
-      "clusterId": "t27",
-      "cluster": 5,
+      "score": 1.711,
+      "clusterId": "t28",
+      "cluster": 4,
       "companies": [
         {
           "name": "Admiral",
@@ -1181,9 +1115,9 @@
       "publishedAt": "2026-12-22T10:06:06.000Z",
       "timestamp": 1797933966000,
       "native": true,
-      "score": 1.732,
-      "clusterId": "t27",
-      "cluster": 5,
+      "score": 1.211,
+      "clusterId": "t28",
+      "cluster": 4,
       "companies": [
         {
           "name": "Admiral",
@@ -1206,8 +1140,8 @@
       "publishedAt": "2026-12-22T09:42:00.000Z",
       "timestamp": 1797932520000,
       "native": true,
-      "score": 0.031,
-      "clusterId": "t41",
+      "score": 0.01,
+      "clusterId": "t39",
       "cluster": 1,
       "companies": [
         {
@@ -1231,8 +1165,8 @@
       "publishedAt": "2026-12-22T09:32:33.000Z",
       "timestamp": 1797931953000,
       "native": true,
-      "score": 0.031,
-      "clusterId": "t42",
+      "score": 0.01,
+      "clusterId": "t40",
       "cluster": 1,
       "companies": [
         {
@@ -1259,8 +1193,8 @@
       ],
       "publishedAt": "2026-12-22T08:28:41.000Z",
       "timestamp": 1797928121000,
-      "score": 0.03,
-      "clusterId": "t43",
+      "score": 0.01,
+      "clusterId": "t41",
       "cluster": 1,
       "companies": [
         {
@@ -1284,8 +1218,8 @@
       "publishedAt": "2026-12-22T07:51:00.000Z",
       "timestamp": 1797925860000,
       "native": true,
-      "score": 0.029,
-      "clusterId": "t44",
+      "score": 0.01,
+      "clusterId": "t42",
       "cluster": 1,
       "companies": [
         {
@@ -1309,8 +1243,8 @@
       "publishedAt": "2026-12-21T22:18:36.000Z",
       "timestamp": 1797891516000,
       "native": true,
-      "score": 0.019,
-      "clusterId": "t45",
+      "score": 0.006,
+      "clusterId": "t43",
       "cluster": 1,
       "companies": []
     },
@@ -1325,8 +1259,8 @@
       "publishedAt": "2026-12-21T15:34:12.000Z",
       "timestamp": 1797867252000,
       "native": true,
-      "score": 1.015,
-      "clusterId": "t46",
+      "score": 1.005,
+      "clusterId": "t44",
       "cluster": 1,
       "companies": [
         {
@@ -1346,8 +1280,8 @@
       "publishedAt": "2026-12-21T12:32:58.000Z",
       "timestamp": 1797856378000,
       "native": true,
-      "score": 1.013,
-      "clusterId": "t47",
+      "score": 1.004,
+      "clusterId": "t45",
       "cluster": 1,
       "companies": [
         {
@@ -1367,8 +1301,8 @@
       "publishedAt": "2026-12-21T11:39:00.000Z",
       "timestamp": 1797853140000,
       "native": true,
-      "score": 0.512,
-      "clusterId": "t48",
+      "score": 0.504,
+      "clusterId": "t46",
       "cluster": 1,
       "companies": [
         {
@@ -1392,8 +1326,8 @@
       "publishedAt": "2026-12-21T11:00:00.000Z",
       "timestamp": 1797850800000,
       "native": true,
-      "score": 1.012,
-      "clusterId": "t49",
+      "score": 1.004,
+      "clusterId": "t47",
       "cluster": 1,
       "companies": []
     },
@@ -1407,8 +1341,8 @@
       ],
       "publishedAt": "2026-12-21T08:34:16.000Z",
       "timestamp": 1797842056000,
-      "score": 1.011,
-      "clusterId": "t50",
+      "score": 1.004,
+      "clusterId": "t48",
       "cluster": 1,
       "companies": [
         {
@@ -1428,34 +1362,13 @@
       "publishedAt": "2026-12-21T08:00:00.000Z",
       "timestamp": 1797840000000,
       "native": true,
-      "score": 0.011,
-      "clusterId": "t51",
+      "score": 0.004,
+      "clusterId": "t49",
       "cluster": 1,
       "companies": [
         {
           "name": "Matic",
           "slug": "matic"
-        }
-      ]
-    },
-    {
-      "title": "India's digital lending, insurance markets set for 27-28 pc growth through FY31: Razorpay",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcmFmMDJMZlJpRll5UzkwbXdYM3ZaNzdTbWtiQ3pGQkV4RFR3dDNiVDlZem5IOHpOYmNwUFN4R3VVMmc2cnExdllZbHZLU1pFTmRwX2NOdTdyVzVNcVJzeXhFWVJIT0ZrR3NzZVVuRlRSaGtkUmRVbXRxNUFKLTVVWUJEXzBibF9INTZXVEZibmpGVlFaNUp3RXk2UXU5QVFLUWJTNVhuRmd3MjBRRmVaUXpTWVZOSUJJTG1pOWNLalBMRUEyRFlWNV9ZWGxNOG1teDRpZXdPbm9WSVl6T2U5UNIB5gFBVV95cUxNTHV3d3ZOWW1DRVdKNGNyVkVROXJHOWJuVkV5T0xPMnppZDFZRUhLQzRHeEhBNDNPQWZLQXJoMjlybFBVdklMRW9fa3hzYktxLUJkdGFZMnlvWEZPcXYtWWJwVWlteEx0VGxzaFlGQTBPd0MybTJYNjAxVTZxQm43VlJMNmFpOEozS0lEZnZmTjFrb2FPa0lXRlFNS3M3WmFnMUN0OHFHdFlwR1VqSUpNdkFRUjd1VjJFeHdLc2tKeGlEdks5ODlZSDFKRUhHVWQwV19qNUlhWHRKd25zWnJXeTR4ZU01Zw?oc=5",
-      "source": "bfsi.economictimes.indiatimes.com",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-20T08:18:37.000Z",
-      "timestamp": 1797754717000,
-      "native": true,
-      "score": 0.004,
-      "clusterId": "t52",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Razorpay",
-          "slug": "razorpay"
         }
       ]
     },
@@ -1470,38 +1383,13 @@
       "publishedAt": "2026-12-19T03:57:00.000Z",
       "timestamp": 1797652620000,
       "native": true,
-      "score": 0.001,
-      "clusterId": "t53",
+      "score": 0,
+      "clusterId": "t50",
       "cluster": 1,
       "companies": [
         {
           "name": "Ondo InsurTech",
           "slug": "ondo-insurtech"
-        }
-      ]
-    },
-    {
-      "title": "Progressive to acquire insurtech Fetch Pet Insurance for $1.2 bn in cash",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWXdrSENrQU5nSlRMbHpuRXhGQmt3aHNWTGJtZEVZaHdOeG1TaDdGWHF5RDdSeGJJeFZheDFLNEUxS2Q5eWNETmtNMUQtay13ZUpFTk5uT2JzWllheExGM2JHem9uXzZhcHFweHNHMFkyRzBJUWMzbmNOczF5VVNhVFVzVlZnQQ?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "M&A"
-      ],
-      "publishedAt": "2026-12-18T23:44:38.000Z",
-      "timestamp": 1797637478000,
-      "native": true,
-      "score": 2.001,
-      "clusterId": "t54",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Progressive",
-          "slug": "progressive"
-        },
-        {
-          "name": "Fetch Pet Insurance",
-          "slug": "fetch-pet-insurance"
         }
       ]
     },
@@ -1516,24 +1404,8 @@
       "publishedAt": "2026-12-18T17:22:41.000Z",
       "timestamp": 1797614561000,
       "native": true,
-      "score": 0.001,
-      "clusterId": "t55",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Harnessing AI and InsurTech to accelerate market expansion and service delivery in West Africa",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUXJLaDVyQTVHdDlsRDJ0RnFvWGdKaEwzNGVydTRfSk01cGtKM3VDb0lMazBOTUZPeWdwMUxPYWM4QWhlUWJWb1FQYlU4UXBvbjMteTFoUjJrOHFfNFdaaTNjNXVncm1DbDJKdVZyeG9ib21yQ0NnR1p0dGxLbGo3TEptU0RRSm5zNkhkbGlRQlBvRG1JOXpUVUZ30gGYAUFVX3lxTE02eExpOWhMaDIxQ0hkemJGbUpKYjR4NE1NbDd2eHVpNF9lSGNTRHdFS2twSmNGZnJiTC1rbEphT21hOWFXN2NNU0ZFbmpOTGxEUXUzRF9CeXFUdnVHT3ZqQlFma2EtdkR1ODlXcWFZQ2FZTWFWemlONDdTcFVlY3I5V0QxVHhLWDRCT0FfZWFVdEFoSHhRNVQt?oc=5",
-      "source": "Modern Ghana",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "timestamp": 1797580800000,
-      "native": true,
-      "score": 0.001,
-      "clusterId": "t56",
+      "score": 0,
+      "clusterId": "t51",
       "cluster": 1,
       "companies": []
     },
@@ -1548,8 +1420,8 @@
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "timestamp": 1797580800000,
       "native": true,
-      "score": 1.001,
-      "clusterId": "t57",
+      "score": 1,
+      "clusterId": "t52",
       "cluster": 1,
       "companies": [
         {
@@ -1570,7 +1442,7 @@
       "timestamp": 1797574120000,
       "native": true,
       "score": 1,
-      "clusterId": "t58",
+      "clusterId": "t53",
       "cluster": 1,
       "companies": []
     },
@@ -1586,7 +1458,7 @@
       "timestamp": 1797564885000,
       "native": true,
       "score": 0,
-      "clusterId": "t59",
+      "clusterId": "t54",
       "cluster": 1,
       "companies": []
     },
@@ -1602,7 +1474,7 @@
       "timestamp": 1797542285000,
       "native": true,
       "score": 0,
-      "clusterId": "t60",
+      "clusterId": "t55",
       "cluster": 1,
       "companies": [
         {
@@ -1622,9 +1494,9 @@
       "publishedAt": "2026-12-17T21:00:06.000Z",
       "timestamp": 1797541206000,
       "native": true,
-      "score": 1,
-      "clusterId": "t61",
-      "cluster": 2,
+      "score": 0.5,
+      "clusterId": "t56",
+      "cluster": 1,
       "companies": [
         {
           "name": "Virtusa",
@@ -1648,7 +1520,7 @@
       "timestamp": 1797538715000,
       "native": true,
       "score": 0,
-      "clusterId": "t62",
+      "clusterId": "t57",
       "cluster": 1,
       "companies": []
     },
@@ -1664,7 +1536,7 @@
       "timestamp": 1797521997000,
       "native": true,
       "score": 1,
-      "clusterId": "t63",
+      "clusterId": "t58",
       "cluster": 1,
       "companies": []
     },
@@ -1681,7 +1553,7 @@
       "timestamp": 1797521625000,
       "native": true,
       "score": 0.2,
-      "clusterId": "t64",
+      "clusterId": "t59",
       "cluster": 1,
       "companies": [
         {
@@ -1706,23 +1578,7 @@
       "timestamp": 1797516128000,
       "native": true,
       "score": 0,
-      "clusterId": "t65",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Home insurance rate growth hits a six-year low, but five states still saw double-digit hikes",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTnZCekJxcFVyVU1ld09jcGdlUnk2bWNKaWhwcTFXZG9TeUU0MklZTmY1U2VTRnR5ekhOdk1sR01faTEzU19rdzRlYUxKMldQSHhFNG00QXhaUFcycTZNeHduRnJlejBQdzcyU2hPaTN3T3NmNW43MDNpNGY3a21vRUdXUTVOelJGWWxjZmRtMUVnQV9YQzYzOFlVc2RZR0MxZXhySFlZNnJZX1JpNnhqWUpodkpSb2RhVnhjYmtYMncydjRYdktlR0ZZVlNHOE1oQ0xqM1FPZ0JvLVJiZTVzc2hSbmJ3aXF3VTlV?oc=5",
-      "source": "Insurance Business",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-17T10:42:52.000Z",
-      "timestamp": 1797504172000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t66",
+      "clusterId": "t60",
       "cluster": 1,
       "companies": []
     },
@@ -1738,7 +1594,7 @@
       "timestamp": 1797494400000,
       "native": true,
       "score": -1.2,
-      "clusterId": "t67",
+      "clusterId": "t61",
       "cluster": 1,
       "companies": [
         {
@@ -1759,7 +1615,7 @@
       "timestamp": 1797494400000,
       "native": true,
       "score": 0,
-      "clusterId": "t68",
+      "clusterId": "t62",
       "cluster": 1,
       "companies": [
         {
@@ -1780,9 +1636,34 @@
       "timestamp": 1797477099000,
       "native": true,
       "score": 0,
-      "clusterId": "t69",
+      "clusterId": "t63",
       "cluster": 1,
       "companies": []
+    },
+    {
+      "title": "ADB Ventures backs Thai insurtech APFS to fund premiums in installments",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc0Y3SE5remhTUUplcXEwbkdIaXpBVU1tOXBhaVUxN2Fmd3UtWHNBVlRCcm93QlNDeTFTZXlQM1RsdEVWTGJXTWNTQkJ5ejJFc0JkOFVnR3ZrNUFpeWVSN0NTbk84WkppamdWMUZPR19uR25YdXpLSUFiRVZyVTg5dURJSnFPak9Rc2loTTZPLXJYeTk1bVowcXRJWndsT0p2SHFlUDdncDA?oc=5",
+      "source": "Dealroom",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-17T01:23:22.000Z",
+      "timestamp": 1797470602000,
+      "native": true,
+      "score": 0,
+      "clusterId": "t64",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "ADB",
+          "slug": "adb"
+        },
+        {
+          "name": "APFS",
+          "slug": "apfs"
+        }
+      ]
     },
     {
       "title": "Guidewire completes $1.7 billion cash acquisition of insurtech Hyperexponential",
@@ -1796,7 +1677,7 @@
       "timestamp": 1797427319000,
       "native": true,
       "score": 2,
-      "clusterId": "t70",
+      "clusterId": "t65",
       "cluster": 1,
       "companies": [
         {
@@ -1822,7 +1703,7 @@
       "timestamp": 1797426300000,
       "native": true,
       "score": 0,
-      "clusterId": "t71",
+      "clusterId": "t66",
       "cluster": 1,
       "companies": [
         {
@@ -1843,7 +1724,7 @@
       "timestamp": 1797408000000,
       "native": true,
       "score": 0.2,
-      "clusterId": "t72",
+      "clusterId": "t67",
       "cluster": 1,
       "companies": [
         {
@@ -1869,7 +1750,7 @@
       "timestamp": 1797408000000,
       "native": true,
       "score": -1.2,
-      "clusterId": "t73",
+      "clusterId": "t68",
       "cluster": 1,
       "companies": [
         {
@@ -1879,30 +1760,6 @@
         {
           "name": "GreenieRE",
           "slug": "greeniere"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech Converge raises $25 mn in Series B to expand AI-driven cyber underwriting",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtbjZETEM5eTBXbG1QSDR3RGIxMzZxRk9TMEVaTWE5S2xnWWRJSkdZdTMwQ2dkLWhEcWpfMndwbElnMnIwNmF1VXZLVE1RUDM5eUFaYnlodXYtNEJ2dlhfM0VnQ0RZeEZSdnotczlMb3RtMGhN?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "AI & Automation",
-        "Cyber",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-12-15T22:41:56.000Z",
-      "timestamp": 1797374516000,
-      "native": true,
-      "score": 1.8,
-      "clusterId": "t74",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Converge",
-          "slug": "converge"
         }
       ]
     },
@@ -1918,35 +1775,27 @@
       "timestamp": 1797351256000,
       "native": true,
       "score": 1,
-      "clusterId": "t75",
+      "clusterId": "t69",
       "cluster": 1,
       "companies": []
     },
     {
-      "title": "Virtusa Acquires Yovant to Expand AI and Insurance Technology Capabilities",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZFJXeENYY05NdEF6OVNQY0ZweDJsSzdDUFVQSzlxc05PazRhRXg5bndiZ0ZtTm1PYnBHeEJSVmdKS0lzNEhiaURBdTBmUlhneDFkQVF5RGt2cWZnY1gzaHFGV25sd25ERVV2MlpIRmdYckg2czZhYnJzYmt5Znc2N0xBcE41STdjeWZyalNNS2lYT1ZGT0thbkRGWFVZUk1sSnZuR2VxazdfbzhBYTNSVEdhaw?oc=5",
-      "source": "citybiz",
+      "title": "How AI Could Expand the Value of Embedded Insurance Partnerships",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTk4Uk9JRDhDZF9LbExLdDhmR2JKWHlVRHZWUmx0Rko4ZUIweVlGYXVMODFUOU5vTDZqZ0VzektpZjFEZjFoWVhZc280RzltOHhGUVNXbWtoRjlLUUozLTE3YS0yMGUzLXJIeTR2c0x4dC1LcWpodFFEQ3h1MURqeTlGVHdRUjFvWXFtdTNtT0NZOE0tX0h5Z1V0dzRMVlRqMGxCNw?oc=5",
+      "source": "FinanceX Magazine",
       "summary": "",
       "tags": [
-        "M&A",
-        "AI & Automation"
+        "Partnerships",
+        "AI & Automation",
+        "Embedded"
       ],
-      "publishedAt": "2026-12-15T14:17:46.000Z",
-      "timestamp": 1797344266000,
+      "publishedAt": "2026-12-15T15:17:54.000Z",
+      "timestamp": 1797347874000,
       "native": true,
-      "score": 1,
-      "clusterId": "t61",
-      "cluster": 2,
-      "companies": [
-        {
-          "name": "Virtusa",
-          "slug": "virtusa"
-        },
-        {
-          "name": "Yovant",
-          "slug": "yovant"
-        }
-      ]
+      "score": 0.2,
+      "clusterId": "t70",
+      "cluster": 1,
+      "companies": []
     },
     {
       "title": "Converge Raises $25 Million Series B on Path to Become Industry’s Leading Profitable Cyber Insurtech",
@@ -1961,7 +1810,7 @@
       "timestamp": 1797344100000,
       "native": true,
       "score": -0.4,
-      "clusterId": "t76",
+      "clusterId": "t71",
       "cluster": 1,
       "companies": [
         {
@@ -1983,7 +1832,7 @@
       "timestamp": 1797327204000,
       "native": true,
       "score": 0,
-      "clusterId": "t77",
+      "clusterId": "t72",
       "cluster": 1,
       "companies": []
     },
@@ -1999,7 +1848,7 @@
       "timestamp": 1797321633000,
       "native": true,
       "score": 1,
-      "clusterId": "t78",
+      "clusterId": "t73",
       "cluster": 1,
       "companies": [
         {
@@ -2009,6 +1858,30 @@
         {
           "name": "Previsico",
           "slug": "previsico"
+        }
+      ]
+    },
+    {
+      "title": "Insurtech Converge raises $25 mn in Series B to expand AI-driven cyber underwriting",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtbjZETEM5eTBXbG1QSDR3RGIxMzZxRk9TMEVaTWE5S2xnWWRJSkdZdTMwQ2dkLWhEcWpfMndwbElnMnIwNmF1VXZLVE1RUDM5eUFaYnlodXYtNEJ2dlhfM0VnQ0RZeEZSdnotczlMb3RtMGhN?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "Funding",
+        "AI & Automation",
+        "Cyber",
+        "Claims & Underwriting"
+      ],
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "timestamp": 1797321600000,
+      "native": true,
+      "score": 1.8,
+      "clusterId": "t74",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Converge",
+          "slug": "converge"
         }
       ]
     },
@@ -2025,7 +1898,7 @@
       "timestamp": 1797321600000,
       "native": true,
       "score": -0.7,
-      "clusterId": "t79",
+      "clusterId": "t75",
       "cluster": 1,
       "companies": [
         {
@@ -2050,12 +1923,33 @@
       "timestamp": 1797321600000,
       "native": true,
       "score": 1,
-      "clusterId": "t80",
+      "clusterId": "t76",
       "cluster": 1,
       "companies": [
         {
           "name": "Weecover",
           "slug": "weecover"
+        }
+      ]
+    },
+    {
+      "title": "Sydney insurtech Cuttleflow appoints insurance veteran as CEO",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVZHVDRNdzltUURpZ2N0dWJISExzZWxGR3lJbHFpbnNJQnp4MHRWMUQ3R3plaUF1VVNkX1ItSWp6VUVnZVdHaWZhMndZZWlodDFNeER3RHp1ai1yblNGanNPZzJKZHhEZjB4bTZUMV9zWHpJRURraGlUYkQxNVhwcXpBdkt4MXJfM09qNTBqZTJ4eDdfYjFLSmV3TVNjRG9XcVRWN2FZODdUUWY2all6VndTU3BfSTJ4M0lfUGZGMlVQV1NMVzFuaA?oc=5",
+      "source": "Insurance Business",
+      "summary": "",
+      "tags": [
+        "Leadership"
+      ],
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "timestamp": 1797321600000,
+      "native": true,
+      "score": 1,
+      "clusterId": "t77",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Cuttleflow",
+          "slug": "cuttleflow"
         }
       ]
     },
@@ -2073,7 +1967,7 @@
       "timestamp": 1797313899000,
       "native": true,
       "score": 0,
-      "clusterId": "t81",
+      "clusterId": "t78",
       "cluster": 1,
       "companies": [
         {
@@ -2083,27 +1977,6 @@
         {
           "name": "Yovant",
           "slug": "yovant"
-        }
-      ]
-    },
-    {
-      "title": "Sydney insurtech Cuttleflow appoints insurance veteran as CEO",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVZHVDRNdzltUURpZ2N0dWJISExzZWxGR3lJbHFpbnNJQnp4MHRWMUQ3R3plaUF1VVNkX1ItSWp6VUVnZVdHaWZhMndZZWlodDFNeER3RHp1ai1yblNGanNPZzJKZHhEZjB4bTZUMV9zWHpJRURraGlUYkQxNVhwcXpBdkt4MXJfM09qNTBqZTJ4eDdfYjFLSmV3TVNjRG9XcVRWN2FZODdUUWY2all6VndTU3BfSTJ4M0lfUGZGMlVQV1NMVzFuaA?oc=5",
-      "source": "Insurance Business",
-      "summary": "",
-      "tags": [
-        "Leadership"
-      ],
-      "publishedAt": "2026-12-14T17:56:21.000Z",
-      "timestamp": 1797270981000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t82",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Cuttleflow",
-          "slug": "cuttleflow"
         }
       ]
     },
@@ -2119,7 +1992,7 @@
       "timestamp": 1797148800000,
       "native": true,
       "score": -1.2,
-      "clusterId": "t83",
+      "clusterId": "t79",
       "cluster": 1,
       "companies": [
         {
@@ -2140,7 +2013,7 @@
       "timestamp": 1796982569000,
       "native": true,
       "score": 1,
-      "clusterId": "t58",
+      "clusterId": "t53",
       "cluster": 1,
       "companies": []
     },
@@ -2156,34 +2029,9 @@
       "timestamp": 1796982498000,
       "native": true,
       "score": 1,
-      "clusterId": "t84",
+      "clusterId": "t80",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "Kenya: insurtech Agrails raises $3.2 million as AXIAN joins its backers",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHV5dXQtQWozRWVoTDZmRjFnOXhfMDhzWmQ0WjF6YWNMMDEzTlRkRUVJamlYLUlQbWZkWDJBMm9kdU9aanBnTTlCWGZzNUd0WWtSQU1wVklBOFR4RjdaaVFWdXluWlhFMWY4MDI0eldUNE94LUdHa2JDQXZVU2xpVHJSQUVocnJGNF9EQnk5ekxnbXBCZURWMw?oc=5",
-      "source": "Socialnetlink",
-      "summary": "",
-      "tags": [
-        "Funding"
-      ],
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "timestamp": 1796976000000,
-      "native": true,
-      "score": 0.8,
-      "clusterId": "t85",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Agrails",
-          "slug": "agrails"
-        },
-        {
-          "name": "AXIAN Investment",
-          "slug": "axian-investment"
-        }
-      ]
     },
     {
       "title": "InsurTech NY Closes $10M InsurTech Fund II to Back Early-Stage Startups",
@@ -2197,7 +2045,7 @@
       "timestamp": 1796944573000,
       "native": true,
       "score": 3.1,
-      "clusterId": "t86",
+      "clusterId": "t81",
       "cluster": 4,
       "companies": [
         {
@@ -2218,7 +2066,7 @@
       "timestamp": 1796909606000,
       "native": true,
       "score": 1.6,
-      "clusterId": "t87",
+      "clusterId": "t82",
       "cluster": 1,
       "companies": [
         {
@@ -2239,7 +2087,7 @@
       "timestamp": 1796889600000,
       "native": true,
       "score": 1.2,
-      "clusterId": "t88",
+      "clusterId": "t83",
       "cluster": 1,
       "companies": [
         {
@@ -2264,7 +2112,7 @@
       "timestamp": 1796889600000,
       "native": true,
       "score": 0,
-      "clusterId": "t89",
+      "clusterId": "t84",
       "cluster": 1,
       "companies": [
         {
@@ -2285,7 +2133,7 @@
       "timestamp": 1796889600000,
       "native": true,
       "score": 1,
-      "clusterId": "t90",
+      "clusterId": "t85",
       "cluster": 1,
       "companies": [
         {
@@ -2306,7 +2154,7 @@
       "timestamp": 1796889600000,
       "native": true,
       "score": 1,
-      "clusterId": "t91",
+      "clusterId": "t86",
       "cluster": 1,
       "companies": [
         {
@@ -2323,11 +2171,11 @@
       "tags": [
         "M&A"
       ],
-      "publishedAt": "2026-12-09T09:36:13.000Z",
-      "timestamp": 1796808973000,
+      "publishedAt": "2026-12-09T21:15:58.000Z",
+      "timestamp": 1796850958000,
       "native": true,
       "score": 0,
-      "clusterId": "t92",
+      "clusterId": "t87",
       "cluster": 1,
       "companies": [
         {
@@ -2352,7 +2200,7 @@
       "timestamp": 1796803200000,
       "native": true,
       "score": 1.6,
-      "clusterId": "t93",
+      "clusterId": "t88",
       "cluster": 1,
       "companies": [
         {
@@ -2373,7 +2221,7 @@
       "timestamp": 1796803200000,
       "native": true,
       "score": 0.2,
-      "clusterId": "t94",
+      "clusterId": "t89",
       "cluster": 1,
       "companies": [
         {
@@ -2394,7 +2242,7 @@
       "timestamp": 1796803200000,
       "native": true,
       "score": -0.4,
-      "clusterId": "t95",
+      "clusterId": "t90",
       "cluster": 1,
       "companies": [
         {
@@ -2415,7 +2263,7 @@
       "timestamp": 1796803200000,
       "native": true,
       "score": 1,
-      "clusterId": "t96",
+      "clusterId": "t91",
       "cluster": 1,
       "companies": [
         {
@@ -2437,7 +2285,7 @@
       "timestamp": 1796779518000,
       "native": true,
       "score": 0.6,
-      "clusterId": "t97",
+      "clusterId": "t92",
       "cluster": 1,
       "companies": [
         {
@@ -2445,6 +2293,22 @@
           "slug": "agrails"
         }
       ]
+    },
+    {
+      "title": "Hospital-led digital oversight of medical insurance fund use: a narrative review with implications for tertiary public hospitals",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkJMNloyLXNqbzRLTHJkd3pFMVV3WHFiekp6TTFlTHNjOEhLblJZTk80cGVOXzlCRGlmSGY2SExJbmFRSzdCM1NOMkxwVTNlYnJvZEEwZTBibkc1dWZrbVJBUHBpOVl1NW9aYVJJZEotTHJHbzVqbmtuVE8wdDJOc0lXbFgxd0E4T0NmLWN6U0JfSjhLNHhv?oc=5",
+      "source": "Frontiers",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-08T22:12:43.000Z",
+      "timestamp": 1796767963000,
+      "native": true,
+      "score": 0,
+      "clusterId": "t93",
+      "cluster": 1,
+      "companies": []
     },
     {
       "title": "InsurTech NY closes $10M seed fund to back early-stage insurtech",
@@ -2458,7 +2322,7 @@
       "timestamp": 1796757136000,
       "native": true,
       "score": 2.1,
-      "clusterId": "t86",
+      "clusterId": "t81",
       "cluster": 4,
       "companies": [
         {
@@ -2479,7 +2343,7 @@
       "timestamp": 1796754660000,
       "native": true,
       "score": 0.3,
-      "clusterId": "t86",
+      "clusterId": "t81",
       "cluster": 4,
       "companies": [
         {
@@ -2501,7 +2365,7 @@
       "timestamp": 1796742984000,
       "native": true,
       "score": 0.6,
-      "clusterId": "t98",
+      "clusterId": "t94",
       "cluster": 1,
       "companies": []
     },
@@ -2518,7 +2382,7 @@
       "timestamp": 1796737153000,
       "native": true,
       "score": 0.6,
-      "clusterId": "t99",
+      "clusterId": "t95",
       "cluster": 1,
       "companies": [
         {
@@ -2543,7 +2407,7 @@
       "timestamp": 1796716800000,
       "native": true,
       "score": 2.1,
-      "clusterId": "t86",
+      "clusterId": "t81",
       "cluster": 4,
       "companies": [
         {
@@ -2566,7 +2430,7 @@
       "timestamp": 1796716800000,
       "native": true,
       "score": -1,
-      "clusterId": "t100",
+      "clusterId": "t96",
       "cluster": 1,
       "companies": []
     },
@@ -2582,7 +2446,7 @@
       "timestamp": 1796716800000,
       "native": true,
       "score": 0,
-      "clusterId": "t101",
+      "clusterId": "t97",
       "cluster": 1,
       "companies": []
     },
@@ -2598,7 +2462,7 @@
       "timestamp": 1796630400000,
       "native": true,
       "score": 0.5,
-      "clusterId": "t102",
+      "clusterId": "t98",
       "cluster": 1,
       "companies": [
         {
@@ -2623,7 +2487,7 @@
       "timestamp": 1796630400000,
       "native": true,
       "score": -1.2,
-      "clusterId": "t103",
+      "clusterId": "t99",
       "cluster": 1,
       "companies": []
     },
@@ -2639,7 +2503,23 @@
       "timestamp": 1796630400000,
       "native": true,
       "score": 1,
-      "clusterId": "t104",
+      "clusterId": "t100",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Top Global Insurtech Trends in Q3 2026",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN19tSDFZSWlpa3lmcVV4aXphTFAxV1V1SjQtRnE5RnpQWnJjUkZ6TUZ0U2tuanpoaXQzVHJZX0dHT0VoOHRScTdENFlJcXRfMGdvQm81NS0tdUdVbmR4SVNJSHY5eW9UcnBfMDRKUkExZndqU19HYklhTU9uQzg1OE0zRVo?oc=5",
+      "source": "FintechNews CH",
+      "summary": "",
+      "tags": [
+        "Industry"
+      ],
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "timestamp": 1796630400000,
+      "native": true,
+      "score": 0,
+      "clusterId": "t101",
       "cluster": 1,
       "companies": []
     },
@@ -2655,12 +2535,33 @@
       "timestamp": 1796502694000,
       "native": true,
       "score": 0,
-      "clusterId": "t105",
+      "clusterId": "t102",
       "cluster": 1,
       "companies": [
         {
           "name": "Branch Insurance Exchange",
           "slug": "branch-insurance-exchange"
+        }
+      ]
+    },
+    {
+      "title": "China Health Insurance Market to Reach USD 225.30 Billion by 2032, Driven by Broader Commercial Coverage, Aging-Related Demand and Digital Insurance Services, Says Mordor Intelligence",
+      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOU0FRZWtLVGRMUDhuc3NteTRudVJaczUyd2QyZXRYOUZ6ajR3eUtTUkRxZUFVTkZvWmhNcktvNC1hUFZSMEpmTEYtS1pUbDJqdl9MSTZRallxS1lRYk0xVFBfcXdWWG03YlVJVmx6d1lqWFAyQ01QT3hnd0VVbEFuRXNOaHRsdFpsb3htQUZLWFVxemhHWEtFMHZrX1F0OVRkZ1pZbHZvYzNjMWJWY05pWE5VYURwcy10Nm9SQ2ZVb1dYVnI5R3poV0g2WUhkMVV5TnJ1d0N2RG1mN0JlYnBrb3lCQnR3VkduNXNwTEoxekZybVZBdWhocUN3WURDcTJEYVhuMkYxOVJMWXl1Qi1aaU1vX1FiVU85VllEOU5uNlpfU1BETVZMWEJYRS11V3RIclpSa3JKNFd2cGlDNFBlZnZmU3VvbjN3NmxlejNXRnlQQWdsdFRscDV4MDZBdw?oc=5",
+      "source": "StreetInsider",
+      "summary": "",
+      "tags": [
+        "Health & Life"
+      ],
+      "publishedAt": "2026-12-05T04:35:48.000Z",
+      "timestamp": 1796445348000,
+      "native": true,
+      "score": 0,
+      "clusterId": "t103",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Mordor Intelligence",
+          "slug": "mordor-intelligence"
         }
       ]
     },
@@ -2677,7 +2578,7 @@
       "timestamp": 1796382000000,
       "native": true,
       "score": 1,
-      "clusterId": "t106",
+      "clusterId": "t104",
       "cluster": 1,
       "companies": [
         {
@@ -2698,7 +2599,7 @@
       "timestamp": 1796371200000,
       "native": true,
       "score": 0,
-      "clusterId": "t107",
+      "clusterId": "t105",
       "cluster": 1,
       "companies": []
     },
@@ -2714,7 +2615,7 @@
       "timestamp": 1796371200000,
       "native": true,
       "score": 1.2,
-      "clusterId": "t108",
+      "clusterId": "t106",
       "cluster": 1,
       "companies": [
         {
@@ -2739,24 +2640,7 @@
       "timestamp": 1796311550000,
       "native": true,
       "score": 0,
-      "clusterId": "t109",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Insurers need more claims data to underwrite AI agent risks",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcjU5alJiUXU1aW42dms4RUlYQXlQWkw1MkQ2Yi16SFhnZGNoLVZZekpJM25NNUU3VVpyM0g2RXZhZ3ppbVhFYTVjRWlaeUhIT3dYUHBWdkdzc1lMbHpieDFvRnB4TlB0bllVNElBVkVBSnZKSnpaWWtoOHVzUktLNy1XeTNXbUdublhtdDFn?oc=5",
-      "source": "Digital Insurance",
-      "summary": "",
-      "tags": [
-        "AI & Automation",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-12-03T11:00:00.000Z",
-      "timestamp": 1796295600000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t110",
+      "clusterId": "t107",
       "cluster": 1,
       "companies": []
     },
@@ -2774,7 +2658,7 @@
       "timestamp": 1796284800000,
       "native": true,
       "score": 0,
-      "clusterId": "t111",
+      "clusterId": "t108",
       "cluster": 1,
       "companies": []
     },
@@ -2791,7 +2675,7 @@
       "timestamp": 1796284800000,
       "native": true,
       "score": 1,
-      "clusterId": "t112",
+      "clusterId": "t109",
       "cluster": 1,
       "companies": [
         {
@@ -2812,7 +2696,7 @@
       "timestamp": 1796284800000,
       "native": true,
       "score": 0,
-      "clusterId": "t113",
+      "clusterId": "t110",
       "cluster": 1,
       "companies": [
         {
@@ -2837,7 +2721,24 @@
       "timestamp": 1796284800000,
       "native": true,
       "score": 1,
-      "clusterId": "t58",
+      "clusterId": "t53",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "SA's e-commerce boom drives demand for embedded insurance partnerships",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRldvWld5bjQ2Y1RYQzlMQU1jU2tLYzZvLTR3YnEzcGZWQ2hULUZMWXpmX19UNVVhbE9rYnc0a005T1cxTGtJSTBFak9ocmtqTlgtQXpKMFdjUkpuQ0VqVzQyd0dKbHlaQzZ0TTI3YkZ5TVNhREx1V3dSYjZCTXluZDlWaWY1UUJMTnAxaHlTZnR1YVBPaHpNbTV3THdFMWJYbFBoUlRwY0hHdk4yMFdMdGZfVQ?oc=5",
+      "source": "Bizcommunity",
+      "summary": "",
+      "tags": [
+        "Partnerships",
+        "Embedded"
+      ],
+      "publishedAt": "2026-12-03T04:08:37.000Z",
+      "timestamp": 1796270917000,
+      "native": true,
+      "score": 0.2,
+      "clusterId": "t111",
       "cluster": 1,
       "companies": []
     },
@@ -2853,7 +2754,7 @@
       "timestamp": 1796223398000,
       "native": true,
       "score": 0.5,
-      "clusterId": "t114",
+      "clusterId": "t112",
       "cluster": 1,
       "companies": [
         {
@@ -2878,7 +2779,7 @@
       "timestamp": 1796198400000,
       "native": true,
       "score": 1,
-      "clusterId": "t115",
+      "clusterId": "t113",
       "cluster": 1,
       "companies": [
         {
@@ -2900,7 +2801,7 @@
       "timestamp": 1796198400000,
       "native": true,
       "score": 0,
-      "clusterId": "t116",
+      "clusterId": "t114",
       "cluster": 1,
       "companies": [
         {
@@ -2922,7 +2823,7 @@
       "timestamp": 1796198400000,
       "native": true,
       "score": -0.7,
-      "clusterId": "t117",
+      "clusterId": "t115",
       "cluster": 1,
       "companies": [
         {
@@ -2947,7 +2848,7 @@
       "timestamp": 1796198400000,
       "native": true,
       "score": -1.2,
-      "clusterId": "t118",
+      "clusterId": "t116",
       "cluster": 1,
       "companies": [
         {
@@ -2972,7 +2873,7 @@
       "timestamp": 1796198400000,
       "native": true,
       "score": 0,
-      "clusterId": "t119",
+      "clusterId": "t117",
       "cluster": 1,
       "companies": []
     },
@@ -2988,7 +2889,7 @@
       "timestamp": 1796112000000,
       "native": true,
       "score": 0,
-      "clusterId": "t120",
+      "clusterId": "t118",
       "cluster": 1,
       "companies": []
     },
@@ -3004,7 +2905,7 @@
       "timestamp": 1796112000000,
       "native": true,
       "score": 0.6,
-      "clusterId": "t121",
+      "clusterId": "t119",
       "cluster": 1,
       "companies": []
     },
@@ -3019,8 +2920,8 @@
       "publishedAt": "2026-11-30T08:00:00.000Z",
       "timestamp": 1796025600000,
       "native": true,
-      "score": 1,
-      "clusterId": "t122",
+      "score": 1.5,
+      "clusterId": "t120",
       "cluster": 2,
       "companies": [
         {
@@ -3046,7 +2947,7 @@
       "timestamp": 1796025600000,
       "native": true,
       "score": 2,
-      "clusterId": "t122",
+      "clusterId": "t120",
       "cluster": 2,
       "companies": [
         {
@@ -3072,7 +2973,7 @@
       "timestamp": 1796025600000,
       "native": true,
       "score": 1,
-      "clusterId": "t123",
+      "clusterId": "t121",
       "cluster": 1,
       "companies": [
         {
@@ -3098,12 +2999,103 @@
       "timestamp": 1795786132000,
       "native": true,
       "score": 0.8,
-      "clusterId": "t124",
+      "clusterId": "t122",
       "cluster": 1,
       "companies": [
         {
           "name": "Kin",
           "slug": "kin"
+        }
+      ]
+    },
+    {
+      "title": "Igloo debuts in Gulf with Dubai insurtech Democrance purchase",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnZhbE5mUG4zNUhvRXU2aHRkbndkSjcyZ3UzYkE4Ti1aQVoyRmh1WUs1ZGhJM1dJT3R6Z3FqNjVHVV91VmxOZGR2ODF0ZjlnTXdUcEE5dnNYd2Zkd29sZi1PdkpUZlhRV3pGUVkxcjM2SDVvSUk2bzJGQ0prUXozQnhDTWxtMWpWLVAyWA?oc=5",
+      "source": "Life Insurance International",
+      "summary": "",
+      "tags": [
+        "Product & Launches"
+      ],
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "native": true,
+      "score": 1,
+      "clusterId": "t123",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Igloo",
+          "slug": "igloo"
+        },
+        {
+          "name": "Democrance",
+          "slug": "democrance"
+        }
+      ]
+    },
+    {
+      "title": "Pet insurtech Napo secures Great Lakes insurance capacity and closes funding round",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1Vy1SYy1FZ3lSa0dNOWVlZGZMT0otVHNvdzdGQjRFeE9teEgtNUcxR3BTNExVTDEzU0x4ZWhiQWhFRVF0dUIySWRNRkc5cmhoQmFxRzEyd2hiT1dONkdwOGJPbGI4elE0akpVLUM2RlVNMVdaYVp6d1FB?oc=5",
+      "source": "Beinsure",
+      "summary": "",
+      "tags": [
+        "Funding"
+      ],
+      "publishedAt": "2026-11-27T08:00:00.000Z",
+      "timestamp": 1795766400000,
+      "native": true,
+      "score": 1,
+      "clusterId": "t124",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Napo",
+          "slug": "napo"
+        },
+        {
+          "name": "Great Lakes",
+          "slug": "great-lakes"
+        }
+      ]
+    },
+    {
+      "title": "The new productivity levers propelling Canadian insurers",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96WjJLYnJyTVN4TVB5d2d2QzM0TmpfQkhSUXN6TzNyS0xyM29HS05kZENpUk83OUJCX3Uza1VDVXh1QW5CRFRtUVgtclRoUk44NFR5WmZQZkJ6QnBqa0MzQTZ3Z3QxN2x0cXc?oc=5",
+      "source": "PwC",
+      "summary": "",
+      "tags": [
+        "Product & Launches"
+      ],
+      "publishedAt": "2026-11-26T21:15:10.000Z",
+      "timestamp": 1795727710000,
+      "native": true,
+      "score": 0,
+      "clusterId": "t125",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Igloo acquires Dubai InsurTech Democrance, entering EMEA market",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0RlR3dqZWcxUXFEU1ZiYlBxbXl2UDBTUEp5eWVrNEY2VXRURWJ4N1ZOdFhsVzYxVzRnYnlSRklaWS1QcnBzN0t6bVJjd0dIa0w1Sy1yRkU2UkRMd3BUVURfN1VUWVJKSldiS0hKa0NEY1pMa1o1cE9Eajl1VTZfalJteGg3d1lEZUVWUHo1TDVHc0dMYXBZ?oc=5",
+      "source": "Reinsurance News",
+      "summary": "",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-11-26T08:00:00.000Z",
+      "timestamp": 1795680000000,
+      "native": true,
+      "score": 2,
+      "clusterId": "t126",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Igloo",
+          "slug": "igloo"
+        },
+        {
+          "name": "Democrance",
+          "slug": "democrance"
         }
       ]
     }
