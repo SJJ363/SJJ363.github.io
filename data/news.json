@@ -1,65 +1,50 @@
 {
-  "updatedAt": "2026-12-30T14:01:26.823Z",
-  "count": 49,
+  "updatedAt": "2026-12-30T20:29:02.897Z",
+  "count": 24,
   "sources": [
-    "Beinsure",
     "Carrier Management",
-    "Claims Journal",
-    "Condia",
     "Coverager",
-    "Dealroom",
-    "FinTech Global",
-    "FinanceX Magazine",
     "Insurance Business",
     "Insurance Business UK",
-    "Insurance Edge",
     "Insurance Journal",
-    "Legal 500",
-    "Life Insurance International",
-    "Moneyweb",
-    "Nasdaq",
-    "Reinsurance News",
-    "Star Tribune",
-    "Vietnam Investment Review - VIR",
-    "WatchPro USA",
-    "https://www.railbusinessuk.com/",
-    "kalkine.ca",
-    "marketscreener.com",
-    "www.marketscreener.com",
-    "yespress.io"
+    "Reinsurance News"
   ],
   "taxonomy": [
     {
       "name": "Funding",
-      "count": 5
-    },
-    {
-      "name": "M&A",
-      "count": 9
-    },
-    {
-      "name": "Partnerships",
       "count": 3
     },
     {
-      "name": "Product & Launches",
+      "name": "M&A",
       "count": 7
     },
     {
+      "name": "Partnerships",
+      "count": 1
+    },
+    {
+      "name": "Product & Launches",
+      "count": 3
+    },
+    {
       "name": "AI & Automation",
-      "count": 13
+      "count": 9
     },
     {
       "name": "Embedded",
-      "count": 13
+      "count": 1
     },
     {
       "name": "Cyber",
-      "count": 6
+      "count": 5
     },
     {
       "name": "Claims & Underwriting",
-      "count": 10
+      "count": 8
+    },
+    {
+      "name": "Health & Life",
+      "count": 1
     },
     {
       "name": "Property & Cat",
@@ -67,7 +52,7 @@
     },
     {
       "name": "Regulation",
-      "count": 4
+      "count": 2
     },
     {
       "name": "Leadership",
@@ -75,7 +60,7 @@
     },
     {
       "name": "Industry",
-      "count": 8
+      "count": 1
     }
   ],
   "briefing": {
@@ -107,6 +92,118 @@
   },
   "articles": [
     {
+      "title": "Reinsurer capital up 5% in 2026 as alternative growth accelerates: Marsh Re, AM Best",
+      "link": "https://www.reinsurancene.ws/reinsurer-capital-up-5-in-2026-as-alternative-growth-accelerates-marsh-re-am-best/",
+      "source": "Reinsurance News",
+      "summary": "Global, dedicated reinsurer capital increased by USD 34 billion, or 5%, to a record high of USD 696 billion in 2026, according to data from reinsurance broker Marsh Re, and rating agency, AM Best. The increase was…",
+      "tags": [
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-30T17:00:59.000Z",
+      "timestamp": 1798650059000,
+      "score": 3.164,
+      "clusterId": "t1",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Marsh",
+          "slug": "marsh"
+        },
+        {
+          "name": "AM Best",
+          "slug": "am-best"
+        }
+      ]
+    },
+    {
+      "title": "The insurance deals that didn’t happen in 2026",
+      "link": "https://coverager.com/the-insurance-deals-that-didnt-happen-in-2026/",
+      "source": "Coverager",
+      "summary": "Bamboo postponed its IPO. Acrisure still hasn’t filed publicly. Brighthouse called off its $4.1 billion sale. And Verisk learned that walking away from an acquisition isn’t always an option.",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-12-30T16:56:27.000Z",
+      "timestamp": 1798649787000,
+      "native": true,
+      "score": 3.157,
+      "clusterId": "t2",
+      "cluster": 1,
+      "companies": []
+    },
+    {
+      "title": "Voya partners with Gallagher on life insurance for business owners",
+      "link": "https://coverager.com/voya-partners-with-gallagher-on-life-insurance-for-business-owners/",
+      "source": "Coverager",
+      "summary": "The partnership gives business owners a way to supplement retirement savings through life insurance.",
+      "tags": [
+        "Partnerships",
+        "Health & Life"
+      ],
+      "publishedAt": "2026-12-30T16:28:02.000Z",
+      "timestamp": 1798648082000,
+      "native": true,
+      "score": 3.315,
+      "clusterId": "t3",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Voya",
+          "slug": "voya"
+        },
+        {
+          "name": "Gallagher",
+          "slug": "gallagher"
+        }
+      ]
+    },
+    {
+      "title": "DARAG completes transfer of Domus’s Danish change of ownership and building damage portfolio",
+      "link": "https://www.reinsurancene.ws/darag-completes-transfer-of-domuss-danish-change-of-ownership-and-building-damage-portfolio/",
+      "source": "Reinsurance News",
+      "summary": "Legacy acquirer DARAG Group has revealed that its German insurance carrier, DARAG Deutschland AG, has completed the legal transfer of Domus Forsikring A/S’s Danish change of ownership (Husejerskifte) and building damage…",
+      "tags": [
+        "M&A"
+      ],
+      "publishedAt": "2026-12-30T16:00:50.000Z",
+      "timestamp": 1798646450000,
+      "score": 3.075,
+      "clusterId": "t4",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Darag",
+          "slug": "darag"
+        },
+        {
+          "name": "Domus",
+          "slug": "domus"
+        }
+      ]
+    },
+    {
+      "title": "Mayflower Specialty secures funding and expands reinsurance capacity for 2027",
+      "link": "https://www.reinsurancene.ws/mayflower-specialty-secures-funding-and-expands-reinsurance-capacity-for-2027/",
+      "source": "Reinsurance News",
+      "summary": "Mayflower Specialty, a US insurance provider focused on liability protection for businesses deploying artificial intelligence (AI), has announced new investment from Clocktower Ventures and Antler. The company has also…",
+      "tags": [
+        "Funding",
+        "AI & Automation",
+        "Property & Cat"
+      ],
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "timestamp": 1798642800000,
+      "score": 2.989,
+      "clusterId": "t5",
+      "cluster": 1,
+      "companies": [
+        {
+          "name": "Mayflower Specialty",
+          "slug": "mayflower-specialty"
+        }
+      ]
+    },
+    {
       "title": "Chubb hires AI oversight startup founder to oversee AI liability and cyber insurance",
       "link": "https://coverager.com/chubb-hires-ai-oversight-startup-founder-to-oversee-ai-liability-and-cyber-insurance/",
       "source": "Coverager",
@@ -120,8 +217,8 @@
       "publishedAt": "2026-12-30T14:01:19.000Z",
       "timestamp": 1798639279000,
       "native": true,
-      "score": 3.5,
-      "clusterId": "t1",
+      "score": 2.91,
+      "clusterId": "t6",
       "cluster": 1,
       "companies": [
         {
@@ -141,8 +238,8 @@
       "publishedAt": "2026-12-30T13:53:41.000Z",
       "timestamp": 1798638821000,
       "native": true,
-      "score": 3.487,
-      "clusterId": "t2",
+      "score": 2.9,
+      "clusterId": "t7",
       "cluster": 1,
       "companies": [
         {
@@ -163,8 +260,8 @@
       "publishedAt": "2026-12-30T13:41:11.000Z",
       "timestamp": 1798638071000,
       "native": true,
-      "score": 3.665,
-      "clusterId": "t3",
+      "score": 3.083,
+      "clusterId": "t8",
       "cluster": 1,
       "companies": [
         {
@@ -184,8 +281,8 @@
       ],
       "publishedAt": "2026-12-30T13:00:38.000Z",
       "timestamp": 1798635638000,
-      "score": 3.397,
-      "clusterId": "t4",
+      "score": 2.831,
+      "clusterId": "t9",
       "cluster": 1,
       "companies": [
         {
@@ -207,8 +304,8 @@
       ],
       "publishedAt": "2026-12-30T12:00:53.000Z",
       "timestamp": 1798632053000,
-      "score": 3.299,
-      "clusterId": "t5",
+      "score": 2.757,
+      "clusterId": "t10",
       "cluster": 1,
       "companies": [
         {
@@ -228,8 +325,8 @@
       "publishedAt": "2026-12-30T11:00:15.000Z",
       "timestamp": 1798628415000,
       "native": true,
-      "score": 3.704,
-      "clusterId": "t6",
+      "score": 3.184,
+      "clusterId": "t11",
       "cluster": 1,
       "companies": [
         {
@@ -252,8 +349,8 @@
       ],
       "publishedAt": "2026-12-30T09:00:34.000Z",
       "timestamp": 1798621234000,
-      "score": 3.029,
-      "clusterId": "t7",
+      "score": 2.55,
+      "clusterId": "t12",
       "cluster": 1,
       "companies": [
         {
@@ -273,8 +370,8 @@
       ],
       "publishedAt": "2026-12-30T07:13:21.000Z",
       "timestamp": 1798614801000,
-      "score": 3.383,
-      "clusterId": "t8",
+      "score": 2.939,
+      "clusterId": "t13",
       "cluster": 1,
       "companies": [
         {
@@ -299,8 +396,8 @@
       ],
       "publishedAt": "2026-12-30T06:02:53.000Z",
       "timestamp": 1798610573000,
-      "score": 2.793,
-      "clusterId": "t9",
+      "score": 2.37,
+      "clusterId": "t14",
       "cluster": 1,
       "companies": []
     },
@@ -316,8 +413,8 @@
       ],
       "publishedAt": "2026-12-30T06:01:17.000Z",
       "timestamp": 1798610477000,
-      "score": 2.791,
-      "clusterId": "t10",
+      "score": 2.368,
+      "clusterId": "t15",
       "cluster": 1,
       "companies": []
     },
@@ -333,8 +430,8 @@
       "publishedAt": "2026-12-29T21:03:19.000Z",
       "timestamp": 1798578199000,
       "native": true,
-      "score": 2.433,
-      "clusterId": "t11",
+      "score": 2.142,
+      "clusterId": "t16",
       "cluster": 1,
       "companies": [
         {
@@ -356,22 +453,6 @@
       ]
     },
     {
-      "title": "US Strikes on Cuba Raise Insurance Risks Across Caribbean",
-      "link": "https://www.insurancejournal.com/news/international/2026/12/29/897291.htm",
-      "source": "Insurance Journal",
-      "summary": "The U.S. military strikes on Cuba on Dec. 28, 2026 are raising concerns about potential disruptions to Caribbean shipping, aviation and trade, which could create new underwriting risks for global insurers and reinsurers…",
-      "tags": [
-        "Claims & Underwriting",
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-12-29T15:30:39.000Z",
-      "timestamp": 1798558239000,
-      "score": 2.178,
-      "clusterId": "t12",
-      "cluster": 1,
-      "companies": []
-    },
-    {
       "title": "Top 10 Most Viewed Episodes of the Insuring Cyber Podcast in 2026",
       "link": "https://www.carriermanagement.com/features/2026/12/29/294872.htm",
       "source": "Carrier Management",
@@ -381,8 +462,8 @@
       ],
       "publishedAt": "2026-12-29T13:00:49.000Z",
       "timestamp": 1798549249000,
-      "score": 1.882,
-      "clusterId": "t13",
+      "score": 1.674,
+      "clusterId": "t17",
       "cluster": 1,
       "companies": []
     },
@@ -398,8 +479,8 @@
       ],
       "publishedAt": "2026-12-29T13:00:30.000Z",
       "timestamp": 1798549230000,
-      "score": 1.882,
-      "clusterId": "t14",
+      "score": 1.674,
+      "clusterId": "t18",
       "cluster": 1,
       "companies": []
     },
@@ -413,8 +494,8 @@
       ],
       "publishedAt": "2026-12-29T13:00:21.000Z",
       "timestamp": 1798549221000,
-      "score": 1.881,
-      "clusterId": "t15",
+      "score": 1.673,
+      "clusterId": "t19",
       "cluster": 1,
       "companies": []
     },
@@ -431,139 +512,13 @@
       "publishedAt": "2026-12-29T11:39:34.000Z",
       "timestamp": 1798544374000,
       "native": true,
-      "score": 2.033,
-      "clusterId": "t16",
+      "score": 1.837,
+      "clusterId": "t20",
       "cluster": 1,
       "companies": [
         {
           "name": "QuickFacts",
           "slug": "quickfacts"
-        }
-      ]
-    },
-    {
-      "title": "Tune Protect partners with Takaful IKHLAS",
-      "link": "https://coverager.com/tune-protect-partners-with-takaful-ikhlas/",
-      "source": "Coverager",
-      "summary": "The partnership will bring Shariah-compliant travel insurance to Tune Protect’s digital platforms starting in Q2 2027.",
-      "tags": [
-        "Partnerships",
-        "Regulation"
-      ],
-      "publishedAt": "2026-12-29T11:18:51.000Z",
-      "timestamp": 1798543131000,
-      "native": true,
-      "score": 2.022,
-      "clusterId": "t17",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Tune Protect",
-          "slug": "tune-protect"
-        },
-        {
-          "name": "Takaful IKHLAS",
-          "slug": "takaful-ikhlas"
-        }
-      ]
-    },
-    {
-      "title": "Embedded Insurance In Türkiye: A New Regulatory Framework",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd0UxSTlLVEs3bk83Y19Mell2SW5Icmh6c1BpWkNqbGZ6TV96c0tjYUpZUGVkQS1qSllNdEhGSGRPS3lfWHNBVjZId3dzbXBndHc0cldNOGNlRGFLbFJ4azFTU0pRUnN3WFpyTWF5aVhMZmhMQkMyNERWS043VHNhUkRhNGc4X3pYVHV3RXB2NG1HbFNUUGlzYU8za0VCQnF0M1c4dUVRLWw0UGV3OUNIQnZxdWt6VlU?oc=5",
-      "source": "Legal 500",
-      "summary": "",
-      "tags": [
-        "Embedded",
-        "Regulation"
-      ],
-      "publishedAt": "2026-12-29T08:57:45.000Z",
-      "timestamp": 1798534665000,
-      "native": true,
-      "score": 0.745,
-      "clusterId": "t18",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "USAA Ranks #1 for Cheapest Flood Insurance, Clearsurance Finds",
-      "link": "https://coverager.com/usaa-ranks-1-for-cheapest-flood-insurance-clearsurance-finds/",
-      "source": "Coverager",
-      "summary": "Clearsurance.com recently published an article addressing flood insurance coverage. USAA offers the lowest rates, starting at just $70 a month.",
-      "tags": [
-        "Property & Cat"
-      ],
-      "publishedAt": "2026-12-29T06:01:57.000Z",
-      "timestamp": 1798524117000,
-      "native": true,
-      "score": 1.659,
-      "clusterId": "t19",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "USAA",
-          "slug": "usaa"
-        },
-        {
-          "name": "Clearsurance",
-          "slug": "clearsurance"
-        }
-      ]
-    },
-    {
-      "title": "India Banks Seek to Expand Cyber Insurance as AI Risks Mount",
-      "link": "https://www.claimsjournal.com/news/national/2026/12/29/342028.htm",
-      "source": "Claims Journal",
-      "summary": "Indian banks and financial firms are seeking to enhance cyber insurance coverage against potential losses as a global wave of hacks increases the risk of disruption and data leaks, according to people familiar with the…",
-      "tags": [
-        "AI & Automation",
-        "Cyber"
-      ],
-      "publishedAt": "2026-12-29T06:00:05.000Z",
-      "timestamp": 1798524005000,
-      "score": 0.658,
-      "clusterId": "t20",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Trisilva eyes growing embedded insurance market - Vietnam Investment Review",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWGtVd1BzWDhtVjI1Z1NzUjdsNXpHU05wTGNuWGVBVzJPd25fUmJFcUF1el9NWV9rSEg3LTJQOUZWcF9Ua3k1X3JZYngzNV9QeHBOVTBwTkhhcm1VMVJSR1FsdTlqeWhPX2hIU1IyTFhfdkFJVFdndmg3cl9LenNZTkh3REE?oc=5",
-      "source": "Vietnam Investment Review - VIR",
-      "summary": "",
-      "tags": [
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-24T12:30:35.000Z",
-      "timestamp": 1798115435000,
-      "native": true,
-      "score": 0.006,
-      "clusterId": "t21",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Trisilva",
-          "slug": "trisilva"
-        }
-      ]
-    },
-    {
-      "title": "InsuraGuest Technologies Falters as Embedded Insurance Adoption Faces a Test",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNV3lxY0RFcW9QSHYtX09JN0Z1WlhCUFRGUFprejgzWEhLUzJIVVdKdjRxZ3dNWGY3aHNEN1M2MnYxeWRoaTZaZTJ5S0ZCU3NNRS0wNFl5Q3dkVXNKQmtpSXk5RkJkbTZBX0pBeVBnY2J4ek9TS0NveTZBU29KVEh3dm1POGNqSGMtVFJHLWNxcTd5c0pLX1J3MjY4TnktR0poYnZpaW1qT2Q5T1B2RUkxUw?oc=5",
-      "source": "kalkine.ca",
-      "summary": "",
-      "tags": [
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-24T11:53:00.000Z",
-      "timestamp": 1798113180000,
-      "native": true,
-      "score": 0.006,
-      "clusterId": "t22",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "InsuraGuest Technologies",
-          "slug": "insuraguest-technologies"
         }
       ]
     },
@@ -579,34 +534,9 @@
       "publishedAt": "2026-12-23T15:03:21.000Z",
       "timestamp": 1798038201000,
       "score": 1.002,
-      "clusterId": "t23",
+      "clusterId": "t21",
       "cluster": 1,
       "companies": []
-    },
-    {
-      "title": "Admiral Goes Embedded With Tesla -",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Mb2lrRmF3NnA3Y0JyRUxBUXByajdhcXhxeG9Xck9VT09fdFRtVGkwblp4ZlFpRFFjNmVMRldpQnFKTXMtVllaalc0RWdteVhsQjJTV3owZ1FDOTlRYzVBMzZaaTJXYnI5VlB0WEpsUUVsRUZwMFEtUHZlcw?oc=5",
-      "source": "Insurance Edge",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-23T10:17:59.000Z",
-      "timestamp": 1798021079000,
-      "native": true,
-      "score": 2.502,
-      "clusterId": "t24",
-      "cluster": 4,
-      "companies": [
-        {
-          "name": "Admiral",
-          "slug": "admiral"
-        },
-        {
-          "name": "Tesla",
-          "slug": "tesla"
-        }
-      ]
     },
     {
       "title": "Insurers Turn Transformation into Customer-Relevant Value",
@@ -618,8 +548,8 @@
       ],
       "publishedAt": "2026-12-23T10:00:37.000Z",
       "timestamp": 1798020037000,
-      "score": 1.002,
-      "clusterId": "t25",
+      "score": 1.001,
+      "clusterId": "t22",
       "cluster": 1,
       "companies": []
     },
@@ -633,8 +563,8 @@
       ],
       "publishedAt": "2026-12-23T08:39:59.000Z",
       "timestamp": 1798015199000,
-      "score": 2.002,
-      "clusterId": "t26",
+      "score": 2.001,
+      "clusterId": "t23",
       "cluster": 1,
       "companies": [
         {
@@ -655,9 +585,9 @@
       ],
       "publishedAt": "2026-12-23T08:38:14.000Z",
       "timestamp": 1798015094000,
-      "score": 1.702,
+      "score": 0.201,
       "clusterId": "t24",
-      "cluster": 4,
+      "cluster": 1,
       "companies": [
         {
           "name": "Admiral",
@@ -666,493 +596,6 @@
         {
           "name": "Tesla",
           "slug": "tesla"
-        }
-      ]
-    },
-    {
-      "title": "Admiral launches embedded insurance offering with Tesla in the UK",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTnJrLWpKR2F4cVFIVmZwai0tSExEY2xpRnZWTWU1RFVkRl9hZVFkaU41NjVOUHNiMFZQWEdEbC1hSVFzc21nOWJvX3ptaWlZSWRIUlJ0RWxTbHVDeFBDSld1Q091UnR3SWNraF82T1FHelB4c2NmUFowemoyVTA1WFRZVDlSaGNYbl83QU55bkUtUl9nVkhWZ1pvTFB4eFh4aVJQOC0zbEJJT0pvTTd6R1NDODJJMXVjS3c?oc=5",
-      "source": "www.marketscreener.com",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-22T10:13:10.000Z",
-      "timestamp": 1797934390000,
-      "native": true,
-      "score": 1.701,
-      "clusterId": "t24",
-      "cluster": 4,
-      "companies": [
-        {
-          "name": "Admiral",
-          "slug": "admiral"
-        },
-        {
-          "name": "Tesla",
-          "slug": "tesla"
-        }
-      ]
-    },
-    {
-      "title": "Admiral : and Tesla Launch UK-First Embedded Insurance Offering",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHFNdkliUEx1bDJ1N3ZuZlVlWEZvdUtoTVdhYVlZeHh1ZE1HQjJfdEpobTFDQzdhN1RFUWJqTHAyZ0prMFBhVkN0SG9tRXY2UVhjQnNIMzNNS3ZHNjV1d1AzbW82bkpHU1BveDV5eFptY0F3OEZEMmR3ZFRHb3NsYlY2RklSUktXUXkxc041VmQ2cmVBdUdCUEJzNGRRbmFUaFY4QmRCcTNQTWg1c2xuM3IyeXc?oc=5",
-      "source": "marketscreener.com",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-22T10:06:06.000Z",
-      "timestamp": 1797933966000,
-      "native": true,
-      "score": 0.501,
-      "clusterId": "t24",
-      "cluster": 4,
-      "companies": [
-        {
-          "name": "Admiral",
-          "slug": "admiral"
-        },
-        {
-          "name": "Tesla",
-          "slug": "tesla"
-        }
-      ]
-    },
-    {
-      "title": "CommBank Embedded Insurance Hub Launches with Cover Genius",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbkczYmUyRGt6Q0U4NDJCdElsVkpHUW5Qdjl6cXoyWFNkclp4ajI0dGVldVEzRzcxT3BhREYzN2FBRlFTN1JWQ09na3RYa051ZDdvcFoxN1FidzdRUlFIdGNJMkdISnZ3VTBXT2JKTDBEVk9xUGdlWHJXMGYza3Y4TEJmYmkxNVhDcjUxUFJLOUVIblVHakNwclJBM1E?oc=5",
-      "source": "FinanceX Magazine",
-      "summary": "",
-      "tags": [
-        "Product & Launches",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-17T15:33:45.000Z",
-      "timestamp": 1797521625000,
-      "native": true,
-      "score": 0.2,
-      "clusterId": "t27",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "CommBank",
-          "slug": "commbank"
-        },
-        {
-          "name": "Cover Genius",
-          "slug": "cover-genius"
-        }
-      ]
-    },
-    {
-      "title": "How AI Could Expand the Value of Embedded Insurance Partnerships",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbTk4Uk9JRDhDZF9LbExLdDhmR2JKWHlVRHZWUmx0Rko4ZUIweVlGYXVMODFUOU5vTDZqZ0VzektpZjFEZjFoWVhZc280RzltOHhGUVNXbWtoRjlLUUozLTE3YS0yMGUzLXJIeTR2c0x4dC1LcWpodFFEQ3h1MURqeTlGVHdRUjFvWXFtdTNtT0NZOE0tX0h5Z1V0dzRMVlRqMGxCNw?oc=5",
-      "source": "FinanceX Magazine",
-      "summary": "",
-      "tags": [
-        "Partnerships",
-        "AI & Automation",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-15T15:17:54.000Z",
-      "timestamp": 1797347874000,
-      "native": true,
-      "score": 0.2,
-      "clusterId": "t28",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Insurtech Weecover obtains ISO 27001 certification for digital insurance distribution",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBqaVEzSGUzUi1ObVVWR3RsZ09JenJoeXdHbFh6QWQzX1lpVGl3WHRfejBWTDBVS3RZeFVkUUNwZGNxbVhJN2l1Zm80UFVjejNzNUFrNHBzWnVQY01oVjZtclhaZWRkd3JjSlNNazVwbU0?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "timestamp": 1797321600000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t29",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Weecover",
-          "slug": "weecover"
-        }
-      ]
-    },
-    {
-      "title": "Agrails lands $3.2M seed to scale embedded insurance in Africa",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOFZzclpDR25VQXpwVjhqbUw5NFZySDJ2SkxOUURjUnR6aFlQN2pZd2E0UzFxYU43dlV3cnlhWnFGMUpnMDFvRFdSdkdMSGJ3dDItWmcyUEtyQ1J5Q29IQnpYOFhOYjVONlF1SGNsc3pLSTF4Xy03NVFWUHlIdGRTRFZnMXRVUWc0SXBzdG9hWVdNYjl5blBpT04wYw?oc=5",
-      "source": "Dealroom",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-09T01:25:18.000Z",
-      "timestamp": 1796779518000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t30",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Agrails",
-          "slug": "agrails"
-        }
-      ]
-    },
-    {
-      "title": "AXIAN Investment joins Agrails’ $3.2 million seed round to expand embedded insurance in Africa",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UaXFGSExUX25vb3hycDg1dy1HNm43T3A0UTR0bFkwTlVxWVkwMWhRZXJMRkgxbkRldzd5Sld3ZFZDcjJHbTRMRkw4MG9JZktRZ2NCTXZWTTZmYldfZV9TUVZXNnZodlc3T2c?oc=5",
-      "source": "Condia",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-08T13:39:13.000Z",
-      "timestamp": 1796737153000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t31",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "AXIAN Investment",
-          "slug": "axian-investment"
-        },
-        {
-          "name": "Agrails",
-          "slug": "agrails"
-        }
-      ]
-    },
-    {
-      "title": "How embedded insurance can build trust in e-commerce",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdk9TTExFLVVHNDQzZ1NEZDh5QXY4M1YzQ05UNmZxanYweEhjTll3bTlpQmZwX2RNcVYyTEpsS3Z6UmRLLTh2bEoxaERvcElyd05BUFFEeG0wZkQtVUhadXFWQW5JSklRamsyT3c0WEU3bHo3cTBlbjdKVGJ5QmhiX3FodnlxVmNveTNjRldlalE2TUVFeFZpNXB0RWEwZw?oc=5",
-      "source": "Moneyweb",
-      "summary": "",
-      "tags": [
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-08T08:00:00.000Z",
-      "timestamp": 1796716800000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t32",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "3 Insurance Stocks to Watch as Digital Insurance Gains Momentum",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYnFSdTZhcERMeVhtaUdXS01hcVpJcTZ6a2lkTGVYTW10Qy1NV3dkWXhBNGM0RUphVHpWcG4zd2Vqb2V5OEFpZG90V1QtaHd6Mk44Q2Q1WGJEX0NaUTBQRXo2RkM2bEc5WXFMMzltWVBIWi1yd3k5U0tjWWhxRUhwSjN4RUMxeElOTjJzN3NKWW5tVGM?oc=5",
-      "source": "Nasdaq",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-07T08:00:00.000Z",
-      "timestamp": 1796630400000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t33",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Branch.com - Insurance Built for Bundling",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5odGxPdFdNMjRETmpCNjgxbmFLdUFYVWd3Sm9Uc2otbnp3a0NPNXU3SE9tOFRrUDRIakV6VVRuN1hLNlp2?oc=5",
-      "source": "yespress.io",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-05T20:31:34.000Z",
-      "timestamp": 1796502694000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t34",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Branch Insurance Exchange",
-          "slug": "branch-insurance-exchange"
-        }
-      ]
-    },
-    {
-      "title": "Viewpoint: All aboard the embedded insurance train",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXhCM01KOUNPUzczOUdSNWNvU0hDcmh0bW5MRmQtR0VFV1l2X25lcVZXU1pVdlV5aXc3Zl9pOV93MDRzUWp5MkJvLTlKRkh3a3BGQVJyNVNsdkdKTFhQQXVYVzhTbEttbVhSREJNSDB5eGVvYlNaS0JmdTExNGl3TXNlX3V4MlprOW1MS2swTXZfWEJuMkp1SHBzRHBONEtzTGlibmpVMTM3M3Bzb1pBbw?oc=5",
-      "source": "https://www.railbusinessuk.com/",
-      "summary": "",
-      "tags": [
-        "Embedded"
-      ],
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "timestamp": 1796371200000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t35",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Zurich partners with BabyOne on embedded product protection",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcVRIOXNvMTc5MWdBLTV5Qk9yVGh3T2ZkTEhPSDFOMlVnczk2TmNPaDVab3EyblZOUmRGWWxlLXRxUUY5NGNlXzNFLWpEdzJOQW5tXzRrcGNzOXVmY1J4ZXBXTmkzNFk1TTU2RmN2ZFVreHZoQkQtUktFXzk5MVNvWi0tcnBDYTRXbkE?oc=5",
-      "source": "Coverager",
-      "summary": "",
-      "tags": [
-        "Partnerships"
-      ],
-      "publishedAt": "2026-12-04T08:00:00.000Z",
-      "timestamp": 1796371200000,
-      "native": true,
-      "score": 1.2,
-      "clusterId": "t36",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Zurich",
-          "slug": "zurich"
-        },
-        {
-          "name": "BabyOne",
-          "slug": "babyone"
-        }
-      ]
-    },
-    {
-      "title": "A $27 million plan to disrupt the insurance industry",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVGJ3TUx0V19KcFc1LW81SVFvZ2hFY0lWRHVGNjBnU1E2Yzk1Y0VhZDdGeFRHaGtxNi1YdDRvWEdELW91ODVOeUtFa1NGbF8tQkJTZzZiYjEyVUc3X3NmOVNDRjRBTWNualFHaTRSS0JNbk5VLUpYYzJEcTNnQzVHeEd1NWhrT3MtWkhlLTluNU03OGM?oc=5",
-      "source": "Star Tribune",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-12-01T08:00:00.000Z",
-      "timestamp": 1796112000000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t37",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Igloo buys Democrance to unlock Gulf embedded insurance",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbl9TMXRRS3VJRHZOeUl4Q1VIT3pkdWZsc1Jfdml5c1VsSGxvVG5KeVBYbE5Da3h5QldpN0QtUlpiNDBaX0FYcmlPVHBRRDVETE5CMk1LQ3BMR05vblVqYVFBRkpMakdZbEpmZlQxMS14QzFTV3R6RXRKbmxQUjJCc3J2QWNQMXBzdzY0MDRzTlJLUzVJ?oc=5",
-      "source": "FinTech Global",
-      "summary": "",
-      "tags": [
-        "M&A",
-        "Embedded"
-      ],
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "timestamp": 1796025600000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t38",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Igloo",
-          "slug": "igloo"
-        },
-        {
-          "name": "Democrance",
-          "slug": "democrance"
-        }
-      ]
-    },
-    {
-      "title": "Insurtech Igloo acquires Democrance to target $450 mn insurance SaaS market in MENA",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB6eHVsUDBuM3kwMUVsb202MDNLd3hVbGlHMVQxa1VCSFhnLU1XRWVDU1FfaTFpbXV1Wk1jTzFqYW9YbGdqOEo1X2x1T3hyaGl1UFdVS3YxN1lJS0FuZjJxYWNETlRMT1VmT3FGQzV5aw?oc=5",
-      "source": "Beinsure",
-      "summary": "",
-      "tags": [
-        "Funding",
-        "M&A"
-      ],
-      "publishedAt": "2026-11-30T08:00:00.000Z",
-      "timestamp": 1796025600000,
-      "native": true,
-      "score": 1.5,
-      "clusterId": "t39",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Igloo",
-          "slug": "igloo"
-        },
-        {
-          "name": "Democrance",
-          "slug": "democrance"
-        }
-      ]
-    },
-    {
-      "title": "Igloo debuts in Gulf with Dubai insurtech Democrance purchase",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdnZhbE5mUG4zNUhvRXU2aHRkbndkSjcyZ3UzYkE4Ti1aQVoyRmh1WUs1ZGhJM1dJT3R6Z3FqNjVHVV91VmxOZGR2ODF0ZjlnTXdUcEE5dnNYd2Zkd29sZi1PdkpUZlhRV3pGUVkxcjM2SDVvSUk2bzJGQ0prUXozQnhDTWxtMWpWLVAyWA?oc=5",
-      "source": "Life Insurance International",
-      "summary": "",
-      "tags": [
-        "Product & Launches"
-      ],
-      "publishedAt": "2026-11-27T08:00:00.000Z",
-      "timestamp": 1795766400000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t40",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Igloo",
-          "slug": "igloo"
-        },
-        {
-          "name": "Democrance",
-          "slug": "democrance"
-        }
-      ]
-    },
-    {
-      "title": "Igloo acquires Dubai InsurTech Democrance, entering EMEA market",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0RlR3dqZWcxUXFEU1ZiYlBxbXl2UDBTUEp5eWVrNEY2VXRURWJ4N1ZOdFhsVzYxVzRnYnlSRklaWS1QcnBzN0t6bVJjd0dIa0w1Sy1yRkU2UkRMd3BUVURfN1VUWVJKSldiS0hKa0NEY1pMa1o1cE9Eajl1VTZfalJteGg3d1lEZUVWUHo1TDVHc0dMYXBZ?oc=5",
-      "source": "Reinsurance News",
-      "summary": "",
-      "tags": [
-        "M&A"
-      ],
-      "publishedAt": "2026-11-26T08:00:00.000Z",
-      "timestamp": 1795680000000,
-      "native": true,
-      "score": 1.5,
-      "clusterId": "t41",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Igloo",
-          "slug": "igloo"
-        },
-        {
-          "name": "Democrance",
-          "slug": "democrance"
-        }
-      ]
-    },
-    {
-      "title": "InsurTech $340M Wake-Up: Amdocs Buys EIS, Agentic AI Ships",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMnBZVzVNeE9pU1J0MTM4ck5YbFJnbUNTcFFtaDVtS0YwbVY4LVBwWXA2cEZXQWhEYktvNm5TWEdRM1Y4WU9LY3dKclpiSGxSLUNfQ3EydlJha1JMT3lMQkYxS2x3MUc4d0NDRjJjS2FCWEN2eWt3RDBLLWtsX0o2TTdRa0FIVUVnTi1CYlNhWVpWQ0JFeS13S3EySWw1VzZJckRhT3lJNlh3czFIV3pEb2NRLUw3WXpSWWwzRFkyQkEza1ljN3B2VHZKYjBMaTA?oc=5",
-      "source": "FinanceX Magazine",
-      "summary": "",
-      "tags": [
-        "M&A",
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-24T08:00:00.000Z",
-      "timestamp": 1795507200000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t42",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Amdocs",
-          "slug": "amdocs"
-        },
-        {
-          "name": "EIS",
-          "slug": "eis"
-        }
-      ]
-    },
-    {
-      "title": "Travel insurance is most ready for end-to-end AI automation",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS0JyRTgzQjZ0Rk14QXFfbGN5VkVWaGxGX1Etc2MyWDJKY2lMRW03emRWaDVQNWNzSFplQ2U3VVF2dXJRc0ktMXU1OUxOM2NUbFRkVWh0ajdtVWFwdWg3aUFiWld3bmJSbkpsZzNiRU9mbWhKTG5kYXVqc1pYSWtCQnV5SFFOeVZGRWdrcFpkV1RGUVBCdHNMYTZKMFEydU9jejkw?oc=5",
-      "source": "Life Insurance International",
-      "summary": "",
-      "tags": [
-        "AI & Automation"
-      ],
-      "publishedAt": "2026-11-23T08:00:00.000Z",
-      "timestamp": 1795420800000,
-      "native": true,
-      "score": 1,
-      "clusterId": "t43",
-      "cluster": 1,
-      "companies": []
-    },
-    {
-      "title": "Hodinkee and Watches of Switzerland streamline insurance",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41THFqUWxRUGlJSTlPZHJrcDJKYmo4bnE2elZ1REhvdUJmbVVRdC1vSFVBcl9ZQkhRbmZsel96SUZXdVpValJBUmJkTEptSFJEQ2dyZWcycDl6MW1VakR5VWhWdEdLQ2lZS0RUSkM5Yw?oc=5",
-      "source": "WatchPro USA",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-19T08:00:00.000Z",
-      "timestamp": 1795075200000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t44",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Hodinkee",
-          "slug": "hodinkee"
-        },
-        {
-          "name": "Watches of Switzerland",
-          "slug": "watches-of-switzerland"
-        }
-      ]
-    },
-    {
-      "title": "InsurTech November 2026: Slingshot $27M, Agentic Claims Rise",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZkEyM2pKMUtHb21FUTRlQXl6eEZMNE5DNkVqUW1IekNHT1BNMnc4OEZIalNjMUZMbEkxNzFkQTZ5bWxrMlBmaVUtRDhUSEF4LVZYNmNDWnpsU3V3REcxLVdleDl5LXgxb2dBNFNWWmFrRi1CdzBGOHEyM2lSYThtUXR1bThka3owMXJySXlnWlpjdTNrVTEtVllaU1pneHdjVEtrSGhRZXFOYklJNWhDdTk0UUlYbDRFVUVkMlMtQmtMNWx3YmtuLUNoVW5rMEEt?oc=5",
-      "source": "FinanceX Magazine",
-      "summary": "",
-      "tags": [
-        "AI & Automation",
-        "Claims & Underwriting"
-      ],
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "timestamp": 1794902400000,
-      "native": true,
-      "score": 0.6,
-      "clusterId": "t45",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Slingshot",
-          "slug": "slingshot"
-        }
-      ]
-    },
-    {
-      "title": "Ross Diedrich - Co-founder & CEO, Covered Insurance",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE93T1pYOEFLT2dhUlo1VEx3LWUyNnpObDVtcGJKMkhteE9yRWxmTWE5dWtIUXBiT184cURjWThlc1ZQV0FyekdlTA?oc=5",
-      "source": "yespress.io",
-      "summary": "",
-      "tags": [
-        "Industry"
-      ],
-      "publishedAt": "2026-11-16T07:43:32.000Z",
-      "timestamp": 1794815012000,
-      "native": true,
-      "score": 0,
-      "clusterId": "t46",
-      "cluster": 1,
-      "companies": [
-        {
-          "name": "Covered",
-          "slug": "covered"
         }
       ]
     }
